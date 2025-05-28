@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>operating_margin</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Final Pay Calculation</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    var netJobPay, netJobPayF, opAmount, finalPay, candidatePay, candidatePayF;
+
+
+    g_form.getReference('job_id', calculate);
+
+    function calculate(job) {
+        netJobPay = job.getValue('net_pay');
+        netJobPayF = parseFloat(netJobPay.replace(/[^0-9.-]+/g, ""));
+        opAmount = netJobPayF * (newValue / 100);
+        finalPay = netJobPayF - opAmount;
+
+        var finalPayF = new Intl.NumberFormat('en-US', {
+            style: 'currency',
+            currency: 'USD'
+        }).format(finalPay);
+
+        g_form.setValue('final_pay', finalPayF);
+
+        g_form.getReference('candidate_id', checkPay);
+
+        function checkPay(candidate) {
+            candidatePay = candidate.getValue('expected_pay');
+            candidatePayF = parseFloat(candidatePay.replace(/[^0-9.-]+/g, ""));
+
+
+            if (candidatePayF > finalPay) {
+                g_form.addErrorMessage("Candidate's expected pay is higher than the final Pay");
+                g_form.clearValue('final_pay');
+            }
+        }
+
+    }
+
+
+    //Type appropriate comment here, and begin script below
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-05-27 15:04:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>68b8db4d93352a10849830018bba105e</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Final Pay Calculation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_68b8db4d93352a10849830018bba105e</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-05-28 01:02:47</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_job</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
