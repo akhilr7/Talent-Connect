@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-02 22:34:03</sys_created_on>
+        <sys_id>460ab38b93392210849830018bba10b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ApprovalAcceptOrReject.admin</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_security_acl display_value="ApprovalAcceptOrReject">420a770393392210849830018bba104b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_460ab38b93392210849830018bba10b9</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-02 22:34:03</sys_updated_on>
+        <sys_user_role display_value="admin" name="admin">2831a114c611228501d4ea6c309d626d</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
