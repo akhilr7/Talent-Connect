@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Talent Connect Portal App Config">0735c205739a6e503ad2a6e3a1c79831</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <name>Security and login</name>
+        <optional_parameters/>
+        <order>100</order>
+        <parent_macroponent display_value="Settings Page">8735c2054f9a6e5036e03dc0a3b5995c</parent_macroponent>
+        <parent_macroponent_composition_element_id>tab_set_1</parent_macroponent_composition_element_id>
+        <route_type>cketv4vef00013g8ybmju8dpb</route_type>
+        <screen_type display_value="Security and login">4335c2052c9a6e5095cba83ec94d665b</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 05:27:20</sys_created_on>
+        <sys_id>8b35c205ae9a6e5006d470bbbff4c358</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Security and login</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_8b35c205ae9a6e5006d470bbbff4c358</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 05:27:20</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=8b35c205ae9a6e5006d470bbbff4c358"/>
+</record_update>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_in_email_action">
+    <sysevent_in_email_action action="INSERT_OR_UPDATE">
+        <action>record_action</action>
+        <active>true</active>
+        <assignment_operator/>
+        <condition_script/>
+        <description/>
+        <event_name>email.read</event_name>
+        <filter_condition table="sys_email">subjectSTARTSWITHRe:^EQ<item endquery="false" field="subject" goto="false" newquery="false" operator="STARTSWITH" or="false" value="Re:"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <from/>
+        <name>Talentconnect -New</name>
+        <order>100</order>
+        <reply_email/>
+        <required_roles/>
+        <script><![CDATA[(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {
+
+	 var emailBody = email.body_text.toLowerCase();
+
+    function getReplyOnly(fullBody) {
+    var lines = fullBody.split('\n');
+    var reply = [];
+
+    for (var i = 0; i < lines.length; i++) {
+        var line = lines[i].trim();
+        gs.info('line before match ' + line);
+
+        // If it's a quoted line, a mail trail header, or signature separator — stop
+        if (line.startsWith('>') || /^On\s.+wrote:$/i.test(line) || line == '--' ||line.startsWith('On')|| line.toLowerCase().includes('sent from')) {
+            break;
+        }
+
+        // If the line is empty and reply already has content, consider stopping
+        if (line == '' && reply.length > 0) {
+            // Optionally skip or stop — depending on desired behavior
+            continue;
+        }
+
+        reply.push(line);
+    }
+
+    return reply.join('\n').trim();
+}
+        
+
+         var cleanReply = getReplyOnly(email.body_text);
+    gs.info("cleanReply is " + cleanReply);
+    // current.client_s_feedback_input = email.body_text;
+    current.client_s_feedback_input = cleanReply;
+    gs.info("comment field " + current.client_s_feedback_input);
+    /*var replyText = email.stripReplyText(); 
+    gs.info("Email Reply (stripped): " + email.stripReplyText());
+
+    if (replyText) {
+
+        current.comments = replyText;
+    }*/
+
+    if (email.body.shortlisted == "yes" || email.body.shortlisted == "Yes" || email.body.shortlisted == "YES" /*|| emailBody.includes("shortlisted")*/ ) {
+        current.state = 'inprogress';
+    } else if (email.body.selected == "yes" || email.body.selected == "Yes" || email.body.selected == "YES" /*|| emailBody.includes("selected")*/ ) {
+        current.state = 'selected';
+    } else if (email.body.selected == "no" || email.body.selected == "No" || email.body.selected == "NO" || email.body.shortlisted == "No" || email.body.shortlisted == "no" || email.body.shortlisted == "NO" || emailBody.includes("not shortlisted") || emailBody.includes("not selected")) {
+        current.state = 'rejected';
+    }
+
+    gs.info("state update " + current.state);
+
+    current.update();
+
+
+})(current, event, email, logger, classifier);]]></script>
+        <stop_processing>false</stop_processing>
+        <sys_class_name>sysevent_in_email_action</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-06-22 03:08:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fbbea2959352ee50849830018bba102c</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Talentconnect -New</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sysevent_in_email_action_fbbea2959352ee50849830018bba102c</sys_update_name>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-06-23 18:00:29</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_job</table>
+        <template/>
+        <type>reply</type>
+    </sysevent_in_email_action>
+</record_update>

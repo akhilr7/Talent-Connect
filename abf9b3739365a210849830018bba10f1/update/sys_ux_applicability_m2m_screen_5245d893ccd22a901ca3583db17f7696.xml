@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_screen">
+    <sys_ux_applicability_m2m_screen action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Public">1a45d893fdd22a905db71e9314ac2f9f</applicability>
+        <order>0</order>
+        <screen display_value="Login Default">9e45d893fad22a90e71a1f7adc056795</screen>
+        <sys_class_name>sys_ux_applicability_m2m_screen</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 21:04:33</sys_created_on>
+        <sys_id>5245d893ccd22a901ca3583db17f7696</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_screen_5245d893ccd22a901ca3583db17f7696</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 21:04:33</sys_updated_on>
+    </sys_ux_applicability_m2m_screen>
+</record_update>

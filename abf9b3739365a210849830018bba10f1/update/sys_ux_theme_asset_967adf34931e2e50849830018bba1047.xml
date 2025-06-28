@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_theme_asset">
+    <sys_ux_theme_asset action="INSERT_OR_UPDATE">
+        <category>image</category>
+        <name>talent connect logo</name>
+        <sys_class_name>sys_ux_theme_asset</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 17:01:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>967adf34931e2e50849830018bba1047</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>talent connect logo</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_theme_asset_967adf34931e2e50849830018bba1047</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 17:01:32</sys_updated_on>
+    </sys_ux_theme_asset>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/jpeg</content_type>
+        <file_name>revelconsultingservices_logo.jpeg</file_name>
+        <hash>d8c663edb1ca286a20ebff537864574e775000b38503d296eb95d2054167fe23</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>5246</size_bytes>
+        <size_compressed>4699</size_compressed>
+        <state>pending</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 17:04:39</sys_created_on>
+        <sys_id>ec4b97b4931e2e50849830018bba1046</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 17:04:39</sys_updated_on>
+        <table_name>sys_ux_theme_asset</table_name>
+        <table_sys_id>967adf34931e2e50849830018bba1047</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="revelconsultingservices_logo.jpeg" sys_id="ec4b97b4931e2e50849830018bba1046">ec4b97b4931e2e50849830018bba1046</sys_attachment>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 17:04:39</sys_created_on>
+        <sys_id>204b97b4931e2e50849830018bba1047</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>6252</length>
+        <position>1</position>
+        <sys_attachment display_value="revelconsultingservices_logo.jpeg" sys_id="ec4b97b4931e2e50849830018bba1046">ec4b97b4931e2e50849830018bba1046</sys_attachment>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 17:04:39</sys_created_on>
+        <sys_id>a04b97b4931e2e50849830018bba1047</sys_id>
+    </sys_attachment_doc>
+</record_update>

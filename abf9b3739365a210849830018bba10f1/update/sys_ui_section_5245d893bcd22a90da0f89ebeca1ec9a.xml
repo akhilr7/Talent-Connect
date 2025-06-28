@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="5245d893bcd22a90da0f89ebeca1ec9a" sys_domain="global" table="sys_user" version="3" view="4_custom_portal_settings_x_1759476_tal_con">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>time_zone</element>
+            <position>0</position>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-06-27 21:04:34</sys_created_on>
+            <sys_id>d645d89318d22a905087bfbbb326519a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="1645d893cbd22a9049ccf0b0b28d619a">5245d893bcd22a90da0f89ebeca1ec9a</sys_ui_section>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-06-27 21:04:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-06-27 21:04:34</sys_created_on>
+            <sys_id>9a45d893d5d22a90e40b27e726ab929a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="1645d893cbd22a9049ccf0b0b28d619a">5245d893bcd22a90da0f89ebeca1ec9a</sys_ui_section>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-06-27 21:04:34</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_language</element>
+            <position>2</position>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-06-27 21:04:34</sys_created_on>
+            <sys_id>9e45d89304d22a90e1f2a3c656c28698</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="1645d893cbd22a9049ccf0b0b28d619a">5245d893bcd22a90da0f89ebeca1ec9a</sys_ui_section>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-06-27 21:04:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>sys_user</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-06-27 21:04:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5245d893bcd22a90da0f89ebeca1ec9a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_user</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_section_5245d893bcd22a90da0f89ebeca1ec9a</sys_update_name>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-06-27 21:04:34</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="4_custom_portal_settings_x_1759476_tal_con" name="4_custom_portal_settings_x_1759476_tal_con">1645d893cbd22a9049ccf0b0b28d619a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
