@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>email.button.approve.insert</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(/* GlideRecord */ current, /* TemplatePrinter */ template,
+          /* Optional EmailOutbound */ email, /* Optional GlideRecord */ email_action,
+          /* Optional GlideRecord */ event) {
+
+        var img = "/x_1759476_tal_con.Approve .png";
+
+var response = "approve";
+
+var emailbod = "I approve this request.";
+
+template.print(renderMailtoButton(img, response, emailbod));
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-06-30 16:04:10</sys_created_on>
+        <sys_id>6a5c2e809362e210849830018bba1057</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>email.button.approve.insert</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_email_6a5c2e809362e210849830018bba1057</sys_update_name>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-06-30 16:04:10</sys_updated_on>
+    </sys_script_email>
+</record_update>

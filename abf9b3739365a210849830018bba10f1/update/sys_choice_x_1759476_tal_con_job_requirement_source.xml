@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="source" table="x_1759476_tal_con_job_requirement" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>source</element>
+            <name>x_1759476_tal_con_job_requirement</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-05-23 21:11:22</sys_created_on>
+            <sys_id>ed37ccc093b5a210849830018bba10ef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>source</sys_name>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_choice_x_1759476_tal_con_job_requirement_source</sys_update_name>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-05-23 21:11:22</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>source</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Job Portal</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_job_requirement</name>
+            <sequence>100</sequence>
+            <synonyms/>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-05-23 21:11:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3c27488093b5a210849830018bba104b</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-05-23 21:11:47</sys_updated_on>
+            <value>job portal</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>source</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Email</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_job_requirement</name>
+            <sequence>200</sequence>
+            <synonyms/>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-05-23 21:11:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>693788c093b5a210849830018bba104e</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-05-23 21:11:51</sys_updated_on>
+            <value>email</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>source</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Vendor</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_job_requirement</name>
+            <sequence>300</sequence>
+            <synonyms/>
+            <sys_created_by>parvathi03</sys_created_by>
+            <sys_created_on>2025-07-06 22:18:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>954c320a93ee2e10849830018bba1099</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>parvathi03</sys_updated_by>
+            <sys_updated_on>2025-07-06 22:19:15</sys_updated_on>
+            <value>vendor</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

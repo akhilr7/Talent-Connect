@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "activityLogs": "",
+        "detailsContext": "",
+        "fields": "",
+        "forcedViewName": "",
+        "inputExtraParams": "",
+        "inputQuery": "",
+        "inputSysId": null,
+        "inputTable": "x_1759476_tal_con_candidate_details",
+        "screen": "",
+        "selectedTabIndex": "",
+        "userPrefs": "",
+        "overrideAppContextConfigIds": false,
+        "delayRecommendationFetching": "",
+        "shouldSuppressGlobalEvents": true,
+        "isMappedToAppShell": true
+    },
+    "sysId": "df3b405d9316ae50849830018bba10fd"
+}</macroponent_config>
+        <screen display_value="Catalog Item Page (Mapping)">d78cb1ef93562210849830018bba1061</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 23:14:10</sys_created_on>
+        <sys_id>d38cb1ef93562210849830018bba1065</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_d38cb1ef93562210849830018bba1065</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 23:19:47</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

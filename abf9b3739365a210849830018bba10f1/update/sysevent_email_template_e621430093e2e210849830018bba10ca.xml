@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_email_template">
+    <sysevent_email_template action="INSERT_OR_UPDATE">
+        <collection>x_1759476_tal_con_candidate_job</collection>
+        <email_layout/>
+        <message/>
+        <message_html><![CDATA[<p>Dear Approver First name: ${approver.first_name}</p>
+<pre>Please approve or reject by clicking one of the buttons below and sending the email opened after click of any of below button.<br><br></pre>
+<pre>${mail_script:email.button.approve.insert} ${mail_script:email.button.reject.insert}</pre>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Approve/Reject</name>
+        <sms_alternate/>
+        <subject>Your request status </subject>
+        <sys_class_name>sysevent_email_template</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-06-30 17:34:11</sys_created_on>
+        <sys_id>e621430093e2e210849830018bba10ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approve/Reject</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sysevent_email_template_e621430093e2e210849830018bba10ca</sys_update_name>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-06-30 17:34:11</sys_updated_on>
+        <sys_version>2</sys_version>
+    </sysevent_email_template>
+</record_update>
