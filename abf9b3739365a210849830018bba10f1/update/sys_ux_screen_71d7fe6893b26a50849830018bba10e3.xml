@@ -5,7 +5,7 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <event_mappings/>
-        <macroponent display_value="Record page 3 column layout">4dd7be6893b26a50849830018bba10c3</macroponent>
+        <macroponent display_value="Default">4dd7be6893b26a50849830018bba10c3</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

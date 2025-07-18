@@ -4,7 +4,7 @@
         <controller/>
         <description/>
         <name>Reject Mapping</name>
-        <parent_macroponent display_value="Landing Page">da45d8934ad22a9057a0408fee3ae298</parent_macroponent>
+        <parent_macroponent display_value="Landing Page ">da45d8934ad22a9057a0408fee3ae298</parent_macroponent>
         <source_component/>
         <source_da display_value="reject">9645d89393d22a90e205a31643356a9e</source_da>
         <source_element_id>data_row_1</source_element_id>

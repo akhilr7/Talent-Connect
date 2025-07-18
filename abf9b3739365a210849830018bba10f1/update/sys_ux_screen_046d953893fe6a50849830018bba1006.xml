@@ -5,7 +5,7 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <event_mappings/>
-        <macroponent display_value="Standard record page">bf5d553893fe6a50849830018bba10e9</macroponent>
+        <macroponent display_value="Default">bf5d553893fe6a50849830018bba10e9</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

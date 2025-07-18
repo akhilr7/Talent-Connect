@@ -326,7 +326,7 @@
         ]
     }
 ]</event_mappings>
-        <macroponent display_value="Catalog Item Page (candidate)">246b356f93562210849830018bba1088</macroponent>
+        <macroponent display_value="Catalog Item Page (job)">246b356f93562210849830018bba1088</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

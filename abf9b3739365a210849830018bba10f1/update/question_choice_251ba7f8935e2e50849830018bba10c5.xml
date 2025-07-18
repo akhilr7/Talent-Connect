@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
-        <misc>0</misc>
         <order>1</order>
         <published_ref/>
         <question display_value="Employment Type">2d1ba7f8935e2e50849830018bba10b5</question>
-        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-20 18:13:49</sys_created_on>

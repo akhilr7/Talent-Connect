@@ -5,7 +5,7 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <event_mappings/>
-        <macroponent display_value="List Menu Template Page">baa48e289352ea50849830018bba1086</macroponent>
+        <macroponent display_value="Default">baa48e289352ea50849830018bba1086</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

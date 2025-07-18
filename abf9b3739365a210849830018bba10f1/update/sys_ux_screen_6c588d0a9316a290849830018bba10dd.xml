@@ -121,7 +121,7 @@
         ]
     }
 ]</event_mappings>
-        <macroponent display_value="Default">68588d0a9316a290849830018bba10d9</macroponent>
+        <macroponent display_value="List Of Jobs">68588d0a9316a290849830018bba10d9</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

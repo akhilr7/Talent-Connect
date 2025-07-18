@@ -326,7 +326,7 @@
         ]
     }
 ]</event_mappings>
-        <macroponent display_value="Catalog Item Page">55554e04dece2610db8132f40b14a357</macroponent>
+        <macroponent display_value="Catalog Item Page 1">55554e04dece2610db8132f40b14a357</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

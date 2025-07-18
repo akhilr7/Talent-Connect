@@ -5,7 +5,7 @@
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <event_mappings/>
-        <macroponent display_value="Dashboard overview">a2bc5ee7931a2210849830018bba1098</macroponent>
+        <macroponent display_value="candidate">a2bc5ee7931a2210849830018bba1098</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

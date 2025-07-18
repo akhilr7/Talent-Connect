@@ -4,7 +4,7 @@
         <controller/>
         <description/>
         <name>Related items Mapping</name>
-        <parent_macroponent display_value="Catalog Item Page">9245d8930fd22a90afebf5ae58325e98</parent_macroponent>
+        <parent_macroponent display_value="Catalog Item Page (candidate)">9245d8930fd22a90afebf5ae58325e98</parent_macroponent>
         <source_component/>
         <source_da display_value="navigation">d46f400473211010c342d5fdbdf6a7cf</source_da>
         <source_element_id>data_row_1</source_element_id>

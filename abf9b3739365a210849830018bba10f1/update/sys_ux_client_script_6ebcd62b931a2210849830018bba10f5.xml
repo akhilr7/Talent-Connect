@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Dashboard overview">a2bc5ee7931a2210849830018bba1098</macroponent>
+        <macroponent display_value="candidate">a2bc5ee7931a2210849830018bba1098</macroponent>
         <name>Navigate to dashboard from card</name>
         <preset/>
         <required_translations>[]</required_translations>

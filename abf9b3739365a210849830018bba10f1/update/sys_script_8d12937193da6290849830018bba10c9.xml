@@ -5,14 +5,14 @@
         <action_delete>false</action_delete>
         <action_insert>true</action_insert>
         <action_query>false</action_query>
-        <action_update>false</action_update>
+        <action_update>true</action_update>
         <active>false</active>
         <add_message>false</add_message>
         <advanced>true</advanced>
         <change_fields>false</change_fields>
         <client_callable>false</client_callable>
-        <collection>sysapproval_approver</collection>
-        <condition>current.approval == 'approved' || current.approval == 'rejected'</condition>
+        <collection>x_1759476_tal_con_candidate_job</collection>
+        <condition/>
         <description/>
         <execute_function>false</execute_function>
         <filter_condition/>
@@ -27,43 +27,36 @@
         <rest_service_text/>
         <rest_variables/>
         <role_conditions/>
-        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
 
 
-var target = new GlideRecord('x_1759476_tal_con_candidate_job');
-    if (target.get(current.sysapproval)) {
+        var journalGr = new GlideRecord("sys_journal_field");
+        journalGr.addQuery('element_id', current.sys_id);
+        journalGr.addQuery('element', 'comments'); // or 'comments'
+        journalGr.orderByDesc('sys_created_on'); // Get the most recent note
+        journalGr.setLimit(1); // Only the latest one
+        journalGr.query();
 
-        // Append approver's comment to the comments field
-        if (current.comments) {
-            target.comments = (target.comments ? target.comments + '\n' : '') +
-                              'Approver: ' + current.approver.getDisplayValue() +
-                              ' (' + current.approval + ')\n' +
-                              current.comments + '\n';
-        } else {
-            target.comments = (target.comments ? target.comments + '\n' : '') +
-                              'Approver: ' + current.approver.getDisplayValue() +
-                              ' (' + current.approval + ')\nNo comment provided.\n';
+        if (journalGr.next()) {
+            current.comment =  journalGr.getValue('value');
+            gs.info('Latest work note: ' + current.comment);
         }
-
-        target.update();
-    }
-
-})(current, previous);]]></script>
+    });]]></script>
         <sys_class_name>sys_script</sys_class_name>
         <sys_created_by>arthi02</sys_created_by>
         <sys_created_on>2025-06-23 19:00:40</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8d12937193da6290849830018bba10c9</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>Copy Comments - talent -after</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_8d12937193da6290849830018bba10c9</sys_update_name>
-        <sys_updated_by>arthi02</sys_updated_by>
-        <sys_updated_on>2025-06-23 19:05:20</sys_updated_on>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-17 20:13:49</sys_updated_on>
         <template/>
         <when>after</when>
     </sys_script>

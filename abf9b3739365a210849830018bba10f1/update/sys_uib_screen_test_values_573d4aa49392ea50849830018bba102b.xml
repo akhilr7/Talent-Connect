@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
     <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
         <macroponent_config/>
-        <screen display_value="Default">d33d4aa49392ea50849830018bba1028</screen>
+        <screen display_value="login page">d33d4aa49392ea50849830018bba1028</screen>
         <sys_class_name>sys_uib_screen_test_values</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-19 16:45:18</sys_created_on>

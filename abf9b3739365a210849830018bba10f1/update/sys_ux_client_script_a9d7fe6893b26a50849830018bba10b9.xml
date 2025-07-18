@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Record page 3 column layout">4dd7be6893b26a50849830018bba10c3</macroponent>
+        <macroponent display_value="Default">4dd7be6893b26a50849830018bba10c3</macroponent>
         <name>Multitask Selector - On Tasks Search Returned</name>
         <preset/>
         <required_translations>[

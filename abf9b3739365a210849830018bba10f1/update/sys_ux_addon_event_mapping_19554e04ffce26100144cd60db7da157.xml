@@ -4,7 +4,7 @@
         <controller/>
         <description/>
         <name>Request Navigation</name>
-        <parent_macroponent display_value="Landing Page">9d554e04dcce2610081e15800c153457</parent_macroponent>
+        <parent_macroponent display_value="Welcome Page">9d554e04dcce2610081e15800c153457</parent_macroponent>
         <source_component/>
         <source_da display_value="navigation">d46f400473211010c342d5fdbdf6a7cf</source_da>
         <source_element_id>data_row_2</source_element_id>

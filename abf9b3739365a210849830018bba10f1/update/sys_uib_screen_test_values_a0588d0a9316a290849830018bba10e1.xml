@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
     <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
         <macroponent_config/>
-        <screen display_value="Default">6c588d0a9316a290849830018bba10dd</screen>
+        <screen display_value="List Of Jobs">6c588d0a9316a290849830018bba10dd</screen>
         <sys_class_name>sys_uib_screen_test_values</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-24 03:35:05</sys_created_on>

@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Standard record page">bf5d553893fe6a50849830018bba10e9</macroponent>
+        <macroponent display_value="Default">bf5d553893fe6a50849830018bba10e9</macroponent>
         <name>viewport_gph/initiallyCollapsed</name>
         <preset/>
         <required_translations>[]</required_translations>

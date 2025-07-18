@@ -121,7 +121,7 @@
         ]
     }
 ]</event_mappings>
-        <macroponent display_value="Default">39ca884e93de6290849830018bba104f</macroponent>
+        <macroponent display_value="Candidate List page">39ca884e93de6290849830018bba104f</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

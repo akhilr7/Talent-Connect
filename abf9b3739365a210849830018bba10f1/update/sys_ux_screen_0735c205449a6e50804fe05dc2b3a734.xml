@@ -366,7 +366,7 @@
         ]
     }
 ]</event_mappings>
-        <macroponent display_value="Landing Page">4335c205b89a6e50de43f53028a16361</macroponent>
+        <macroponent display_value="Landing Page ">4335c205b89a6e50de43f53028a16361</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",

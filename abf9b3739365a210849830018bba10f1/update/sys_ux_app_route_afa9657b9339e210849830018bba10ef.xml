@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
     <sys_ux_app_route action="INSERT_OR_UPDATE">
-        <app_config display_value="TalentConnect Workspace">0336657b9339e210849830018bba1070</app_config>
+        <app_config/>
         <description/>
         <extension_point/>
         <fields>table,sysid</fields>

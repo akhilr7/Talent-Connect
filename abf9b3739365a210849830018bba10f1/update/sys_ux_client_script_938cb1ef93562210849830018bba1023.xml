@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Catalog Item Page (candidate)">cf8c39af93562210849830018bba10fc</macroponent>
+        <macroponent display_value="Catalog Item Page (Mapping)">cf8c39af93562210849830018bba10fc</macroponent>
         <name>Related item page redirection</name>
         <preset/>
         <required_translations>[]</required_translations>

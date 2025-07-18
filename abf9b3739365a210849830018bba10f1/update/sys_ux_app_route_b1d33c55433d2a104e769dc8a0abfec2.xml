@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
     <sys_ux_app_route action="INSERT_OR_UPDATE">
-        <app_config display_value="Talent Connect App Config">bdd33c55853d2a108355655c1c951c9b</app_config>
+        <app_config/>
         <description/>
         <extension_point/>
         <fields>sysId,table</fields>

@@ -2,7 +2,7 @@
     <sys_ux_client_script action="INSERT_OR_UPDATE">
         <controller_preset/>
         <includes/>
-        <macroponent display_value="Landing Page">da45d8934ad22a9057a0408fee3ae298</macroponent>
+        <macroponent display_value="Landing Page ">da45d8934ad22a9057a0408fee3ae298</macroponent>
         <name>Fetch my requests</name>
         <preset/>
         <required_translations>[ {

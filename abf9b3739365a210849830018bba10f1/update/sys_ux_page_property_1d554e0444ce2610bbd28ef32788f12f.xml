@@ -6,7 +6,7 @@
         <page display_value="Talent Connect">9d554e0442ce26104742a5eae95c6d27</page>
         <required_translations>[]</required_translations>
         <route display_value="Search Page">5d554e0487ce26100373a0f2dcccf54f</route>
-        <suffix/>
+        <suffix>chrome_header</suffix>
         <sys_class_name>sys_ux_page_property</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-06-05 16:38:09</sys_created_on>

@@ -6,7 +6,7 @@
         <page display_value="Talent Connect Portal">4335c205609a6e5087998943816a1831</page>
         <required_translations/>
         <route/>
-        <suffix/>
+        <suffix>global_search_configurations</suffix>
         <sys_class_name>sys_ux_page_property</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-21 05:27:19</sys_created_on>

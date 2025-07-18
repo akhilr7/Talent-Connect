@@ -33,13 +33,13 @@
         <image_width/>
         <size_bytes>12910</size_bytes>
         <size_compressed>5492</size_compressed>
-        <state>pending</state>
+        <state>available</state>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-21 05:27:19</sys_created_on>
         <sys_id>cf35c205a49a6e50d92ce53157edbf68</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>parvathi03</sys_updated_by>
-        <sys_updated_on>2025-06-21 05:27:19</sys_updated_on>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>guest</sys_updated_by>
+        <sys_updated_on>2025-06-30 15:41:10</sys_updated_on>
         <table_name>ZZ_YYdb_image</table_name>
         <table_sys_id>8335c205409a6e50f2ac236d32623969</table_sys_id>
     </sys_attachment>

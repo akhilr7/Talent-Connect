@@ -19,23 +19,23 @@
         <sys_updated_on>2025-06-20 17:01:32</sys_updated_on>
     </sys_ux_theme_asset>
     <sys_attachment action="INSERT_OR_UPDATE">
-        <average_image_color/>
+        <average_image_color>#c5c9cf</average_image_color>
         <chunk_size_bytes>700000</chunk_size_bytes>
         <compressed>true</compressed>
         <content_type>image/jpeg</content_type>
         <file_name>revelconsultingservices_logo.jpeg</file_name>
         <hash>d8c663edb1ca286a20ebff537864574e775000b38503d296eb95d2054167fe23</hash>
-        <image_height/>
-        <image_width/>
+        <image_height>200</image_height>
+        <image_width>200</image_width>
         <size_bytes>5246</size_bytes>
         <size_compressed>4699</size_compressed>
-        <state>pending</state>
+        <state>available</state>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-20 17:04:39</sys_created_on>
         <sys_id>ec4b97b4931e2e50849830018bba1046</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>parvathi03</sys_updated_by>
-        <sys_updated_on>2025-06-20 17:04:39</sys_updated_on>
+        <sys_updated_on>2025-06-20 17:04:40</sys_updated_on>
         <table_name>sys_ux_theme_asset</table_name>
         <table_sys_id>967adf34931e2e50849830018bba1047</table_sys_id>
     </sys_attachment>

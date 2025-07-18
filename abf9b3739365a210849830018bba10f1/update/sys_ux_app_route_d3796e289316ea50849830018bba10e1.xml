@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
     <sys_ux_app_route action="INSERT_OR_UPDATE">
-        <app_config display_value="Talent Connect Portal">b138aa289316ea50849830018bba108d</app_config>
+        <app_config/>
         <description/>
         <extension_point/>
         <fields/>
