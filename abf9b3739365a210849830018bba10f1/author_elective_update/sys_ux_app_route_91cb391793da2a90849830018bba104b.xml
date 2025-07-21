@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config/>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>Knowledge Article Template Selector Modal</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent>
+        <parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id>
+        <route_type>kb_template_selector_modal</route_type>
+        <screen_type display_value="Knowledge Article Template Selector Modal">1df7d1fc475a511052aee522736d430e</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_id>91cb391793da2a90849830018bba104b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge Article Template Selector Modal</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_91cb391793da2a90849830018bba104b</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=91cb391793da2a90849830018bba104b"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_app_route_91cb391793da2a90849830018bba104b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config/><description/><extension_point/><fields>table</fields><icon/><name>Knowledge Article Template Selector Modal</name><optional_parameters/><order>0</order><parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent><parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id><route_type>kb_template_selector_modal</route_type><screen_type display_value="Knowledge Article Template Selector Modal">1df7d1fc475a511052aee522736d430e</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-28 04:32:17</sys_created_on><sys_id>91cb391793da2a90849830018bba104b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Knowledge Article Template Selector Modal</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_91cb391793da2a90849830018bba104b</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-28 04:32:17</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=91cb391793da2a90849830018bba104b"/></record_update>]]></payload>
+        <payload_hash>2094040816</payload_hash>
+        <record_name>Knowledge Article Template Selector Modal</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_id>99cb391793da2a90849830018bba104d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b4cebcf60000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>9dcb391766da2a905237560c047a614c</update_guid>
+        <update_guid_history>9dcb391766da2a905237560c047a614c:2094040816</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 05:21:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>822e0fe14a0642a88159dca07cc55f79</sys_id>
+        <sys_metadata>91cb391793da2a90849830018bba104b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge Article Template Selector Modal</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_91cb391793da2a90849830018bba104b</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_91cb391793da2a90849830018bba104b">99cb391793da2a90849830018bba104d</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 05:21:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

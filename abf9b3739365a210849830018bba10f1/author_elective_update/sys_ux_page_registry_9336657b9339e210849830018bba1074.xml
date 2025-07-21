@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_page_registry">
+    <sys_ux_page_registry action="DELETE">
+        <active>true</active>
+        <admin_panel>0336657b9339e210849830018bba1070</admin_panel>
+        <admin_panel_table>sys_ux_app_config</admin_panel_table>
+        <auth_routes/>
+        <page/>
+        <parent_app display_value="Unified Navigation app shell">c86a62e2c7022010099a308dc7c26022</parent_app>
+        <path>talentconnect-workspace</path>
+        <root_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</root_macroponent>
+        <sys_class_name>sys_ux_page_registry</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-04 19:43:46</sys_created_on>
+        <sys_id>9336657b9339e210849830018bba1074</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TalentConnect Workspace</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_page_registry_9336657b9339e210849830018bba1074</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-04 19:43:46</sys_updated_on>
+        <title>TalentConnect Workspace</title>
+    </sys_ux_page_registry>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_page_registry_9336657b9339e210849830018bba1074</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_page_registry"><sys_ux_page_registry action="INSERT_OR_UPDATE"><active>true</active><admin_panel>0336657b9339e210849830018bba1070</admin_panel><admin_panel_table>sys_ux_app_config</admin_panel_table><auth_routes/><page/><parent_app display_value="Unified Navigation app shell">c86a62e2c7022010099a308dc7c26022</parent_app><path>talentconnect-workspace</path><root_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</root_macroponent><sys_class_name>sys_ux_page_registry</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-04 19:43:46</sys_created_on><sys_id>9336657b9339e210849830018bba1074</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TalentConnect Workspace</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_page_registry_9336657b9339e210849830018bba1074</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-04 19:43:46</sys_updated_on><title>TalentConnect Workspace</title></sys_ux_page_registry></record_update>]]></payload>
+        <payload_hash>75558398</payload_hash>
+        <record_name>TalentConnect Workspace</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-04 19:43:46</sys_created_on>
+        <sys_id>1f36e5bb9339e210849830018bba10a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1973c789a9f0000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-04 19:43:46</sys_updated_on>
+        <type>UX Application</type>
+        <update_guid>1336e5bb4239e210f24317d1efaa80a3</update_guid>
+        <update_guid_history>1336e5bb4239e210f24317d1efaa80a3:75558398</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-04 21:17:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_registry">sys_ux_page_registry</sys_db_object>
+        <sys_id>4594af7835c7495babd9072205b3f239</sys_id>
+        <sys_metadata>9336657b9339e210849830018bba1074</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TalentConnect Workspace</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_page_registry_9336657b9339e210849830018bba1074</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_registry_9336657b9339e210849830018bba1074">1f36e5bb9339e210849830018bba10a3</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-04 21:17:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="DELETE">
+        <inactive>false</inactive>
+        <order>1</order>
+        <published_ref/>
+        <question display_value="Candidate Status">3249d04993526e50849830018bba1005</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:35:41</sys_created_on>
+        <sys_id>f249d04993526e50849830018bba100f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Selected</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>question_choice_f249d04993526e50849830018bba100f</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:35:41</sys_updated_on>
+        <text>Selected</text>
+        <value>selected</value>
+    </question_choice>
+    <fx_price action="DELETE" query="id=f249d04993526e50849830018bba100f"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>question_choice_f249d04993526e50849830018bba100f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice"><question_choice action="INSERT_OR_UPDATE"><inactive>false</inactive><order>1</order><published_ref/><question display_value="Candidate Status">3249d04993526e50849830018bba1005</question><sys_class_name>question_choice</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-20 21:35:41</sys_created_on><sys_id>f249d04993526e50849830018bba100f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Selected</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>question_choice_f249d04993526e50849830018bba100f</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-20 21:35:41</sys_updated_on><text>Selected</text><value>selected</value></question_choice><fx_price action="delete_multiple" query="id=f249d04993526e50849830018bba100f"/></record_update>]]></payload>
+        <payload_hash>-1469954764</payload_hash>
+        <record_name>Selected</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:35:41</sys_created_on>
+        <sys_id>3a49d04993526e50849830018bba1015</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1978f44d31f0000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:35:41</sys_updated_on>
+        <type>Question Choice</type>
+        <update_guid>fa49d04995526e5055e03bc5af0c8e14</update_guid>
+        <update_guid_history>fa49d04995526e5055e03bc5af0c8e14:-1469954764</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Selected">082440559316ae50849830018bba10bc</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 14:41:42</sys_created_on>
+        <sys_db_object display_value="" name="question_choice">question_choice</sys_db_object>
+        <sys_id>7ac8a8c4d3544f90b070255b61b97f90</sys_id>
+        <sys_metadata>f249d04993526e50849830018bba100f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Selected</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>question_choice_f249d04993526e50849830018bba100f</sys_update_name>
+        <sys_update_version display_value="question_choice_f249d04993526e50849830018bba100f">3a49d04993526e50849830018bba1015</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 14:41:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

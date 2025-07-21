@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Service Operations Workspace">4d69d0ed73c4301045216238edf6a7ea</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table,sysId,pageTitle,pageSubTitle,useDomain</fields>
+        <icon/>
+        <name>Interceptor</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent>
+        <parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id>
+        <route_type>interceptor</route_type>
+        <screen_type display_value="Interceptor">9f5b1c8b0b8330106237818393673a6c</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_id>ddcb391793da2a90849830018bba1050</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Interceptor</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_ddcb391793da2a90849830018bba1050</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=ddcb391793da2a90849830018bba1050"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_app_route_ddcb391793da2a90849830018bba1050</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Service Operations Workspace">4d69d0ed73c4301045216238edf6a7ea</app_config><description/><extension_point/><fields>table,sysId,pageTitle,pageSubTitle,useDomain</fields><icon/><name>Interceptor</name><optional_parameters/><order>0</order><parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent><parent_macroponent_composition_element_id>modalContainerViewport</parent_macroponent_composition_element_id><route_type>interceptor</route_type><screen_type display_value="Interceptor">9f5b1c8b0b8330106237818393673a6c</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-28 04:32:17</sys_created_on><sys_id>ddcb391793da2a90849830018bba1050</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Interceptor</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_ddcb391793da2a90849830018bba1050</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-28 04:32:17</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=ddcb391793da2a90849830018bba1050"/></record_update>]]></payload>
+        <payload_hash>1405732629</payload_hash>
+        <record_name>Interceptor</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_id>55cb391793da2a90849830018bba1053</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b4cebd270000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>59cb391719da2a904f14c97ebe50d352</update_guid>
+        <update_guid_history>59cb391719da2a904f14c97ebe50d352:1405732629</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 05:21:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>e2de7aa6085d446d8ce50b1a92071de9</sys_id>
+        <sys_metadata>ddcb391793da2a90849830018bba1050</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Interceptor</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_ddcb391793da2a90849830018bba1050</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_ddcb391793da2a90849830018bba1050">55cb391793da2a90849830018bba1053</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 05:21:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

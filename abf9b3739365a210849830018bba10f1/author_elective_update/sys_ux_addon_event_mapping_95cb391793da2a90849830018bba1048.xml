@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping">
+    <sys_ux_addon_event_mapping action="DELETE">
+        <active>true</active>
+        <controller/>
+        <description>Knowledge List Open Record</description>
+        <name>Knowledge List Open Record</name>
+        <parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent>
+        <source_component/>
+        <source_da display_value="create_new">ba4a8dfa535b10108ce6ddeeff7b1253</source_da>
+        <source_element_id>list</source_element_id>
+        <sys_class_name>sys_ux_addon_event_mapping</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>95cb391793da2a90849830018bba1048</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge List Open Record</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_addon_event_mapping_95cb391793da2a90849830018bba1048</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+        <target_event display_value="LIST#NAV_ITEM_SELECTED">8c1321d50f1310107d20409dc4767e52</target_event>
+        <target_payload_mapping>{
+    "container": {
+        "external": {
+            "binding": {
+                "address": [
+                    "external"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "fields": {
+            "binding": {
+                "address": [
+                    "fields"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "multiInstField": {
+            "binding": {
+                "address": [
+                    "multiInstField"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "params": {
+            "binding": {
+                "address": [
+                    "params"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "passiveNavigation": {
+            "binding": {
+                "address": [
+                    "passiveNavigation"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "redirect": {
+            "binding": {
+                "address": [
+                    "redirect"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "route": {
+            "binding": {
+                "address": [
+                    "route"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "title": {
+            "binding": {
+                "address": [
+                    "title"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        }
+    },
+    "type": "MAP_CONTAINER"
+}</target_payload_mapping>
+    </sys_ux_addon_event_mapping>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_addon_event_mapping_95cb391793da2a90849830018bba1048</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_addon_event_mapping"><sys_ux_addon_event_mapping action="INSERT_OR_UPDATE"><active>true</active><controller/><description>Knowledge List Open Record</description><name>Knowledge List Open Record</name><parent_macroponent display_value="List">cdcbf51793da2a90849830018bba10d9</parent_macroponent><source_component/><source_da display_value="create_new">ba4a8dfa535b10108ce6ddeeff7b1253</source_da><source_element_id>list</source_element_id><sys_class_name>sys_ux_addon_event_mapping</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-28 04:32:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>95cb391793da2a90849830018bba1048</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Knowledge List Open Record</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_addon_event_mapping_95cb391793da2a90849830018bba1048</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-28 04:32:17</sys_updated_on><target_event display_value="LIST#NAV_ITEM_SELECTED">8c1321d50f1310107d20409dc4767e52</target_event><target_payload_mapping>{
+    "container": {
+        "external": {
+            "binding": {
+                "address": [
+                    "external"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "fields": {
+            "binding": {
+                "address": [
+                    "fields"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "multiInstField": {
+            "binding": {
+                "address": [
+                    "multiInstField"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "params": {
+            "binding": {
+                "address": [
+                    "params"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "passiveNavigation": {
+            "binding": {
+                "address": [
+                    "passiveNavigation"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "redirect": {
+            "binding": {
+                "address": [
+                    "redirect"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "route": {
+            "binding": {
+                "address": [
+                    "route"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        },
+        "title": {
+            "binding": {
+                "address": [
+                    "title"
+                ]
+            },
+            "type": "EVENT_PAYLOAD_BINDING"
+        }
+    },
+    "type": "MAP_CONTAINER"
+}</target_payload_mapping></sys_ux_addon_event_mapping></record_update>]]></payload>
+        <payload_hash>-1311245198</payload_hash>
+        <record_name>Knowledge List Open Record</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 04:32:17</sys_created_on>
+        <sys_id>99cb391793da2a90849830018bba104a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b4cebcda0000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 04:32:17</sys_updated_on>
+        <type>UX Add-on Event Mapping</type>
+        <update_guid>9dcb39176cda2a906a4144100efb5b49</update_guid>
+        <update_guid_history>9dcb39176cda2a906a4144100efb5b49:-1311245198</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 05:21:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_addon_event_mapping">sys_ux_addon_event_mapping</sys_db_object>
+        <sys_id>010529cd3b8248fe856c17c4b28b5109</sys_id>
+        <sys_metadata>95cb391793da2a90849830018bba1048</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Knowledge List Open Record</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_addon_event_mapping_95cb391793da2a90849830018bba1048</sys_update_name>
+        <sys_update_version display_value="sys_ux_addon_event_mapping_95cb391793da2a90849830018bba1048">99cb391793da2a90849830018bba104a</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 05:21:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

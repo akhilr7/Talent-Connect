@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="DELETE">
+        <inactive>false</inactive>
+        <order>3</order>
+        <published_ref/>
+        <question display_value="Candidate Status">3249d04993526e50849830018bba1005</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:35:41</sys_created_on>
+        <sys_id>3e49d04993526e50849830018bba101c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Rejected</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>question_choice_3e49d04993526e50849830018bba101c</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:35:41</sys_updated_on>
+        <text>Rejected</text>
+        <value>rejected</value>
+    </question_choice>
+    <fx_price action="DELETE" query="id=3e49d04993526e50849830018bba101c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>question_choice_3e49d04993526e50849830018bba101c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice"><question_choice action="INSERT_OR_UPDATE"><inactive>false</inactive><order>3</order><published_ref/><question display_value="Candidate Status">3249d04993526e50849830018bba1005</question><sys_class_name>question_choice</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-20 21:35:41</sys_created_on><sys_id>3e49d04993526e50849830018bba101c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Rejected</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>question_choice_3e49d04993526e50849830018bba101c</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-20 21:35:41</sys_updated_on><text>Rejected</text><value>rejected</value></question_choice><fx_price action="delete_multiple" query="id=3e49d04993526e50849830018bba101c"/></record_update>]]></payload>
+        <payload_hash>694541727</payload_hash>
+        <record_name>Rejected</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:35:42</sys_created_on>
+        <sys_id>3249d04993526e50849830018bba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1978f44d3d60000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:35:42</sys_updated_on>
+        <type>Question Choice</type>
+        <update_guid>3649d04992526e50b383765a4ee5d922</update_guid>
+        <update_guid_history>3649d04992526e50b383765a4ee5d922:694541727</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Rejected">802440559316ae50849830018bba10b7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 14:41:42</sys_created_on>
+        <sys_db_object display_value="" name="question_choice">question_choice</sys_db_object>
+        <sys_id>0b84ec4a467a4cde80df5995d791ec89</sys_id>
+        <sys_metadata>3e49d04993526e50849830018bba101c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Rejected</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>question_choice_3e49d04993526e50849830018bba101c</sys_update_name>
+        <sys_update_version display_value="question_choice_3e49d04993526e50849830018bba101c">3249d04993526e50849830018bba1023</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 14:41:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
