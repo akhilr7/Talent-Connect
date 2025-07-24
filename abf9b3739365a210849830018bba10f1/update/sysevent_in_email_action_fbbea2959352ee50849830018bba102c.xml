@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_in_email_action">
     <sysevent_in_email_action action="INSERT_OR_UPDATE">
         <action>record_action</action>
-        <active>true</active>
+        <active>false</active>
         <assignment_operator/>
         <condition_script/>
         <description/>
@@ -12,6 +12,7 @@
         <from/>
         <name>Talentconnect -New</name>
         <order>100</order>
+        <redact_action>false</redact_action>
         <reply_email/>
         <required_roles/>
         <script><![CDATA[(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {
@@ -78,15 +79,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fbbea2959352ee50849830018bba102c</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_name>Talentconnect -New</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sysevent_in_email_action_fbbea2959352ee50849830018bba102c</sys_update_name>
-        <sys_updated_by>arthi02</sys_updated_by>
-        <sys_updated_on>2025-06-23 18:00:29</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-23 17:24:51</sys_updated_on>
         <table>x_1759476_tal_con_candidate_job</table>
         <template/>
         <type>reply</type>

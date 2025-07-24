@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="24846cd73b7226506e40ad9c73e45a3c" extends="sys_import_set_row" label="candidate importset" max_length="40" name="x_1759476_tal_con_candidate_importset" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=First Name" label="First Name" max_length="40" name="u_first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Candidate ID" label="Candidate ID" max_length="40" name="u_candidate_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Resume" label="Resume" max_length="40" name="u_resume" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Last Name" label="Last Name" max_length="40" name="u_last_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email " max_length="40" name="u_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone" label="Phone " max_length="40" name="u_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Linked In ID" label="Linked In ID " max_length="40" name="u_linked_in_id" type="string"/>
+    </element>
+</database>
