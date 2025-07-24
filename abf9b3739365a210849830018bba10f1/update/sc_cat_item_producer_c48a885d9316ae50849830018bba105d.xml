@@ -47,7 +47,7 @@
         <omit_price>false</omit_price>
         <order>0</order>
         <ordered_item_link/>
-        <owner display_value="Parvathi Bonthu">f35cfd7e93552210849830018bba1068</owner>
+        <owner display_value="">f35cfd7e93552210849830018bba1068</owner>
         <picture/>
         <post_insert_script><![CDATA[/**
 * This script is executed after the record is generated. 

@@ -3,7 +3,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>number</element>
-            <list_id display_value="x_1759476_tal_con_job_requirement" element="NULL" name="x_1759476_tal_con_job_requirement" parent="NULL" relationship="NULL" sys_domain="global" view="285090639820221055904c91e2b654a9">1845e4cd93b5e610849830018bba10bd</list_id>
+            <list_id display_value="x_1759476_tal_con_job_requirement" element="NULL" name="x_1759476_tal_con_job_requirement" parent="NULL" relationship="NULL" sys_domain="global" view="bc79d2423b3122108ee099dc73e45a8d">1845e4cd93b5e610849830018bba10bd</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
@@ -40,7 +40,7 @@
             <sys_updated_by>sangeetha01</sys_updated_by>
             <sys_updated_on>2025-05-27 01:56:33</sys_updated_on>
             <sys_user/>
-            <view display_value="Reference List" name="sys_ref_list">285090639820221055904c91e2b654a9</view>
+            <view display_value="Reference List" name="sys_ref_list">bc79d2423b3122108ee099dc73e45a8d</view>
             <view_name/>
         </sys_ui_list>
     </sys_ui_list>

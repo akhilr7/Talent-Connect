@@ -3,7 +3,7 @@
         <background_color/>
         <cache_expiration_time>0</cache_expiration_time>
         <card_bg_image/>
-        <created_by_user display_value="Parvathi Bonthu">f35cfd7e93552210849830018bba1068</created_by_user>
+        <created_by_user display_value="">f35cfd7e93552210849830018bba1068</created_by_user>
         <created_on>2025-06-29 01:36:55</created_on>
         <dashboard display_value="Candidate dashboard">1e3d16af93d62210849830018bba10c0</dashboard>
         <edit_locked/>
@@ -41,7 +41,7 @@
         <sys_update_name>par_dashboard_user_metadata_163d926b931a2210849830018bba1078</sys_update_name>
         <sys_updated_by>parvathi03</sys_updated_by>
         <sys_updated_on>2025-06-29 01:36:55</sys_updated_on>
-        <updated_by_user display_value="Parvathi Bonthu">f35cfd7e93552210849830018bba1068</updated_by_user>
+        <updated_by_user display_value="">f35cfd7e93552210849830018bba1068</updated_by_user>
         <use_custom_tab_colors>false</use_custom_tab_colors>
     </par_dashboard_user_metadata>
 </record_update>

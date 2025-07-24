@@ -12,6 +12,7 @@
         <from/>
         <name>Talent connect - Reply Email</name>
         <order>100</order>
+        <redact_action>false</redact_action>
         <reply_email/>
         <required_roles/>
         <script><![CDATA[(function runAction(/*GlideRecord*/ current, /*GlideRecord*/ event, /*EmailWrapper*/ email, /*ScopedEmailLogger*/ logger, /*EmailClassifier*/ classifier) {

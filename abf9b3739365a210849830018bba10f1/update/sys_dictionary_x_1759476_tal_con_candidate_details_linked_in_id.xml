@@ -13,7 +13,7 @@
         <choice/>
         <choice_field/>
         <choice_table/>
-        <column_label>Linked In ID </column_label>
+        <column_label>Linked In ID</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -52,7 +52,7 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>arthi02</sys_created_by>
         <sys_created_on>2025-05-23 22:22:50</sys_created_on>
-        <sys_name>Linked In ID </sys_name>
+        <sys_name>Linked In ID</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>

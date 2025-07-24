@@ -52,7 +52,7 @@
         <update_guid_history>3a63c48c4375a210f730eb2dc5b0b2b2:312910859</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Job requirement">2335ff4193f52a10849830018bba10ea</sys_audit_delete>
+        <sys_audit_delete display_value="">2335ff4193f52a10849830018bba10ea</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-05-27 17:05:16</sys_created_on>

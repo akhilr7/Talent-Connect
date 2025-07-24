@@ -174,7 +174,7 @@
         <update_guid_history>b649d049fb526e5060535411dac16a39:786609364</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Final Pay (per hour)">d07340159316ae50849830018bba10d2</sys_audit_delete>
+        <sys_audit_delete display_value="">d07340159316ae50849830018bba10d2</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-21 14:38:42</sys_created_on>

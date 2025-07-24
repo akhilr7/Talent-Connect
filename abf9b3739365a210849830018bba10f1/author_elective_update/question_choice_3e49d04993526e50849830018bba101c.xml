@@ -46,7 +46,7 @@
         <update_guid_history>3649d04992526e50b383765a4ee5d922:694541727</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Rejected">802440559316ae50849830018bba10b7</sys_audit_delete>
+        <sys_audit_delete display_value="">802440559316ae50849830018bba10b7</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-21 14:41:42</sys_created_on>

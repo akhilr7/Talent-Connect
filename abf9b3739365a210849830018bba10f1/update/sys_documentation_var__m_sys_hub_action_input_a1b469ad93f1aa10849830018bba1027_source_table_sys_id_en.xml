@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="source_table_sys_id" label="Source Table Sys ID" language="en" table="var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>source_table_sys_id</element>
+            <help/>
+            <hint/>
+            <label>Source Table Sys ID</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>sangeetha01</sys_created_by>
+            <sys_created_on>2025-05-28 19:56:55</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Source Table Sys ID</sys_name>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027_source_table_sys_id_en</sys_update_name>
+            <sys_updated_by>sangeetha01</sys_updated_by>
+            <sys_updated_on>2025-05-28 19:56:55</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

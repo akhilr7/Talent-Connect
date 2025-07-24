@@ -87,7 +87,7 @@
         <update_guid_history>a3cbdc17dcf92210aa5e44e3e0d24c34:-270594329,afcbdc17e0f922104fc49a8c2148cd2e:-303592712,e7cbdc1769f92210381676fec691a52c:-625713302,bf8b9817b7f922106fe0253277250e46:-944368071,da189013ddf92210e7ed53a398d0322d:215715262,5e1894df1cb92210b364cffeeb8dbbfb:-1367074597,961894dfc0b92210687a14b68589faf9:-2036523031,9108d4dfb2b92210a09c24990a1a95ca:1843633682,6ded73cf49392210a12bfb52b2be8fbb:-387479565,5d7f634f94f52210645c834dd25f4217:1209549203,dd7f6b0f98f52210a26c0182a6c040c8:-800762100,197f6b0f19f52210dc252b919b37c5c6:-1857547110,7d6faf0fe0f5221045888667745c1df3:-7673810</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="reject.png">b68cbdb793b9e210849830018bba1076</sys_audit_delete>
+        <sys_audit_delete display_value="">b68cbdb793b9e210849830018bba1076</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-04 21:21:14</sys_created_on>

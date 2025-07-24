@@ -66,7 +66,7 @@
         <update_guid_history>e697134d21352a1006ad8874fb6bf7b0:1478168448</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="All Jobs">8bc4bb4193f52a10849830018bba1092</sys_audit_delete>
+        <sys_audit_delete display_value="">8bc4bb4193f52a10849830018bba1092</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>arthi02</sys_created_by>
         <sys_created_on>2025-05-27 17:03:19</sys_created_on>

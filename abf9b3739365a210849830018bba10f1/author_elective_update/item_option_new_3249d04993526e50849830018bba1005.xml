@@ -174,7 +174,7 @@
         <update_guid_history>fe49d04958526e50089f3903a84bab0d:1407122438</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Candidate Status">882448159316ae50849830018bba105a</sys_audit_delete>
+        <sys_audit_delete display_value="">882448159316ae50849830018bba105a</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-06-21 14:41:42</sys_created_on>
