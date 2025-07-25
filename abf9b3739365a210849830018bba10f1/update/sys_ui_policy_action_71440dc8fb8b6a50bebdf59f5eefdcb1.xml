@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>vendor_name</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-25 04:56:40</sys_created_on>
+        <sys_id>71440dc8fb8b6a50bebdf59f5eefdcb1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vendor_name</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ui_policy_action_71440dc8fb8b6a50bebdf59f5eefdcb1</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-25 04:56:40</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <ui_policy display_value="source vendor show vendor details">b1440dc8fb8b6a50bebdf59f5eefdcad</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+</record_update>

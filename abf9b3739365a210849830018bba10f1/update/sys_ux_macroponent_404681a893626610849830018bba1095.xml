@@ -234,7 +234,9 @@
                                                                                     },
                                                                                     "navigationOptions": {
                                                                                         "type": "JSON_LITERAL",
-                                                                                        "value": null
+                                                                                        "value": {
+                                                                                            "navigateExternal": true
+                                                                                        }
                                                                                     },
                                                                                     "params": {
                                                                                         "type": "JSON_LITERAL",
@@ -527,7 +529,7 @@
                                                             },
                                                             "maxColumns": {
                                                                 "type": "JSON_LITERAL",
-                                                                "value": 5
+                                                                "value": ""
                                                             },
                                                             "menuSelection": {
                                                                 "type": "JSON_LITERAL",
@@ -710,8 +712,16 @@
                                                                                     "fields": {
                                                                                         "container": {
                                                                                             "sysId": {
+                                                                                                "binding": {
+                                                                                                    "address": [
+                                                                                                        "sysId"
+                                                                                                    ]
+                                                                                                },
+                                                                                                "type": "EVENT_PAYLOAD_BINDING"
+                                                                                            },
+                                                                                            "table": {
                                                                                                 "type": "JSON_LITERAL",
-                                                                                                "value": "b41be3f8935e2e50849830018bba105d"
+                                                                                                "value": "x_1759476_tal_con_candidate_details"
                                                                                             }
                                                                                         },
                                                                                         "type": "MAP_CONTAINER"
@@ -722,7 +732,9 @@
                                                                                     },
                                                                                     "navigationOptions": {
                                                                                         "type": "JSON_LITERAL",
-                                                                                        "value": null
+                                                                                        "value": {
+                                                                                            "navigateExternal": true
+                                                                                        }
                                                                                     },
                                                                                     "params": {
                                                                                         "type": "JSON_LITERAL",
@@ -738,7 +750,7 @@
                                                                                     },
                                                                                     "route": {
                                                                                         "type": "JSON_LITERAL",
-                                                                                        "value": "catalog"
+                                                                                        "value": "record-page"
                                                                                     },
                                                                                     "targetRoute": {
                                                                                         "type": "JSON_LITERAL",
@@ -3805,14 +3817,14 @@
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-07-01 21:50:51</sys_created_on>
         <sys_id>404681a893626610849830018bba1095</sys_id>
-        <sys_mod_count>28</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_name>can</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_macroponent_404681a893626610849830018bba1095</sys_update_name>
-        <sys_updated_by>parvathi03</sys_updated_by>
-        <sys_updated_on>2025-07-14 16:51:52</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-25 14:47:54</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=404681a893626610849830018bba1095"/>
 </record_update>
