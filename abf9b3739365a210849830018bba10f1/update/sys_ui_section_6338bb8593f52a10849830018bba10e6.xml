@@ -3,42 +3,70 @@
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>vendor_name</element>
             <position>0</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 17:18:23</sys_created_on>
-            <sys_id>7f38fb8593f52a10849830018bba1056</sys_id>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-07-29 10:28:04</sys_created_on>
+            <sys_id>d7767a91fb0bee50bebdf59f5eefdc1e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 17:18:23</sys_updated_on>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-07-29 10:28:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vendor_offered_rate_type</element>
+            <position>1</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-07-29 10:28:04</sys_created_on>
+            <sys_id>df767a91fb0bee50bebdf59f5eefdc1e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-07-29 10:28:04</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>1</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 17:18:23</sys_created_on>
-            <sys_id>f338fb8593f52a10849830018bba1057</sys_id>
+            <position>2</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-07-29 10:28:04</sys_created_on>
+            <sys_id>d7767a91fb0bee50bebdf59f5eefdc1f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 17:18:23</sys_updated_on>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-07-29 10:28:04</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>vendor_fee</element>
-            <position>2</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 17:18:23</sys_created_on>
-            <sys_id>7b38fb8593f52a10849830018bba1057</sys_id>
+            <position>3</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-07-29 10:28:04</sys_created_on>
+            <sys_id>df767a91fb0bee50bebdf59f5eefdc1f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 17:18:23</sys_updated_on>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-07-29 10:28:04</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>vedor_offered_percentage_rate</element>
+            <position>4</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-07-29 10:28:04</sys_created_on>
+            <sys_id>d7767a91fb0bee50bebdf59f5eefdc20</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-07-29 10:28:04</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
