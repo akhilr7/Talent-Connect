@@ -8,15 +8,14 @@
         <global>true</global>
         <isolate_script>true</isolate_script>
         <messages/>
-        <name>Onchange of pay</name>
+        <name>Onchange of vendor fee(in currency)</name>
         <order/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
     if (isLoading || newValue === '') {
         return;
     }
 
-
-    var payStr = g_form.getValue('pay');
+  var payStr = g_form.getValue('pay');
     var fPay = parseFloat(payStr.replace(/[^0-9.-]+/g, ""));
 
 
@@ -29,7 +28,7 @@
         style: 'currency',
         currency: 'USD'
     }).format(net);
-    g_form.addInfoMessage("net pay is" + fNetPay);
+    //g_form.addInfoMessage("net pay is" + fNetPay);
 
     g_form.setValue('net_pay', fNetPay);
 }]]></script>
@@ -39,15 +38,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>6b7a040893b5a210849830018bba10f3</sys_id>
-        <sys_mod_count>59</sys_mod_count>
-        <sys_name>Onchange of pay</sys_name>
+        <sys_mod_count>78</sys_mod_count>
+        <sys_name>Onchange of vendor fee(in currency)</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_6b7a040893b5a210849830018bba10f3</sys_update_name>
-        <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-07-30 16:08:46</sys_updated_on>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-07-31 14:15:05</sys_updated_on>
         <table>x_1759476_tal_con_job_requirement</table>
         <type>onChange</type>
         <ui_type>10</ui_type>

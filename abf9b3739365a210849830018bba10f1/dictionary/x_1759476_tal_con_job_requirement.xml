@@ -30,7 +30,6 @@
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Job Id" max_length="40" name="number" read_only="true" type="string"/>
         <element label="Vendor offered rate per hour(in currency)" max_length="20" name="vendor_fee" type="price"/>
         <element label="Hourly Rate" mandatory="true" max_length="20" name="pay" type="price"/>
-        <element label="Vendor Name" max_length="40" name="vendor_nam" type="string"/>
         <element choice="1" label="Vendor offered rate type" max_length="20" name="vendor_offered_rate_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="In Currency" sequence="0" value="10"/>
@@ -50,5 +49,6 @@
         <index name="index">
             <element name="assigned_to"/>
         </index>
+        <element label="Vendor Name" max_length="40" name="vendor_nam" type="string"/>
     </element>
 </database>
