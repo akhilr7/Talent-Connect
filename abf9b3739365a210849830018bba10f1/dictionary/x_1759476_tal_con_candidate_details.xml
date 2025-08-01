@@ -51,6 +51,6 @@
                 <element inactive_on_update="false" label="Job portal" sequence="200" value="job"/>
             </choice>
         </element>
-        <element label="Expected Pay (per hour)" mandatory="true" max_length="20" name="expected_pay" type="price"/>
+        <element label="Expected Pay (per hour)" mandatory="true" max_length="20" name="expected_pay" type="currency"/>
     </element>
 </database>

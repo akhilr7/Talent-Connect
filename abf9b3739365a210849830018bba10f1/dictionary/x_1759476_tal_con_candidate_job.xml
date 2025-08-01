@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element audit="true" db_object_id="64a1748c9379a210849830018bba1061" label="Candidate Job" max_length="40" name="x_1759476_tal_con_candidate_job" type="collection">
         <element label="Operating Margin (%)" mandatory="true" max_length="20" name="operating_margin" type="integer"/>
+        <element label="Final Pay" max_length="40" name="final_pay" type="string"/>
         <element label="Owner" max_length="32" name="owner" reference="sys_user" type="reference"/>
         <element label="Approver" mandatory="true" max_length="32" name="approver" reference="sys_user" reference_qual="javascript: new TalentConnectUtil().getApproverUsers();" type="reference" use_reference_qualifier="advanced"/>
         <element label="Client's feedback" max_length="4000" name="client_s_feedback_input" type="journal_input"/>
@@ -27,7 +28,6 @@
             </choice>
         </element>
         <element label="Candidate ID" mandatory="true" max_length="32" name="candidate_id" reference="x_1759476_tal_con_candidate_details" type="reference"/>
-        <element label="Final Pay (per hour)" max_length="20" name="final_pay" type="price"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <index name="index">
             <element name="approver"/>

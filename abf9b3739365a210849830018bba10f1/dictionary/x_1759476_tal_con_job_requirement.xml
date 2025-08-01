@@ -10,9 +10,9 @@
                 <element inactive_on_update="false" label="Onsite" sequence="1" value="onsite"/>
             </choice>
         </element>
-        <element label="Net Pay (per hour)" mandatory="true" max_length="15" name="net_pay" type="price"/>
         <element label="Job Description" mandatory="true" max_length="4000" name="job_description" type="string"/>
         <element label="Vedor offered rate(per hour)" max_length="20" name="vedor_offered_rate_per_hour" type="price"/>
+        <element label="Net Pay" mandatory="true" max_length="40" name="net_pay" type="string"/>
         <element label="Position Closed Date" max_length="40" name="position_closed_date" type="glide_date"/>
         <element label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
         <element choice="3" default="new" label="State" max_length="40" name="state" type="choice">
@@ -28,8 +28,8 @@
         <element label="Job Title" max_length="40" name="job_title" type="string"/>
         <element label="Client Name" mandatory="true" max_length="40" name="client_name" type="string"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Job Id" max_length="40" name="number" read_only="true" type="string"/>
-        <element label="Vendor offered rate per hour(in currency)" max_length="20" name="vendor_fee" type="price"/>
-        <element label="Hourly Rate" mandatory="true" max_length="20" name="pay" type="price"/>
+        <element label="Vendor offered rate per hour(in currency)" max_length="20" name="vendor_fee" type="currency"/>
+        <element label="Hourly Rate" mandatory="true" max_length="20" name="pay" type="currency"/>
         <element choice="1" label="Vendor offered rate type" max_length="20" name="vendor_offered_rate_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="In Currency" sequence="0" value="10"/>
@@ -49,6 +49,5 @@
         <index name="index">
             <element name="assigned_to"/>
         </index>
-        <element label="Vendor Name" max_length="40" name="vendor_nam" type="string"/>
     </element>
 </database>

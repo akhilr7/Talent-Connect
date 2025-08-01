@@ -32,7 +32,7 @@
         <formula/>
         <function_definition/>
         <function_field>false</function_field>
-        <internal_type display_value="Price">price</internal_type>
+        <internal_type display_value="Currency">currency</internal_type>
         <mandatory>true</mandatory>
         <max_length>20</max_length>
         <name>x_1759476_tal_con_candidate_details</name>
@@ -57,8 +57,8 @@
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_dictionary_x_1759476_tal_con_candidate_details_expected_pay</sys_update_name>
-        <sys_updated_by>arthi02</sys_updated_by>
-        <sys_updated_on>2025-06-09 15:48:21</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-30 22:21:17</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

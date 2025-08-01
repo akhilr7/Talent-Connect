@@ -27,15 +27,16 @@
     var vendorPerc = parseFloat(venStr) / 100;
 	
 	var netpay = fPay * vendorPerc;
+	var fNetPay = fPay-netpay;
 
-	var fNetPay = new Intl.NumberFormat('en-US', {
+	var fNetPayF = new Intl.NumberFormat('en-US', {
         style: 'currency',
        currency: 'USD'
-    }).format(netpay);
+    }).format(fNetPay);
 
-	g_form.addInfoMessage('the value is: '+ fNetPay);
+	g_form.addInfoMessage('the value is: '+ fNetPayF);
 
-	g_form.setValue('net_pay', fNetPay);
+	g_form.setValue('net_pay', fNetPayF);
   
 
 }]]></script>
@@ -45,15 +46,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>04b65cb9fbcf2290bebdf59f5eefdce8</sys_id>
-        <sys_mod_count>29</sys_mod_count>
+        <sys_mod_count>33</sys_mod_count>
         <sys_name>Pay calculation on percentage</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_04b65cb9fbcf2290bebdf59f5eefdce8</sys_update_name>
-        <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-07-31 16:46:42</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-31 17:36:18</sys_updated_on>
         <table>x_1759476_tal_con_job_requirement</table>
         <type>onChange</type>
         <ui_type>10</ui_type>

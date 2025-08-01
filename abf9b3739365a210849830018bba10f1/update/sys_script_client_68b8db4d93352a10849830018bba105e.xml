@@ -22,7 +22,10 @@
 
     function calculate(job) {
         netJobPay = job.getValue('net_pay');
+		g_form.addInfoMessage("net pay captured is:"+netJobPay);
         netJobPayF = parseFloat(netJobPay.replace(/[^0-9.-]+/g, ""));
+		//netJobPayF = parseFloat(netJobPay);
+		g_form.addInfoMessage('float net pay is'+netJobPayF);
         opAmount = netJobPayF * (newValue / 100);
         finalPay = netJobPayF - opAmount;
 
@@ -33,11 +36,15 @@
 
         g_form.setValue('final_pay', finalPayF);
 
+
+
         g_form.getReference('candidate_id', checkPay);
 
         function checkPay(candidate) {
             candidatePay = candidate.getValue('expected_pay');
             candidatePayF = parseFloat(candidatePay.replace(/[^0-9.-]+/g, ""));
+
+
 
 
             if (candidatePayF > finalPay) {
@@ -49,7 +56,7 @@
     }
 
 
-    //Type appropriate comment here, and begin script below
+
 
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
@@ -58,18 +65,18 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>68b8db4d93352a10849830018bba105e</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>36</sys_mod_count>
         <sys_name>Final Pay Calculation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_68b8db4d93352a10849830018bba105e</sys_update_name>
-        <sys_updated_by>parvathi03</sys_updated_by>
-        <sys_updated_on>2025-05-28 01:02:47</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-31 18:38:59</sys_updated_on>
         <table>x_1759476_tal_con_candidate_job</table>
         <type>onChange</type>
-        <ui_type>0</ui_type>
+        <ui_type>10</ui_type>
         <view/>
     </sys_script_client>
 </record_update>
