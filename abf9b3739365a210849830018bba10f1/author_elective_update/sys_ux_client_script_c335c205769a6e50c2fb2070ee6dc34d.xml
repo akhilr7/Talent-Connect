@@ -103,13 +103,13 @@ function handler({
         <source>5270a53293112210849830018bba10ee</source>
         <source_table>sys_upgrade_history</source_table>
         <state>previous</state>
-        <sys_created_by/>
+        <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-07 20:13:15</sys_created_on>
         <sys_id>92a6b1a793562210849830018bba102b</sys_id>
-        <sys_mod_count/>
+        <sys_mod_count>0</sys_mod_count>
         <sys_recorded_at>196ac6187780000000</sys_recorded_at>
-        <sys_updated_by/>
-        <sys_updated_on/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-22 00:26:10</sys_updated_on>
         <type>UX Client Script</type>
         <update_guid>52a6b1a70b56221086fd3102ced7d02b</update_guid>
         <update_guid_history>52a6b1a70b56221086fd3102ced7d02b:461459943</update_guid_history>

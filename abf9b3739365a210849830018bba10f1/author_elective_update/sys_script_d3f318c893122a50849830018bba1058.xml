@@ -125,7 +125,7 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Talent Connect - Add Comment</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
-        <sys_parent display_value="Sysapproval Approver">27d5d8eb98a0221055904c91e2b6542b</sys_parent>
+        <sys_parent display_value="">27d5d8eb98a0221055904c91e2b6542b</sys_parent>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>

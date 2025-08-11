@@ -35,12 +35,12 @@
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>e738fb8593f52a10849830018bba1024</sys_id>
-            <sys_mod_count>1</sys_mod_count>
+            <sys_mod_count>3</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1759476_tal_con_job_requirement" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">e338bb8593f52a10849830018bba10e7</sys_ui_form>
             <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="Default view">6338bb8593f52a10849830018bba10e6</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 17:18:41</sys_updated_on>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-07-25 14:16:08</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1759476_tal_con_job_requirement</name>

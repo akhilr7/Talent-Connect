@@ -3681,6 +3681,25 @@
                                                 "clientTransformScript": "",
                                                 "conditional": null,
                                                 "declarativeAction": null,
+                                                "event": null,
+                                                "operation": {
+                                                    "dataBrokerId": "029f04e053610110ac9bddeeff7b1294",
+                                                    "operationName": "CTRL_RECORD#SAVE_FORM",
+                                                    "parentResourceId": "record",
+                                                    "payload": {
+                                                        "type": "JSON_LITERAL",
+                                                        "value": {}
+                                                    }
+                                                },
+                                                "targetId": "CoWOneehhLbbAkXhheeddMiiCYeeddPXzVlii",
+                                                "type": "DATABROKER_OP"
+                                            },
+                                            {
+                                                "broker": null,
+                                                "clientScript": null,
+                                                "clientTransformScript": "",
+                                                "conditional": null,
+                                                "declarativeAction": null,
                                                 "event": {
                                                     "apiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_d1252331fb8f6290bebdf59f5eefdcb4",
                                                     "payload": {
@@ -3701,7 +3720,7 @@
                                                     "sysId": "1aaa50cefb43a290bebdf59f5eefdcba"
                                                 },
                                                 "operation": null,
-                                                "targetId": "sYCccUfpFDkrNjjeeiiKDNohUldK",
+                                                "targetId": "eeddlaaDXeehhRKDkeekjjhhgNJhhHnBiiFo",
                                                 "type": "EVENT"
                                             }
                                         ]
@@ -3734,7 +3753,7 @@
                                         "value": {
                                             "code": null,
                                             "comment": "",
-                                            "message": "Submitt"
+                                            "message": "Submit"
                                         }
                                     },
                                     "landmark": {
@@ -3750,7 +3769,7 @@
                                         "value": {
                                             "code": null,
                                             "comment": "",
-                                            "message": "Enter a label"
+                                            "message": "Click here to save and direct to list"
                                         }
                                     },
                                     "variant": {
@@ -5269,9 +5288,9 @@
             "view": {
                 "binding": {
                     "address": [
-                        "view"
+                        "views"
                     ],
-                    "category": "app"
+                    "category": "props"
                 },
                 "type": "CONTEXT_BINDING"
             }
@@ -5562,6 +5581,9 @@
   "message" : "Cancel",
   "comment" : ""
 }, {
+  "message" : "Click here to save and direct to list",
+  "comment" : ""
+}, {
   "message" : "Compose",
   "comment" : ""
 }, {
@@ -5583,9 +5605,6 @@
   "message" : "Email template",
   "comment" : ""
 }, {
-  "message" : "Enter a label",
-  "comment" : ""
-}, {
   "message" : "List of record activities and input fields for posting work notes or comments",
   "comment" : ""
 }, {
@@ -5601,7 +5620,7 @@
   "message" : "Security constraints prevent access to requested page",
   "comment" : ""
 }, {
-  "message" : "Submitt",
+  "message" : "Submit",
   "comment" : ""
 }, {
   "message" : "Template",
@@ -5623,14 +5642,14 @@
         <sys_created_by>ParvathiB</sys_created_by>
         <sys_created_on>2025-07-31 03:08:53</sys_created_on>
         <sys_id>d1252331fb8f6290bebdf59f5eefdcb4</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>mapping</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_macroponent_d1252331fb8f6290bebdf59f5eefdcb4</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-07-31 07:10:14</sys_updated_on>
+        <sys_updated_on>2025-08-07 17:40:01</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=d1252331fb8f6290bebdf59f5eefdcb4"/>
 </record_update>

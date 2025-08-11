@@ -3,56 +3,56 @@
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>employment_type</element>
             <position>0</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 18:02:32</sys_created_on>
-            <sys_id>9652441593392a10849830018bba1072</sys_id>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-07-24 22:08:14</sys_created_on>
+            <sys_id>fac6a3f3fb366a50bebdf59f5eefdc2e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2de188d193392a10849830018bba10a4</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 18:02:32</sys_updated_on>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-07-24 22:08:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
             <position>1</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 18:02:32</sys_created_on>
-            <sys_id>1e52441593392a10849830018bba1072</sys_id>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-07-24 22:08:14</sys_created_on>
+            <sys_id>f2c6a3f3fb366a50bebdf59f5eefdc2f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2de188d193392a10849830018bba10a4</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 18:02:32</sys_updated_on>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-07-24 22:08:14</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>work_authorization</element>
             <position>2</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 18:02:32</sys_created_on>
-            <sys_id>9252441593392a10849830018bba1073</sys_id>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-07-24 22:08:14</sys_created_on>
+            <sys_id>fac6a3f3fb366a50bebdf59f5eefdc2f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2de188d193392a10849830018bba10a4</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 18:02:32</sys_updated_on>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-07-24 22:08:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>visa_type</element>
             <position>3</position>
-            <sys_created_by>sangeetha01</sys_created_by>
-            <sys_created_on>2025-05-27 18:02:32</sys_created_on>
-            <sys_id>1a52441593392a10849830018bba1073</sys_id>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-07-24 22:08:14</sys_created_on>
+            <sys_id>f2c6a3f3fb366a50bebdf59f5eefdc30</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2de188d193392a10849830018bba10a4</sys_ui_section>
-            <sys_updated_by>sangeetha01</sys_updated_by>
-            <sys_updated_on>2025-05-27 18:02:32</sys_updated_on>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-07-24 22:08:14</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

@@ -91,13 +91,13 @@ function handler({api, event, helpers, imports}) {
         <source>5270a53293112210849830018bba10ee</source>
         <source_table>sys_upgrade_history</source_table>
         <state>previous</state>
-        <sys_created_by/>
+        <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-07 20:13:15</sys_created_on>
         <sys_id>4d86637593ba6210849830018bba10f3</sys_id>
-        <sys_mod_count/>
+        <sys_mod_count>0</sys_mod_count>
         <sys_recorded_at>196ac6187780000000</sys_recorded_at>
-        <sys_updated_by/>
-        <sys_updated_on/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-22 00:26:08</sys_updated_on>
         <type>UX Client Script</type>
         <update_guid>0d86637536ba6210d5fab36a268f1df3</update_guid>
         <update_guid_history>0d86637536ba6210d5fab36a268f1df3:-2038423258</update_guid_history>

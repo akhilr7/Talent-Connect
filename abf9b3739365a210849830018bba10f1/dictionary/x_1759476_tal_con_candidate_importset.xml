@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="24846cd73b7226506e40ad9c73e45a3c" extends="sys_import_set_row" label="candidate importset" max_length="40" name="x_1759476_tal_con_candidate_importset" type="collection">
+    <element db_object_id="24846cd73b7226506e40ad9c73e45a3c" extends="sys_import_set_row" label="candidate importset" max_length="40" name="x_1759476_tal_con_candidate_importset" text_index="true" type="collection">
         <element attributes="edge_encryption_enabled=true,import_attribute_name=First Name" label="First Name" max_length="40" name="u_first_name" type="string"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=Candidate ID" label="Candidate ID" max_length="40" name="u_candidate_id" type="string"/>

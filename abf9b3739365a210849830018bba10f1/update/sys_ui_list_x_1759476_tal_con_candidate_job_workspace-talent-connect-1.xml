@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1759476_tal_con_candidate_job" version="2" view="workspace-talent-connect-1">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>8a8c3fab3b83a6906e40ad9c73e45a9b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>candidate_id</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>8e8c3fab3b83a6906e40ad9c73e45a9b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>job_id</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>828c3fab3b83a6906e40ad9c73e45a9c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>state</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>868c3fab3b83a6906e40ad9c73e45a9c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>approver</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>8a8c3fab3b83a6906e40ad9c73e45a9c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>owner</element>
+            <list_id display_value="x_1759476_tal_con_candidate_job" element="NULL" name="x_1759476_tal_con_candidate_job" parent="NULL" relationship="NULL" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">0e8c3fab3b83a6906e40ad9c73e45a9a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_id>8e8c3fab3b83a6906e40ad9c73e45a9c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1759476_tal_con_candidate_job</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 15:20:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0e8c3fab3b83a6906e40ad9c73e45a9a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1759476_tal_con_candidate_job</sys_name>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_list_x_1759476_tal_con_candidate_job_workspace-talent-connect-1</sys_update_name>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 15:20:25</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Talent Connect 1" name="workspace-talent-connect-1">a37cbbab1d83a6900cff544e6cfb9e1c</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

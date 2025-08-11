@@ -43,13 +43,13 @@
         <source>5270a53293112210849830018bba10ee</source>
         <source_table>sys_upgrade_history</source_table>
         <state>previous</state>
-        <sys_created_by/>
+        <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-05-07 20:13:15</sys_created_on>
         <sys_id>0ca6457d937e2210849830018bba105b</sys_id>
-        <sys_mod_count/>
+        <sys_mod_count>0</sys_mod_count>
         <sys_recorded_at>196ac6187780000000</sys_recorded_at>
-        <sys_updated_by/>
-        <sys_updated_on/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-22 00:26:15</sys_updated_on>
         <type>UX Page Property</type>
         <update_guid>c8a6457d0f7e2210beb2100984c8a05b</update_guid>
         <update_guid_history>c8a6457d0f7e2210beb2100984c8a05b:-1832754203</update_guid_history>
