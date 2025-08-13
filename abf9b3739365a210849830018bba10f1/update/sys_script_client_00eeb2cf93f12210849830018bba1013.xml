@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>resume</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Update/Delete Resume</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+   if (isLoading) {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+
+
+	var ga = new GlideAjax('TalentConnectAttachmentAjax');
+	ga.addParam('sysparm_name','deleteAttachment');
+	ga.addParam('sysparm_attachmentId',g_form.getUniqueValue());
+	ga.getXML(callBack);
+   
+}
+
+function callBack(response) {
+	var comments = response.responseXML.documentElement.getAttribute("answer");
+	g_navigation.reloadWindow();
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-06-02 18:17:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>00eeb2cf93f12210849830018bba1013</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Update/Delete Resume</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_00eeb2cf93f12210849830018bba1013</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-06-03 17:49:35</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_details</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config">
+    <sys_ux_app_config action="DELETE">
+        <active>true</active>
+        <custom_icon/>
+        <default_route_type/>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <encode_query_string>false</encode_query_string>
+        <icon/>
+        <landing_path>landing</landing_path>
+        <name>Talent Connect Portal App Config</name>
+        <prefetch_limits/>
+        <sys_class_name>sys_ux_app_config</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 05:27:20</sys_created_on>
+        <sys_id>0735c205739a6e503ad2a6e3a1c79831</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Talent Connect Portal App Config</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_config_0735c205739a6e503ad2a6e3a1c79831</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 05:27:20</sys_updated_on>
+    </sys_ux_app_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_app_config_0735c205739a6e503ad2a6e3a1c79831</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config"><sys_ux_app_config action="INSERT_OR_UPDATE"><active>true</active><custom_icon/><default_route_type/><description/><disable_auto_reflow>false</disable_auto_reflow><encode_query_string>false</encode_query_string><icon/><landing_path>landing</landing_path><name>Talent Connect Portal App Config</name><prefetch_limits/><sys_class_name>sys_ux_app_config</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-21 05:27:20</sys_created_on><sys_id>0735c205739a6e503ad2a6e3a1c79831</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Talent Connect Portal App Config</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_config_0735c205739a6e503ad2a6e3a1c79831</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-21 05:27:20</sys_updated_on></sys_ux_app_config></record_update>]]></payload>
+        <payload_hash>535623346</payload_hash>
+        <record_name>Talent Connect Portal App Config</record_name>
+        <reverted_from/>
+        <source>5270a53293112210849830018bba10ee</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-07 20:13:15</sys_created_on>
+        <sys_id>48a6457d937e2210849830018bba1081</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>196ac6187780000000</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-22 00:26:05</sys_updated_on>
+        <type>UX App Configuration</type>
+        <update_guid>08a6457dfd7e2210f63e6a12ce5b0a81</update_guid>
+        <update_guid_history>08a6457dfd7e2210f63e6a12ce5b0a81:535623346</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-18 05:20:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_config">sys_ux_app_config</sys_db_object>
+        <sys_id>0161e8ffeb36430b8006d34e19532009</sys_id>
+        <sys_metadata>0735c205739a6e503ad2a6e3a1c79831</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Talent Connect Portal App Config</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_config_0735c205739a6e503ad2a6e3a1c79831</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_config_0735c205739a6e503ad2a6e3a1c79831">48a6457d937e2210849830018bba1081</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-18 05:20:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

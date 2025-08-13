@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1759476_tal_con.renderMailtoButton</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>renderMailtoButton</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var renderMailtoButton = Class.create();
+renderMailtoButton.prototype = {
+    initialize: function() {
+
+	},
+	
+ generateMailtoButton: function(image, response, emailbod, email, current) {
+        var instance = gs.getProperty("instance_name");
+        var link = "https://" + instance + ".service-now.com";
+        var mark = email.watermark;
+        var number = current.number;
+        var emailAddress = instance + "@service-now.com";
+
+        if (current.getTableName().indexOf("sysapproval") != -1)
+		
+		{
+            number = current.sysapproval.number;
+        }
+
+        var mailLink = '<a href="mailto:' + emailAddress + '?subject=Re:' + number + ' ' + response + '&body=' + emailbod + mark + '"><img src="' + link + image + '"></a>';
+        return mailLink;
+    },
+
+    type: 'renderMailtoButton'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-06-30 17:14:02</sys_created_on>
+        <sys_id>4e1a7a0493a2e210849830018bba1064</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>renderMailtoButton</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_include_4e1a7a0493a2e210849830018bba1064</sys_update_name>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-06-30 17:14:02</sys_updated_on>
+    </sys_script_include>
+</record_update>

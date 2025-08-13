@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <name>Approvals page</name>
+        <optional_parameters>listId</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>approvals-page</route_type>
+        <screen_type display_value="Approvals page">3195f614fbd72e90bebdf59f5eefdc60</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-07 18:05:55</sys_created_on>
+        <sys_id>b9953e14fbd72e90bebdf59f5eefdc96</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approvals page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_b9953e14fbd72e90bebdf59f5eefdc96</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-07 18:05:55</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=b9953e14fbd72e90bebdf59f5eefdc96"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_app_route_b9953e14fbd72e90bebdf59f5eefdc96</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config><description/><extension_point/><fields/><icon/><name>Approvals page</name><optional_parameters>listId</optional_parameters><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>approvals-page</route_type><screen_type display_value="Approvals page">3195f614fbd72e90bebdf59f5eefdc60</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>ParvathiB</sys_created_by><sys_created_on>2025-08-07 18:05:55</sys_created_on><sys_id>b9953e14fbd72e90bebdf59f5eefdc96</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Approvals page</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_b9953e14fbd72e90bebdf59f5eefdc96</sys_update_name><sys_updated_by>ParvathiB</sys_updated_by><sys_updated_on>2025-08-07 18:05:55</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=b9953e14fbd72e90bebdf59f5eefdc96"/></record_update>]]></payload>
+        <payload_hash>-2052812865</payload_hash>
+        <record_name>Approvals page</record_name>
+        <reverted_from/>
+        <source>6ca188d33bfee2506e40ad9c73e45a14</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-07 18:05:56</sys_created_on>
+        <sys_id>4e953e14fbd72e90bebdf59f5eefdc99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19885b607b70000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-07 18:05:56</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>71953e14cdd72e90c215ed7987dfb199</update_guid>
+        <update_guid_history>71953e14cdd72e90c215ed7987dfb199:-2052812865</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-07 18:06:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>2bec061ee52845fcb345ffd2398fca04</sys_id>
+        <sys_metadata>b9953e14fbd72e90bebdf59f5eefdc96</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approvals page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_b9953e14fbd72e90bebdf59f5eefdc96</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_b9953e14fbd72e90bebdf59f5eefdc96">4e953e14fbd72e90bebdf59f5eefdc99</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-07 18:06:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

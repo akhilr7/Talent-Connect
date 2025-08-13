@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1759476_tal_con.TalentConnectUtil</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>TalentConnectUtil</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var TalentConnectUtil = Class.create();
+TalentConnectUtil.prototype = {
+    initialize: function() {
+		this.approverRole = "x_1759476_tal_con.approvers";
+    },
+
+	getApproverUsers: function(){
+		var approverUsers = [];
+		var grRole = new GlideRecord('sys_user_has_role');
+		grRole.addEncodedQuery('role.name='+this.approverRole);
+		grRole.query();
+		while(grRole.next()){
+			approverUsers.push(grRole.user.toString());
+		}
+		return 'sys_idIN' + approverUsers.toString();
+	},
+
+    type: 'TalentConnectUtil'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-27 20:07:54</sys_created_on>
+        <sys_id>cfde10d993b92a10849830018bba1077</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>TalentConnectUtil</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_include_cfde10d993b92a10849830018bba1077</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-27 21:37:23</sys_updated_on>
+    </sys_script_include>
+</record_update>

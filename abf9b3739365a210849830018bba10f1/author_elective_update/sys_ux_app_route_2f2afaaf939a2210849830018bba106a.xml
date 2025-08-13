@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <name>Job Dashboard</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>job-dashboard</route_type>
+        <screen_type display_value="Job Dashboard">ef2afaaf939a2210849830018bba1067</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 03:43:26</sys_created_on>
+        <sys_id>2f2afaaf939a2210849830018bba106a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Job Dashboard</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_2f2afaaf939a2210849830018bba106a</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-29 03:43:26</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=2f2afaaf939a2210849830018bba106a"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_app_route_2f2afaaf939a2210849830018bba106a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config><description/><extension_point/><fields/><icon/><name>Job Dashboard</name><optional_parameters/><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>job-dashboard</route_type><screen_type display_value="Job Dashboard">ef2afaaf939a2210849830018bba1067</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-29 03:43:26</sys_created_on><sys_id>2f2afaaf939a2210849830018bba106a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Job Dashboard</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_2f2afaaf939a2210849830018bba106a</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-29 03:43:26</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=2f2afaaf939a2210849830018bba106a"/></record_update>]]></payload>
+        <payload_hash>782111179</payload_hash>
+        <record_name>Job Dashboard</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 03:43:26</sys_created_on>
+        <sys_id>272af2ef939a2210849830018bba10fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b9c862180000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-29 03:43:26</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>2b2afaafb79a2210529cffe38260ea6c</update_guid>
+        <update_guid_history>2b2afaafb79a2210529cffe38260ea6c:782111179</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-17 21:41:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>0b11ef85d138471c9aedc1ff5988c110</sys_id>
+        <sys_metadata>2f2afaaf939a2210849830018bba106a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Job Dashboard</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_2f2afaaf939a2210849830018bba106a</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_2f2afaaf939a2210849830018bba106a">272af2ef939a2210849830018bba10fa</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-17 21:41:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

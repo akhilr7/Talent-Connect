@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="df76a09b3b7226506e40ad9c73e45afc" extends="sys_import_set_row" label="job importset" max_length="40" name="x_1759476_tal_con_job_importset" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Client Name" label="Client Name" max_length="40" name="u_client_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Assigned to" label="Assigned to" max_length="40" name="u_assigned_to" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Client Email" label="Client Email" max_length="40" name="u_client_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Client Location" label="Client Location" max_length="40" name="u_client_location" type="string"/>
+        <element attributes="import_attribute_name=Net Pay (per hour)" label="Net Pay (per hour)" max_length="40" name="u_net_pay__per_hour_" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Job Description" label="Job Description" max_length="92" name="u_job_description" type="string"/>
+        <element attributes="import_attribute_name=Hourly Rate" label="Hourly Rate" max_length="40" name="u_hourly_rate" type="integer"/>
+        <element attributes="import_attribute_name=Duration (in years)" label="Duration (in years)" max_length="40" name="u_duration__in_years_" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Job Id" label="Job Id" max_length="40" name="u_job_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Job Title" label="Job Title" max_length="40" name="u_job_title" type="string"/>
+    </element>
+</database>

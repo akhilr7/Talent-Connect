@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="DELETE">
+        <name>Client_Email_Script</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+
+    // Add your code here
+	template.print("<p>Hello</p>");
+    template.print(current.variables.candidate_status);
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-29 19:11:49</sys_created_on>
+        <sys_id>e0156e39937dea10849830018bba1040</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Client_Email_Script</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_email_e0156e39937dea10849830018bba1040</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-29 19:33:52</sys_updated_on>
+    </sys_script_email>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_script_email_e0156e39937dea10849830018bba1040</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_email"&gt;&lt;sys_script_email action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Client_Email_Script&lt;/name&gt;&lt;new_lines_to_html&gt;false&lt;/new_lines_to_html&gt;&lt;script&gt;&lt;![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+
+    // Add your code here
+	template.print("&lt;p&gt;Hello&lt;/p&gt;");
+    template.print(current.variables.candidate_status);
+
+})(current, template, email, email_action, event);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_email&lt;/sys_class_name&gt;&lt;sys_created_by&gt;sangeetha01&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-05-29 19:11:49&lt;/sys_created_on&gt;&lt;sys_id&gt;e0156e39937dea10849830018bba1040&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Client_Email_Script&lt;/sys_name&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_email_e0156e39937dea10849830018bba1040&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;sangeetha01&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-05-29 19:33:52&lt;/sys_updated_on&gt;&lt;/sys_script_email&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1114590259</payload_hash>
+        <record_name>Client_Email_Script</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-29 19:33:52</sys_created_on>
+        <sys_id>f36ae6bd937dea10849830018bba1025</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1971d8963c70000001</sys_recorded_at>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-29 19:33:52</sys_updated_on>
+        <type>Email Script</type>
+        <update_guid>bb6ae6bd3b7dea10a06904fcdc569d24</update_guid>
+        <update_guid_history>bb6ae6bd3b7dea10a06904fcdc569d24:-1114590259,36d7a2f9d77dea10f96f4d3f7e47786d:988755964,6cc52679817dea108f6fac848af0c67f:-81083272,3c65ea39f57dea10461b10f3af7331f3:862343832</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-29 19:40:51</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_email">sys_script_email</sys_db_object>
+        <sys_id>07fe15f53c614ee288e9af2352bfc684</sys_id>
+        <sys_metadata>e0156e39937dea10849830018bba1040</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Client_Email_Script</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_email_e0156e39937dea10849830018bba1040</sys_update_name>
+        <sys_update_version display_value="sys_script_email_e0156e39937dea10849830018bba1040">f36ae6bd937dea10849830018bba1025</sys_update_version>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-29 19:40:51</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Search Page for Job">4f9ecf0b935ee690849830018bba106c</macroponent>
+        <name>searchResultOnContextChange</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    if (event.payload.name == 'searchTerm') {
+        api.setState('searchTerm', event.payload.value);
+    }
+
+
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 15:55:43</sys_created_on>
+        <sys_id>c79ecf0b935ee690849830018bba107d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>searchResultOnContextChange</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_c79ecf0b935ee690849830018bba107d</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 15:55:43</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_client_script_c79ecf0b935ee690849830018bba107d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Search Page for Job"&gt;4f9ecf0b935ee690849830018bba106c&lt;/macroponent&gt;&lt;name&gt;searchResultOnContextChange&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    if (event.payload.name == 'searchTerm') {
+        api.setState('searchTerm', event.payload.value);
+    }
+
+
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;parvathi03&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-06-27 15:55:43&lt;/sys_created_on&gt;&lt;sys_id&gt;c79ecf0b935ee690849830018bba107d&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;searchResultOnContextChange&lt;/sys_name&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_c79ecf0b935ee690849830018bba107d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;parvathi03&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-06-27 15:55:43&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;default&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1358246253</payload_hash>
+        <record_name>searchResultOnContextChange</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 15:55:43</sys_created_on>
+        <sys_id>0f9ecf0b935ee690849830018bba1080</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b21a17900000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 15:55:43</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>039ecf0b1a5ee69096d0019a5f2ce980</update_guid>
+        <update_guid_history>039ecf0b1a5ee69096d0019a5f2ce980:1358246253</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 17:31:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>5dbb0c8abb8d4cdabef98a8501297389</sys_id>
+        <sys_metadata>c79ecf0b935ee690849830018bba107d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>searchResultOnContextChange</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_c79ecf0b935ee690849830018bba107d</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_c79ecf0b935ee690849830018bba107d">0f9ecf0b935ee690849830018bba1080</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 17:31:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

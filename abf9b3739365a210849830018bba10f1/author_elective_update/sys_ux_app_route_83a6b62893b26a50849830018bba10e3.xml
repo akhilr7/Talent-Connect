@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <name>list page</name>
+        <optional_parameters>listId</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>list-page</route_type>
+        <screen_type display_value="list page">4fa6b62893b26a50849830018bba10df</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-14 16:17:43</sys_created_on>
+        <sys_id>83a6b62893b26a50849830018bba10e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>list page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_83a6b62893b26a50849830018bba10e3</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-14 16:17:43</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=83a6b62893b26a50849830018bba10e3"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_app_route_83a6b62893b26a50849830018bba10e3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config><description/><extension_point/><fields/><icon/><name>list page</name><optional_parameters>listId</optional_parameters><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>list-page</route_type><screen_type display_value="list page">4fa6b62893b26a50849830018bba10df</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-07-14 16:17:43</sys_created_on><sys_id>83a6b62893b26a50849830018bba10e3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>list page</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_83a6b62893b26a50849830018bba10e3</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-07-14 16:17:43</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=83a6b62893b26a50849830018bba10e3"/></record_update>]]></payload>
+        <payload_hash>1574281024</payload_hash>
+        <record_name>list page</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-14 16:17:43</sys_created_on>
+        <sys_id>c7a6b62893b26a50849830018bba10e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19809ba57530000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-14 16:17:43</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>8ba6b6288db26a50c16b8efef3a308e5</update_guid>
+        <update_guid_history>8ba6b6288db26a50c16b8efef3a308e5:1574281024</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-17 21:45:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>a160647cc4264c929be575d616339a44</sys_id>
+        <sys_metadata>83a6b62893b26a50849830018bba10e3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>list page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_83a6b62893b26a50849830018bba10e3</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_83a6b62893b26a50849830018bba10e3">c7a6b62893b26a50849830018bba10e6</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-17 21:45:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

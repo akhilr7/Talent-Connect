@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>chrome_menu</name>
+        <page display_value="Talent Connect">9d554e0442ce26104742a5eae95c6d27</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix>chrome_menu</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-06-05 16:38:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>95554e045ece2610d8a0ddd7314df72f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>chrome_menu</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_page_property_95554e045ece2610d8a0ddd7314df72f</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 05:07:08</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1759476_tal_con.9d554e0442ce26104742a5eae95c6d27.root.global.chrome_menu</unique_name>
+        <value>[&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+            "translatable": true, &#13;
+            "message": "Candidates"&#13;
+          }&#13;
+       },&#13;
+"children": {&#13;
+"action": {&#13;
+"label":{&#13;
+"translatable": true,&#13;
+"message":  "Create New Candidate"&#13;
+&#13;
+},&#13;
+"type": "route",&#13;
+"rightIcon": "chevron-right-fill",&#13;
+"value":{&#13;
+"route": "catalog",&#13;
+"fields":  {&#13;
+"sysId": "b41be3f8935e2e50849830018bba105d"&#13;
+}&#13;
+}&#13;
+},&#13;
+}&#13;
+}&#13;
+]&#13;
+&#13;
+&#13;
+&#13;
+      &#13;
+</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=95554e045ece2610d8a0ddd7314df72f"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_page_property_95554e045ece2610d8a0ddd7314df72f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>chrome_menu</name><page display_value="Talent Connect">9d554e0442ce26104742a5eae95c6d27</page><required_translations>[]</required_translations><route/><suffix>chrome_menu</suffix><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>sangeetha01</sys_created_by><sys_created_on>2025-06-05 16:38:07</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>95554e045ece2610d8a0ddd7314df72f</sys_id><sys_mod_count>8</sys_mod_count><sys_name>chrome_menu</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_page_property_95554e045ece2610d8a0ddd7314df72f</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-21 05:07:08</sys_updated_on><type>json</type><unique_name>x_1759476_tal_con.9d554e0442ce26104742a5eae95c6d27.root.global.chrome_menu</unique_name><value>[&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+            "translatable": true, &#13;
+            "message": "Candidates"&#13;
+          }&#13;
+       },&#13;
+"children": {&#13;
+"action": {&#13;
+"label":{&#13;
+"translatable": true,&#13;
+"message":  "Create New Candidate"&#13;
+&#13;
+},&#13;
+"type": "route",&#13;
+"rightIcon": "chevron-right-fill",&#13;
+"value":{&#13;
+"route": "catalog",&#13;
+"fields":  {&#13;
+"sysId": "b41be3f8935e2e50849830018bba105d"&#13;
+}&#13;
+}&#13;
+},&#13;
+}&#13;
+}&#13;
+]&#13;
+&#13;
+&#13;
+&#13;
+      &#13;
+</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=95554e045ece2610d8a0ddd7314df72f"/></record_update>]]></payload>
+        <payload_hash>1257194329</payload_hash>
+        <record_name>chrome_menu</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 05:07:08</sys_created_on>
+        <sys_id>a7900a4d935a6e50849830018bba10a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19790e221050000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 05:07:08</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>6f900a4d325a6e50f276e982bb89bca4</update_guid>
+        <update_guid_history>6f900a4d325a6e50f276e982bb89bca4:1257194329,808a3145b15a6e50894e00ea2fc8ffa3:1684469652,4ae9758d241a6e5051189d2f7b2a0537:1257194329,bfc7758d731a6e50a27b8cc136e0e465:-588673557,c354f50dc41a6e50526396548e61b486:-2145129892,98e179099f1a6e50f99a909f10b4c58c:-192569765,691135cddfd66e509741c46d1e74c155:1756760364,61a9698d27d66e50f84e2ffac404cb1a:-398947935,61a9698d9ed66e50ae69e9e4eabbd618:-538829761</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-18 17:22:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>27a5bb7f23004c548bde873afec7db10</sys_id>
+        <sys_metadata>95554e045ece2610d8a0ddd7314df72f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_menu</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_95554e045ece2610d8a0ddd7314df72f</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_95554e045ece2610d8a0ddd7314df72f">a7900a4d935a6e50849830018bba10a5</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-18 17:22:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

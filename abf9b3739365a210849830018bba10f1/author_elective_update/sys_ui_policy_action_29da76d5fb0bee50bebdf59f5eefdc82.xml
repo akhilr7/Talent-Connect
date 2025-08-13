@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>vedor_offered_rate_per_hour</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-07-29 10:47:16</sys_created_on>
+        <sys_id>29da76d5fb0bee50bebdf59f5eefdc82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vedor_offered_rate_per_hour</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ui_policy_action_29da76d5fb0bee50bebdf59f5eefdc82</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-07-29 10:47:16</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <ui_policy display_value="Hide vendor curreny field on load">5d1af695fb0bee50bebdf59f5eefdc93</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>false</visible>
+    </sys_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ui_policy_action_29da76d5fb0bee50bebdf59f5eefdc82</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>vedor_offered_rate_per_hour</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-07-29 10:47:16</sys_created_on><sys_id>29da76d5fb0bee50bebdf59f5eefdc82</sys_id><sys_mod_count>0</sys_mod_count><sys_name>vedor_offered_rate_per_hour</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ui_policy_action_29da76d5fb0bee50bebdf59f5eefdc82</sys_update_name><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-07-29 10:47:16</sys_updated_on><table>x_1759476_tal_con_job_requirement</table><ui_policy display_value="Hide vendor curreny field on load">5d1af695fb0bee50bebdf59f5eefdc93</ui_policy><value/><value_action>ignore</value_action><visible>false</visible></sys_ui_policy_action></record_update>]]></payload>
+        <payload_hash>-1551520053</payload_hash>
+        <record_name>vedor_offered_rate_per_hour</record_name>
+        <reverted_from/>
+        <source>621d13d73b7e26506e40ad9c73e45a00</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-07-29 10:47:16</sys_created_on>
+        <sys_id>a4eab215fb0bee50bebdf59f5eefdc44</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19855cb30190000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-07-29 10:47:16</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>a8eab215700bee502cf3eac69a26bb43</update_guid>
+        <update_guid_history>a8eab215700bee502cf3eac69a26bb43:-1551520053</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-07-29 10:59:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>05aa51a6382748d8947061d159170240</sys_id>
+        <sys_metadata>29da76d5fb0bee50bebdf59f5eefdc82</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vedor_offered_rate_per_hour</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="">5d1af695fb0bee50bebdf59f5eefdc93</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_29da76d5fb0bee50bebdf59f5eefdc82</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_29da76d5fb0bee50bebdf59f5eefdc82">a4eab215fb0bee50bebdf59f5eefdc44</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-07-29 10:59:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

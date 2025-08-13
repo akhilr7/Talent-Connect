@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>afb6289b3b7226506e40ad9c73e45a38</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="x_1759476_tal_con_job_requirement">
+    <x_1759476_tal_con_job_requirement action="INSERT_OR_UPDATE">
+        <assigned_to/>
+        <client_email>aarthipriya.r@gmail.com</client_email>
+        <client_location>CT</client_location>
+        <client_name>Client1</client_name>
+        <duration/>
+        <job_description>Test JD</job_description>
+        <job_title>ServiceNow Developer</job_title>
+        <net_pay>100</net_pay>
+        <number>JB0001112</number>
+        <pay>110</pay>
+        <position_closed_date/>
+        <position_created_date/>
+        <source/>
+        <start_date/>
+        <state>new</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-22 18:52:11</sys_created_on>
+        <sys_id>afb6289b3b7226506e40ad9c73e45a38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-22 18:52:11</sys_updated_on>
+        <vedor_offered_percentage_rate/>
+        <vendor_nam/>
+        <vendor_name/>
+        <vendor_offered_rate_type/>
+        <work_mode/>
+    </x_1759476_tal_con_job_requirement>
+    <fx_price action="delete_multiple" query="id=afb6289b3b7226506e40ad9c73e45a38"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>100</amount>
+        <currency display_value="USD">USD</currency>
+        <field>net_pay</field>
+        <id>afb6289b3b7226506e40ad9c73e45a38</id>
+        <parent/>
+        <reference_amount>100</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-22 18:52:11</sys_created_on>
+        <sys_id>6bb6289b3b7226506e40ad9c73e45a39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-22 18:52:11</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>110</amount>
+        <currency display_value="USD">USD</currency>
+        <field>pay</field>
+        <id>afb6289b3b7226506e40ad9c73e45a38</id>
+        <parent/>
+        <reference_amount>110</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-22 18:52:11</sys_created_on>
+        <sys_id>73b6289b3b7226506e40ad9c73e45a3b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-22 18:52:11</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <type>calculated</type>
+    </fx_price>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-29 21:57:02</sys_created_on>
+        <sys_id>b324512d3b876e506e40ad9c73e45ad8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>JB0001112</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_metadata_link_b324512d3b876e506e40ad9c73e45ad8</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-29 21:57:02</sys_updated_on>
+        <tablename>x_1759476_tal_con_job_requirement</tablename>
+    </sys_metadata_link>
+</record_update>
