@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="job">75f71fa093766a50849830018bba1042</macroponent>
+        <name>Open Language Picker Modal</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    helpers.modal.open('knowledge_base_and_language_modal');
+    
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-14 18:43:13</sys_created_on>
+        <sys_id>1af75fa093766a50849830018bba1022</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Open Language Picker Modal</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_1af75fa093766a50849830018bba1022</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-14 18:43:13</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_client_script_1af75fa093766a50849830018bba1022</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;
+    &lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;
+        &lt;controller_preset/&gt;
+        &lt;includes/&gt;
+        &lt;macroponent display_value="job"&gt;75f71fa093766a50849830018bba1042&lt;/macroponent&gt;
+        &lt;name&gt;Open Language Picker Modal&lt;/name&gt;
+        &lt;preset/&gt;
+        &lt;required_translations&gt;[]&lt;/required_translations&gt;
+        &lt;script&gt;&lt;![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    helpers.modal.open('knowledge_base_and_language_modal');
+    
+}]]&gt;&lt;/script&gt;
+        &lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;
+        &lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;parvathi03&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2025-07-14 18:43:13&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;1af75fa093766a50849830018bba1022&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;Open Language Picker Modal&lt;/sys_name&gt;
+        &lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_ux_client_script_1af75fa093766a50849830018bba1022&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;parvathi03&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-07-14 18:43:13&lt;/sys_updated_on&gt;
+        &lt;target&gt;macroponent&lt;/target&gt;
+        &lt;type&gt;default&lt;/type&gt;
+    &lt;/sys_ux_client_script&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>-1728460715</payload_hash>
+        <record_name>Open Language Picker Modal</record_name>
+        <reverted_from/>
+        <source>4939e44ffbb26650bebdf59f5eefdc0e</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-07-22 00:25:19</sys_created_on>
+        <sys_id>75692c8ffbb26650bebdf59f5eefdc4d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1982f8544870000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-07-22 00:25:19</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>35692c8f59b26650376a0af424fa114d</update_guid>
+        <update_guid_history>35692c8f59b26650376a0af424fa114d:-1728460715</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-25 14:10:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>01ed76d768af451881ebc27d2dfb4a90</sys_id>
+        <sys_metadata>1af75fa093766a50849830018bba1022</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open Language Picker Modal</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_1af75fa093766a50849830018bba1022</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_1af75fa093766a50849830018bba1022">75692c8ffbb26650bebdf59f5eefdc4d</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-25 14:10:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

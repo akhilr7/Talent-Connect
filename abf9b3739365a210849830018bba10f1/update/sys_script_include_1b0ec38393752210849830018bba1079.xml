@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1759476_tal_con.TalentConnectAttachmentAjax</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>TalentConnectAttachmentAjax</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var TalentConnectAttachmentAjax = Class.create();
+TalentConnectAttachmentAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+	
+	deleteAttachment: function(){
+		var attachmentId = this.getParameter('sysparm_attachmentId');
+		var glideAttachment = new GlideRecordSecure('sys_attachment');
+		glideAttachment.addQuery('table_sys_id',attachmentId);
+		glideAttachment.query();
+		while(glideAttachment.next()){
+			glideAttachment.deleteRecord();
+		}
+	},
+
+	
+    type: 'TalentConnectAttachmentAjax'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-06-02 19:27:28</sys_created_on>
+        <sys_id>1b0ec38393752210849830018bba1079</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>TalentConnectAttachmentAjax</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_include_1b0ec38393752210849830018bba1079</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-06-02 21:52:39</sys_updated_on>
+    </sys_script_include>
+</record_update>

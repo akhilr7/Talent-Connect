@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="db_image">
+    <db_image action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <format>JPEG</format>
+        <height>35</height>
+        <image>e77cca14939e6a50849830018bba106b</image>
+        <name>x_1759476_tal_con.Talent connect portal image.jpg</name>
+        <size_bytes>2255</size_bytes>
+        <sys_class_name>db_image</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-18 15:48:04</sys_created_on>
+        <sys_id>7166745493d66a50849830018bba10c8</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>x_1759476_tal_con.Talent connect portal image.jpg</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>db_image_7166745493d66a50849830018bba10c8</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-18 22:03:34</sys_updated_on>
+        <thumbnail/>
+        <width>110</width>
+    </db_image>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color>#495265</average_image_color>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/jpeg</content_type>
+        <file_name>image</file_name>
+        <hash>74499cc5f768427caf178ab036b7f4c5a1fe0f7e63724c3a47b70cfa76f811f5</hash>
+        <image_height>35</image_height>
+        <image_width>110</image_width>
+        <size_bytes>2255</size_bytes>
+        <size_compressed>1983</size_compressed>
+        <state>available</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-18 22:03:34</sys_created_on>
+        <sys_id>e77cca14939e6a50849830018bba106b</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-18 22:03:34</sys_updated_on>
+        <table_name>ZZ_YYdb_image</table_name>
+        <table_sys_id>7166745493d66a50849830018bba10c8</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="image" sys_id="e77cca14939e6a50849830018bba106b">e77cca14939e6a50849830018bba106b</sys_attachment>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-18 22:03:34</sys_created_on>
+        <sys_id>2b7cca14939e6a50849830018bba106b</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>2632</length>
+        <position>1</position>
+        <sys_attachment display_value="image" sys_id="e77cca14939e6a50849830018bba106b">e77cca14939e6a50849830018bba106b</sys_attachment>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-18 22:03:34</sys_created_on>
+        <sys_id>ab7cca14939e6a50849830018bba106b</sys_id>
+    </sys_attachment_doc>
+</record_update>

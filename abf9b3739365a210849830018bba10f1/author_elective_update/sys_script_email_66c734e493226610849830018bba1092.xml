@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="DELETE">
+        <name>appr</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(/* GlideRecord */ current, /* TemplatePrinter */ template,
+          /* Optional EmailOutbound */ email, /* Optional GlideRecord */ email_action,
+          /* Optional GlideRecord */ event) {
+
+          // Add your code here
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-07-01 20:47:59</sys_created_on>
+        <sys_id>66c734e493226610849830018bba1092</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>appr</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_email_66c734e493226610849830018bba1092</sys_update_name>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-07-01 20:47:59</sys_updated_on>
+    </sys_script_email>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_script_email_66c734e493226610849830018bba1092</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_email"&gt;&lt;sys_script_email action="INSERT_OR_UPDATE"&gt;&lt;name&gt;appr&lt;/name&gt;&lt;new_lines_to_html&gt;false&lt;/new_lines_to_html&gt;&lt;script&gt;&lt;![CDATA[(function runMailScript(/* GlideRecord */ current, /* TemplatePrinter */ template,
+          /* Optional EmailOutbound */ email, /* Optional GlideRecord */ email_action,
+          /* Optional GlideRecord */ event) {
+
+          // Add your code here
+
+})(current, template, email, email_action, event);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_email&lt;/sys_class_name&gt;&lt;sys_created_by&gt;arthi02&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-07-01 20:47:59&lt;/sys_created_on&gt;&lt;sys_id&gt;66c734e493226610849830018bba1092&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;appr&lt;/sys_name&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_email_66c734e493226610849830018bba1092&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;arthi02&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-07-01 20:47:59&lt;/sys_updated_on&gt;&lt;/sys_script_email&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1632928463</payload_hash>
+        <record_name>appr</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-07-01 20:47:59</sys_created_on>
+        <sys_id>1bd7302893226610849830018bba1054</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197c7bf1ba00000001</sys_recorded_at>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-07-01 20:47:59</sys_updated_on>
+        <type>Email Script</type>
+        <update_guid>1fd730288b226610cf5c0642dd11fa53</update_guid>
+        <update_guid_history>1fd730288b226610cf5c0642dd11fa53:1632928463</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>arthi02</sys_created_by>
+        <sys_created_on>2025-07-01 20:50:04</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_email">sys_script_email</sys_db_object>
+        <sys_id>e48f1db05ae04e1c8471bb0a3712a6e9</sys_id>
+        <sys_metadata>66c734e493226610849830018bba1092</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>appr</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_email_66c734e493226610849830018bba1092</sys_update_name>
+        <sys_update_version display_value="sys_script_email_66c734e493226610849830018bba1092">1bd7302893226610849830018bba1054</sys_update_version>
+        <sys_updated_by>arthi02</sys_updated_by>
+        <sys_updated_on>2025-07-01 20:50:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

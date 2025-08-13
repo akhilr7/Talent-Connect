@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Record page 3 column layout">401b7f093b032e506e40ad9c73e45a6a</macroponent>
+        <name>On Record Watcher Events</name>
+        <preset/>
+        <required_translations>[
+    {
+        "message": "This article was drafted by Now Assist. Be sure to review it for accuracy before saving."
+    }
+]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+async function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    if (event.name === 'RECORD_WATCHER#MESSAGE_RECEIVED') {
+        if (api.state.isGenAiTimedOut) {
+            // TODO: send Gen AI feedback = Ignored
+            return;
+        }
+
+        api.setState('isGenAiGenerating', false);
+        helpers.timing.clearTimeout(api.state.genAiTimeoutId);
+        var response = JSON.parse(event.payload.data.record.gen_ai_response.value);
+        for (var key in response.outputFields) {
+            api.emit('GEN_AI_SET_FIELD', {
+                fieldName: key,
+                value: response.outputFields[key]
+            });
+        }
+        api.emit("NOW_UXF_PAGE#ADD_NOTIFICATIONS", {
+            items: [{
+                id: "na_drafted",
+                status: "moderate",
+                icon: "ai-sparkle-fill",
+                content: await helpers.translate("This article was drafted by Now Assist. Be sure to review it for accuracy before saving."),
+                action: {
+                    type: "dismiss"
+                }
+            }]
+        });
+        api.setState('isGenAiGenerated', true);
+        api.emit("NOW_UXF_PAGE#REMOVE_NOTIFICATIONS", {
+            items: [{
+                id: "na_drafting"
+            }]
+        });
+        helpers.modal.close("modal_gen_ai");
+        var selectedRecords = [];
+        if (api.state.genAiSourceRecordId != null && api.state.genAiSourceRecordId.trim().length > 0) {
+            selectedRecords.push(api.state.genAiSourceRecordId);
+        }
+        if (api.state.filteredSelectedTasks) {
+            for (var id in api.state.filteredSelectedTasks) {
+                selectedRecords.push(id);
+            }
+        }
+        api.setState('telemetryPayload', {
+            event_key: 'taskList',
+            targetTableSysId: api.data.record.sysId,
+            selectedRecords: selectedRecords
+        });
+        api.setState('isTelemetryExecuting', true);
+    }
+    
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-28 20:49:13</sys_created_on>
+        <sys_id>501b7f093b032e506e40ad9c73e45a7b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>On Record Watcher Events</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_501b7f093b032e506e40ad9c73e45a7b</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-28 20:49:13</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_client_script_501b7f093b032e506e40ad9c73e45a7b</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Record page 3 column layout"&gt;401b7f093b032e506e40ad9c73e45a6a&lt;/macroponent&gt;&lt;name&gt;On Record Watcher Events&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[
+    {
+        "message": "This article was drafted by Now Assist. Be sure to review it for accuracy before saving."
+    }
+]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+async function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    if (event.name === 'RECORD_WATCHER#MESSAGE_RECEIVED') {
+        if (api.state.isGenAiTimedOut) {
+            // TODO: send Gen AI feedback = Ignored
+            return;
+        }
+
+        api.setState('isGenAiGenerating', false);
+        helpers.timing.clearTimeout(api.state.genAiTimeoutId);
+        var response = JSON.parse(event.payload.data.record.gen_ai_response.value);
+        for (var key in response.outputFields) {
+            api.emit('GEN_AI_SET_FIELD', {
+                fieldName: key,
+                value: response.outputFields[key]
+            });
+        }
+        api.emit("NOW_UXF_PAGE#ADD_NOTIFICATIONS", {
+            items: [{
+                id: "na_drafted",
+                status: "moderate",
+                icon: "ai-sparkle-fill",
+                content: await helpers.translate("This article was drafted by Now Assist. Be sure to review it for accuracy before saving."),
+                action: {
+                    type: "dismiss"
+                }
+            }]
+        });
+        api.setState('isGenAiGenerated', true);
+        api.emit("NOW_UXF_PAGE#REMOVE_NOTIFICATIONS", {
+            items: [{
+                id: "na_drafting"
+            }]
+        });
+        helpers.modal.close("modal_gen_ai");
+        var selectedRecords = [];
+        if (api.state.genAiSourceRecordId != null &amp;&amp; api.state.genAiSourceRecordId.trim().length &gt; 0) {
+            selectedRecords.push(api.state.genAiSourceRecordId);
+        }
+        if (api.state.filteredSelectedTasks) {
+            for (var id in api.state.filteredSelectedTasks) {
+                selectedRecords.push(id);
+            }
+        }
+        api.setState('telemetryPayload', {
+            event_key: 'taskList',
+            targetTableSysId: api.data.record.sysId,
+            selectedRecords: selectedRecords
+        });
+        api.setState('isTelemetryExecuting', true);
+    }
+    
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;ParvathiB&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-07-28 20:49:13&lt;/sys_created_on&gt;&lt;sys_id&gt;501b7f093b032e506e40ad9c73e45a7b&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;On Record Watcher Events&lt;/sys_name&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_501b7f093b032e506e40ad9c73e45a7b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;ParvathiB&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-07-28 20:49:13&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;default&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1801144402</payload_hash>
+        <record_name>On Record Watcher Events</record_name>
+        <reverted_from/>
+        <source>6ca188d33bfee2506e40ad9c73e45a14</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-28 20:49:13</sys_created_on>
+        <sys_id>541b7f093b032e506e40ad9c73e45a7e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19852cbedf60000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-28 20:49:13</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>581b7f09bf032e50b567a4c81310e17d</update_guid>
+        <update_guid_history>581b7f09bf032e50b567a4c81310e17d:1801144402</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-29 20:57:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>0bf8f0af16f347e285fb30fcd0cd5151</sys_id>
+        <sys_metadata>501b7f093b032e506e40ad9c73e45a7b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>On Record Watcher Events</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_501b7f093b032e506e40ad9c73e45a7b</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_501b7f093b032e506e40ad9c73e45a7b">541b7f093b032e506e40ad9c73e45a7e</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-29 20:57:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

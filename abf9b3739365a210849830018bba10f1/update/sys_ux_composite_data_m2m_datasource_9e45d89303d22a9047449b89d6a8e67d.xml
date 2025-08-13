@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Catalog Item page - Related Items dataset">de45d893f6d22a90570ab6c5ff5ae27f</dataset>
+        <datasource display_value="Custom Portal Catalog Item page - Related Items Datasource">d645d8931fd22a9056547ad2c61c237e</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 21:04:34</sys_created_on>
+        <sys_id>9e45d89303d22a9047449b89d6a8e67d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_9e45d89303d22a9047449b89d6a8e67d</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 21:04:34</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

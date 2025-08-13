@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="1b61cc9193392a10849830018bba106e" sys_domain="global" table="x_1759476_tal_con_candidate_details" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>sangeetha01</sys_created_by>
+            <sys_created_on>2025-05-27 17:58:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a761cc9193392a10849830018bba1071</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">1b61cc9193392a10849830018bba106e</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">784890c893f5a210849830018bba105d</sys_ui_section>
+            <sys_updated_by>sangeetha01</sys_updated_by>
+            <sys_updated_on>2025-05-27 17:58:31</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>sangeetha01</sys_created_by>
+            <sys_created_on>2025-05-27 18:01:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8c32401593392a10849830018bba101e</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">1b61cc9193392a10849830018bba106e</sys_ui_form>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">4832001593392a10849830018bba10da</sys_ui_section>
+            <sys_updated_by>sangeetha01</sys_updated_by>
+            <sys_updated_on>2025-05-27 18:01:50</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>sangeetha01</sys_created_by>
+            <sys_created_on>2025-05-27 18:00:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e5e188d193392a10849830018bba10a6</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">1b61cc9193392a10849830018bba106e</sys_ui_form>
+            <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2de188d193392a10849830018bba10a4</sys_ui_section>
+            <sys_updated_by>sangeetha01</sys_updated_by>
+            <sys_updated_on>2025-05-27 18:01:50</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1759476_tal_con_candidate_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>sangeetha01</sys_created_by>
+            <sys_created_on>2025-05-27 17:58:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1b61cc9193392a10849830018bba106e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1759476_tal_con_candidate_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_form_sections_1b61cc9193392a10849830018bba106e</sys_update_name>
+            <sys_updated_by>sangeetha01</sys_updated_by>
+            <sys_updated_on>2025-05-27 17:58:30</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

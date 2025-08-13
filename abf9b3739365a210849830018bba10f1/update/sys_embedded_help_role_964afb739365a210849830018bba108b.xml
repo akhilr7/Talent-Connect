@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1759476_tal_con.opportunity agents" name="x_1759476_tal_con.opportunity agents">524afb739365a210849830018bba108a</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-23 20:14:54</sys_created_on>
+        <sys_id>964afb739365a210849830018bba108b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>524afb739365a210849830018bba108a</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_embedded_help_role_964afb739365a210849830018bba108b</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-23 20:14:54</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

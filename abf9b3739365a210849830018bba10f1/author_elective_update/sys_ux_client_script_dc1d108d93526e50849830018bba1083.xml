@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Catalog Item Page 1">1c1d980593526e50849830018bba10e7</macroponent>
+        <name>fetch related catalog items info</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    var input = api.data.evam_data_resource_1.compositeDataViews;
+    var result = [];
+    var filterOutRecords = api.data.look_up_records_1.results.map((element) => {
+        return element.sys_id.value;
+    });
+    for (var i = 0; i < input.items.length; i++) {
+        var model = input.items[i].propValues;
+        if (filterOutRecords.indexOf(model.model.sys_id) != -1) {
+            if (model.model["related_sc_cat_item.recurring_frequency"] != null)
+                model.subtitle = model.subtitle + " with " + model.model["related_sc_cat_item.recurring_price"] + " " + model.model["related_sc_cat_item.recurring_frequency"];
+            result.push(input.items[i]);
+        }
+    }
+    input.items = result;
+    api.setState('relatedCatalogItems', input);
+    if (input.items.length > 0) {
+        api.setState('rowVisibility', false);
+    } else {
+        api.setState('rowVisibility', true);
+    }
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:52:11</sys_created_on>
+        <sys_id>dc1d108d93526e50849830018bba1083</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>fetch related catalog items info</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_dc1d108d93526e50849830018bba1083</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:52:11</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_client_script_dc1d108d93526e50849830018bba1083</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;&lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;&lt;controller_preset/&gt;&lt;includes/&gt;&lt;macroponent display_value="Catalog Item Page 1"&gt;1c1d980593526e50849830018bba10e7&lt;/macroponent&gt;&lt;name&gt;fetch related catalog items info&lt;/name&gt;&lt;preset/&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;script&gt;&lt;![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+function handler({
+    api,
+    event,
+    helpers,
+    imports
+}) {
+    var input = api.data.evam_data_resource_1.compositeDataViews;
+    var result = [];
+    var filterOutRecords = api.data.look_up_records_1.results.map((element) =&gt; {
+        return element.sys_id.value;
+    });
+    for (var i = 0; i &lt; input.items.length; i++) {
+        var model = input.items[i].propValues;
+        if (filterOutRecords.indexOf(model.model.sys_id) != -1) {
+            if (model.model["related_sc_cat_item.recurring_frequency"] != null)
+                model.subtitle = model.subtitle + " with " + model.model["related_sc_cat_item.recurring_price"] + " " + model.model["related_sc_cat_item.recurring_frequency"];
+            result.push(input.items[i]);
+        }
+    }
+    input.items = result;
+    api.setState('relatedCatalogItems', input);
+    if (input.items.length &gt; 0) {
+        api.setState('rowVisibility', false);
+    } else {
+        api.setState('rowVisibility', true);
+    }
+}]]&gt;&lt;/script&gt;&lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;&lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;parvathi03&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-06-20 21:52:11&lt;/sys_created_on&gt;&lt;sys_id&gt;dc1d108d93526e50849830018bba1083&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;fetch related catalog items info&lt;/sys_name&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ux_client_script_dc1d108d93526e50849830018bba1083&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;parvathi03&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-06-20 21:52:11&lt;/sys_updated_on&gt;&lt;target&gt;macroponent&lt;/target&gt;&lt;type&gt;default&lt;/type&gt;&lt;/sys_ux_client_script&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1619824360</payload_hash>
+        <record_name>fetch related catalog items info</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-20 21:52:11</sys_created_on>
+        <sys_id>5c1d108d93526e50849830018bba1088</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1978f53ed0d0000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-20 21:52:11</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>101d108d6a526e5035cb7b8dd9c1c688</update_guid>
+        <update_guid_history>101d108d6a526e5035cb7b8dd9c1c688:-1619824360</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 00:59:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>b165b17156344604aeba4fcc50349024</sys_id>
+        <sys_metadata>dc1d108d93526e50849830018bba1083</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>fetch related catalog items info</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_dc1d108d93526e50849830018bba1083</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_dc1d108d93526e50849830018bba1083">5c1d108d93526e50849830018bba1088</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 00:59:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="435dffb79365a210849830018bba10bf" label="Job Requirement" max_length="40" name="x_1759476_tal_con_job_requirement" text_index="true" type="collection">
+        <element label="Client Location" mandatory="true" max_length="40" name="client_location" type="string"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Vendor offered rate per hour(in percentage)" max_length="20" name="vedor_offered_percentage_rate" type="integer"/>
+        <element choice="1" label="Work Mode" mandatory="true" max_length="40" name="work_mode" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Remote" sequence="2" value="remote"/>
+                <element inactive_on_update="false" label="Hybrid" sequence="3" value="hybrid"/>
+                <element inactive_on_update="false" label="Onsite" sequence="1" value="onsite"/>
+            </choice>
+        </element>
+        <element label="Job Description" mandatory="true" max_length="4000" name="job_description" type="string"/>
+        <element label="Vedor offered rate(per hour)" max_length="20" name="vedor_offered_rate_per_hour" type="price"/>
+        <element label="Net Pay" mandatory="true" max_length="40" name="net_pay" type="string"/>
+        <element label="Position Closed Date" max_length="40" name="position_closed_date" type="glide_date"/>
+        <element label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element choice="3" default="new" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Canceled" sequence="500" value="canceled"/>
+                <element inactive_on_update="false" label="Mapped" sequence="300" value="mapped"/>
+                <element inactive_on_update="false" label="New" sequence="100" value="new"/>
+                <element inactive_on_update="false" label="Closed" sequence="400" value="closed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="200" value="inprogress"/>
+            </choice>
+        </element>
+        <element label="Client Email" mandatory="true" max_length="40" name="client_email" type="string"/>
+        <element label="Job Title" max_length="40" name="job_title" type="string"/>
+        <element label="Client Name" mandatory="true" max_length="40" name="client_name" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Job Id" max_length="40" name="number" read_only="true" type="string"/>
+        <element label="Vendor offered rate per hour(in currency)" max_length="20" name="vendor_fee" type="currency"/>
+        <element label="Hourly Rate" mandatory="true" max_length="20" name="pay" type="currency"/>
+        <element choice="1" label="Vendor offered rate type" max_length="20" name="vendor_offered_rate_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Currency" sequence="0" value="10"/>
+                <element inactive_on_update="false" label="In Percentage" sequence="1" value="20"/>
+            </choice>
+        </element>
+        <element choice="1" label="Source" max_length="40" name="source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Vendor" sequence="300" value="vendor"/>
+                <element inactive_on_update="false" label="Job Portal" sequence="100" value="job portal"/>
+                <element inactive_on_update="false" label="Email" sequence="200" value="email"/>
+            </choice>
+        </element>
+        <element label="Position Created Date" max_length="40" name="position_created_date" type="glide_date"/>
+        <element label="Duration (in years)" max_length="40" name="duration" type="integer"/>
+        <element label="Vendor Name" max_length="40" name="vendor_name" type="string"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+    </element>
+</database>

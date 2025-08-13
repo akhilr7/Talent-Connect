@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>false</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sysapproval_approver</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Talent Connect - Comments</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	var gr = new GlideRecord('x_1759476_tal_con_candidate_job'); // Replace 'your_custom_table_name' with the actual name of your custom table
+        gr.addQuery('sys_id', current.document_id); // Assuming your custom table record's sys_id is stored in the 'document_id' field of the approval record
+        gr.query();
+        while (gr.next()){
+            gr.comment = 'Approver: ' + current.approver.getDisplayValue()  + "\n" + current.comments; // Replace 'your_journal_field_name' with the actual name of your journal input field
+            gr.update();
+        }
+    
+
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-07-23 17:58:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1a93e1a73bb666506e40ad9c73e45a33</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Talent Connect - Comments</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_1a93e1a73bb666506e40ad9c73e45a33</sys_update_name>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-07-23 18:06:49</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=1a93e1a73bb666506e40ad9c73e45a33"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_script_1a93e1a73bb666506e40ad9c73e45a33</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;false&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;sysapproval_approver&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Talent Connect - Comments&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	var gr = new GlideRecord('x_1759476_tal_con_candidate_job'); // Replace 'your_custom_table_name' with the actual name of your custom table
+        gr.addQuery('sys_id', current.document_id); // Assuming your custom table record's sys_id is stored in the 'document_id' field of the approval record
+        gr.query();
+        while (gr.next()){
+            gr.comment = 'Approver: ' + current.approver.getDisplayValue()  + "\n" + current.comments; // Replace 'your_journal_field_name' with the actual name of your journal input field
+            gr.update();
+        }
+    
+
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;ArthiPriya&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-07-23 17:58:03&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;1a93e1a73bb666506e40ad9c73e45a33&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Talent Connect - Comments&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_1a93e1a73bb666506e40ad9c73e45a33&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;ArthiPriya&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-07-23 18:06:49&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=1a93e1a73bb666506e40ad9c73e45a33"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1016629178</payload_hash>
+        <record_name>Talent Connect - Comments</record_name>
+        <reverted_from/>
+        <source>9230e9a33bb666506e40ad9c73e45ae8</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-07-23 18:06:49</sys_created_on>
+        <sys_id>74f52d2b3bb666506e40ad9c73e45ab5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198387773690000001</sys_recorded_at>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-07-23 18:06:49</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>38f52d2b84b666509eec195b8139f6b4</update_guid>
+        <update_guid_history>38f52d2b84b666509eec195b8139f6b4:-1016629178,d084e9e3c3b66650ad1fe5aa907626b0:1056282841,3f5425a797b66650e95c81c2ba147fae:1883906946,acf369a753b666502581ed37ace2a1c5:1043770588</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-07-24 21:30:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>148f33257f4d4320820e5f3ecd31f900</sys_id>
+        <sys_metadata>1a93e1a73bb666506e40ad9c73e45a33</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Talent Connect - Comments</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Sysapproval Approver">648e92c63bb122108ee099dc73e45a9e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_1a93e1a73bb666506e40ad9c73e45a33</sys_update_name>
+        <sys_update_version display_value="sys_script_1a93e1a73bb666506e40ad9c73e45a33">74f52d2b3bb666506e40ad9c73e45ab5</sys_update_version>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-07-24 21:30:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

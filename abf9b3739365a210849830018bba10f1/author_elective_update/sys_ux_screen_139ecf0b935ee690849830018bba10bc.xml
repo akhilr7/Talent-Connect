@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen">
+    <sys_ux_screen action="DELETE">
+        <active>true</active>
+        <app_config display_value="Talent Connect Portal App Config">0735c205739a6e503ad2a6e3a1c79831</app_config>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <event_mappings>[
+    {
+        "eventMappingId": "rWZuggPabbCkUBjjhaaMrOffCKccceedd",
+        "isConfiguration": false,
+        "offRowStorageId": null,
+        "sourceEventApiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_4f9ecf0b935ee690849830018bba106c",
+        "sourceEventCorrelationId": null,
+        "sourceEventDefinition": {
+            "apiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_4f9ecf0b935ee690849830018bba106c",
+            "id": null,
+            "type": "UXEVENT"
+        },
+        "sourceEventSysId": null,
+        "targets": [
+            {
+                "broker": null,
+                "clientScript": null,
+                "clientTransformScript": "",
+                "conditional": null,
+                "declarativeAction": null,
+                "event": {
+                    "apiName": "sn_canvas_core.NAV_ITEM_SELECTED",
+                    "payload": {
+                        "type": "JSON_LITERAL",
+                        "value": {
+                            "external": null,
+                            "fields": {
+                                "sysId": "b41be3f8935e2e50849830018bba105d"
+                            },
+                            "multiInstField": null,
+                            "navigationOptions": {
+                                "navigateExternal": true
+                            },
+                            "params": null,
+                            "passiveNavigation": null,
+                            "redirect": null,
+                            "route": "catalog",
+                            "targetRoute": null,
+                            "title": null
+                        }
+                    },
+                    "sysId": "8b82bf18e5276c8e423b6e4e0889b463"
+                },
+                "operation": null,
+                "targetId": "SgddbbyfLuCEUMjjUeeLJmbbgVFda",
+                "type": "EVENT"
+            }
+        ]
+    }
+]</event_mappings>
+        <macroponent display_value="Search Page for candidate">4f9ecf0b935ee690849830018bba106c</macroponent>
+        <macroponent_config>{
+    "bare": {
+        "type": "JSON_LITERAL",
+        "value": true
+    },
+    "headerLevel": {
+        "type": "JSON_LITERAL",
+        "value": "1"
+    },
+    "headingOnlyVisibleToScreenReaders": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "interceptNotifications": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "label": {
+        "type": "TRANSLATION_LITERAL",
+        "value": {
+            "code": null,
+            "comment": "",
+            "message": ""
+        }
+    },
+    "propagateNotifications": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "scrollable": {
+        "type": "JSON_LITERAL",
+        "value": "none"
+    },
+    "searchContextConfigId": {
+        "type": "JSON_LITERAL",
+        "value": ""
+    },
+    "searchTerm": {
+        "type": "JSON_LITERAL",
+        "value": ""
+    }
+}</macroponent_config>
+        <name>Search Page for candidate</name>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <required_translations>[ ]</required_translations>
+        <rollback_screen/>
+        <screen_condition/>
+        <screen_type display_value="Search Page">4b35c2056c9a6e5010fe7f201382b759</screen_type>
+        <sys_class_name>sys_ux_screen</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 15:55:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>139ecf0b935ee690849830018bba10bc</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Search Page for candidate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_screen_139ecf0b935ee690849830018bba10bc</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 17:19:04</sys_updated_on>
+    </sys_ux_screen>
+    <sys_translated_text action="DELETE" query="documentkey=139ecf0b935ee690849830018bba10bc"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_screen_139ecf0b935ee690849830018bba10bc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen"><sys_ux_screen action="INSERT_OR_UPDATE"><active>true</active><app_config display_value="Talent Connect Portal App Config">0735c205739a6e503ad2a6e3a1c79831</app_config><description/><disable_auto_reflow>false</disable_auto_reflow><event_mappings>[
+    {
+        "eventMappingId": "rWZuggPabbCkUBjjhaaMrOffCKccceedd",
+        "isConfiguration": false,
+        "offRowStorageId": null,
+        "sourceEventApiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_4f9ecf0b935ee690849830018bba106c",
+        "sourceEventCorrelationId": null,
+        "sourceEventDefinition": {
+            "apiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_4f9ecf0b935ee690849830018bba106c",
+            "id": null,
+            "type": "UXEVENT"
+        },
+        "sourceEventSysId": null,
+        "targets": [
+            {
+                "broker": null,
+                "clientScript": null,
+                "clientTransformScript": "",
+                "conditional": null,
+                "declarativeAction": null,
+                "event": {
+                    "apiName": "sn_canvas_core.NAV_ITEM_SELECTED",
+                    "payload": {
+                        "type": "JSON_LITERAL",
+                        "value": {
+                            "external": null,
+                            "fields": {
+                                "sysId": "b41be3f8935e2e50849830018bba105d"
+                            },
+                            "multiInstField": null,
+                            "navigationOptions": {
+                                "navigateExternal": true
+                            },
+                            "params": null,
+                            "passiveNavigation": null,
+                            "redirect": null,
+                            "route": "catalog",
+                            "targetRoute": null,
+                            "title": null
+                        }
+                    },
+                    "sysId": "8b82bf18e5276c8e423b6e4e0889b463"
+                },
+                "operation": null,
+                "targetId": "SgddbbyfLuCEUMjjUeeLJmbbgVFda",
+                "type": "EVENT"
+            }
+        ]
+    }
+]</event_mappings><macroponent display_value="Search Page for candidate">4f9ecf0b935ee690849830018bba106c</macroponent><macroponent_config>{
+    "bare": {
+        "type": "JSON_LITERAL",
+        "value": true
+    },
+    "headerLevel": {
+        "type": "JSON_LITERAL",
+        "value": "1"
+    },
+    "headingOnlyVisibleToScreenReaders": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "interceptNotifications": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "label": {
+        "type": "TRANSLATION_LITERAL",
+        "value": {
+            "code": null,
+            "comment": "",
+            "message": ""
+        }
+    },
+    "propagateNotifications": {
+        "type": "JSON_LITERAL",
+        "value": false
+    },
+    "scrollable": {
+        "type": "JSON_LITERAL",
+        "value": "none"
+    },
+    "searchContextConfigId": {
+        "type": "JSON_LITERAL",
+        "value": ""
+    },
+    "searchTerm": {
+        "type": "JSON_LITERAL",
+        "value": ""
+    }
+}</macroponent_config><name>Search Page for candidate</name><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><required_translations>[ ]</required_translations><rollback_screen/><screen_condition/><screen_type display_value="Search Page">4b35c2056c9a6e5010fe7f201382b759</screen_type><sys_class_name>sys_ux_screen</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-27 15:55:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>139ecf0b935ee690849830018bba10bc</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Search Page for candidate</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_screen_139ecf0b935ee690849830018bba10bc</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-27 17:19:04</sys_updated_on></sys_ux_screen><sys_translated_text action="delete_multiple" query="documentkey=139ecf0b935ee690849830018bba10bc"/></record_update>]]></payload>
+        <payload_hash>1226210595</payload_hash>
+        <record_name>Search Page for candidate</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 17:19:04</sys_created_on>
+        <sys_id>00b1a30393dee690849830018bba10a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197b26666e30000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 17:19:04</sys_updated_on>
+        <type>UX Screen</type>
+        <update_guid>c4b1a303a8dee6909c52e6b55afda79f</update_guid>
+        <update_guid_history>c4b1a303a8dee6909c52e6b55afda79f:1226210595,cc3f434b755ee69066b716d1e225e554:1837966161,d79ecf0be95ee690dbc72cb6ae074fbf:-690839015</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-27 17:31:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_screen">sys_ux_screen</sys_db_object>
+        <sys_id>1913863a39d04f9087f5c2cf84f2f039</sys_id>
+        <sys_metadata>139ecf0b935ee690849830018bba10bc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Search Page for candidate</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_screen_139ecf0b935ee690849830018bba10bc</sys_update_name>
+        <sys_update_version display_value="sys_ux_screen_139ecf0b935ee690849830018bba10bc">00b1a30393dee690849830018bba10a0</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-27 17:31:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,1144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>chrome_menu</name>
+        <page display_value="Talent Connect Portal">4335c205609a6e5087998943816a1831</page>
+        <required_translations>[ {
+  "message" : "Browse Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Browse Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1.1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1.2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2.1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2.2",
+  "comment" : ""
+}, {
+  "message" : "Candidate",
+  "comment" : ""
+}, {
+  "message" : "Create New Candidate",
+  "comment" : ""
+}, {
+  "message" : "Create New Job",
+  "comment" : ""
+}, {
+  "message" : "Direct action",
+  "comment" : ""
+}, {
+  "message" : "Jobs",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.3",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.3",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix>chrome_menu</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 05:27:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4b35c2058a9a6e502e759d40b38d0938</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>chrome_menu</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_page_property_4b35c2058a9a6e502e759d40b38d0938</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 06:31:16</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1759476_tal_con.4335c205609a6e5087998943816a1831.root.global.chrome_menu</unique_name>
+        <value>[&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+            "translatable":true, &#13;
+            "message":"Candidate"&#13;
+          }&#13;
+       },&#13;
+       "children":{&#13;
+          "action":{&#13;
+             "label": {&#13;
+                "translatable":true, &#13;
+                "message":"Create New Candidate"&#13;
+              },&#13;
+             "type":"route",&#13;
+             "rightIcon":"chevron-right-fill",&#13;
+             "value":{&#13;
+                "route":"catalog",&#13;
+                "reload":true,&#13;
+                "fields":{&#13;
+                   "sysId": "b41be3f8935e2e50849830018bba105d"&#13;
+                }&#13;
+             }&#13;
+          },&#13;
+          "items":[&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 1"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                          "translatable":true, &#13;
+                          "message":"Browse Menu Item 1"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                          "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                              "translatable":true, &#13;
+                              "message":"Menu Item 1.1"&#13;
+                            },&#13;
+                            "type":"route",&#13;
+                            "value":{&#13;
+                              "route":"article",&#13;
+                                 "fields":{&#13;
+                                    "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                              }&#13;
+                            }&#13;
+                          }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                              "translatable":true, &#13;
+                              "message":"Menu Item 1.2"&#13;
+                            },&#13;
+                            "type":"route",&#13;
+                            "value":{&#13;
+                              "route":"article",&#13;
+                                 "fields":{&#13;
+                                    "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                              }&#13;
+                            }&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             },&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 2"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                        "translatable":true, &#13;
+                        "message":"Browse Menu Item 2"&#13;
+                      },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.1"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.2"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.3"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             }&#13;
+          ]&#13;
+       }&#13;
+    },&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+              "translatable":true, &#13;
+              "message":"Jobs"&#13;
+            }&#13;
+       },&#13;
+       "children":{&#13;
+          "action":{&#13;
+             "label": {&#13;
+                "translatable":true, &#13;
+                "message":"Create New Job"&#13;
+              },&#13;
+             "type":"route",&#13;
+             "rightIcon":"chevron-right-fill",&#13;
+             "value":{&#13;
+                "route":"catalog",&#13;
+                    "fields":{&#13;
+                      "sysId": "cf719c4d93126e50849830018bba102e"&#13;
+                }&#13;
+             }&#13;
+          },&#13;
+          "items":[&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 1"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                          "translatable":true, &#13;
+                       "message":"Browse all Menu Item 1"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 1.1"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                  "translatable": true, &#13;
+                   "message": "Browse all Menu Item 1.1"&#13;
+                                },&#13;
+                               "type": "route",&#13;
+                               "rightIcon": "chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route": "article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable": true, &#13;
+                                        "message": "Menu Item 1.1.1"&#13;
+                                      },&#13;
+                                     "type": "route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.1.2"&#13;
+                                      },&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                          }&#13;
+                                      }&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 1.2"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label": {&#13;
+                                  "translatable":true, &#13;
+                                  "message":"Browse all Menu Item 1.2"&#13;
+                                },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.1"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.2"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.3"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             },&#13;
+             {&#13;
+                "value":{&#13;
+                   "label":{&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 2"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label":{&#13;
+                          "translatable":true, &#13;
+                      "message":"Browse all Menu Item 2"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                          "fields":{&#13;
+                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.1"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                    "translatable":true, &#13;
+                  "message":"Browse all Menu Item 2.1"&#13;
+                                  },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 2.1.1"&#13;
+                                      },&#13;
+                                     "type":"route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                          "translatable":true, &#13;
+                "message":"Menu Item 2.1.2"&#13;
+                                        },&#13;
+                                     "type":"route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.2"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                    "translatable":true, &#13;
+                 "message":"Browse all Menu Item 2.2"&#13;
+                                  },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 2.2.1"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             }&#13;
+          ]&#13;
+       }&#13;
+    },&#13;
+&#13;
+    {&#13;
+       "value":{&#13;
+          "label":{&#13;
+              "translatable":true, &#13;
+              "message":"Direct action"&#13;
+            },&#13;
+          "target":"",&#13;
+          "type":"route",&#13;
+          "value":{&#13;
+            "route":"article",&#13;
+              "fields":{&#13;
+                "sysId": "7c8f75b5474321009db4b5b08b9a71b5"&#13;
+            }&#13;
+          }&#13;
+       }&#13;
+    }&#13;
+ ]</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=4b35c2058a9a6e502e759d40b38d0938"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>f650814a3bf352588d70e0bf55e45a1b</instance_id>
+        <instance_name>dev297036</instance_name>
+        <name>sys_ux_page_property_4b35c2058a9a6e502e759d40b38d0938</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>chrome_menu</name><page display_value="Talent Connect Portal">4335c205609a6e5087998943816a1831</page><required_translations>[ {
+  "message" : "Browse Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Browse Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1.1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 1.2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2.1",
+  "comment" : ""
+}, {
+  "message" : "Browse all Menu Item 2.2",
+  "comment" : ""
+}, {
+  "message" : "Candidate",
+  "comment" : ""
+}, {
+  "message" : "Create New Candidate",
+  "comment" : ""
+}, {
+  "message" : "Create New Job",
+  "comment" : ""
+}, {
+  "message" : "Direct action",
+  "comment" : ""
+}, {
+  "message" : "Jobs",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 1.2.3",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.1.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.2",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.2.1",
+  "comment" : ""
+}, {
+  "message" : "Menu Item 2.3",
+  "comment" : ""
+} ]</required_translations><route/><suffix>chrome_menu</suffix><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>parvathi03</sys_created_by><sys_created_on>2025-06-21 05:27:19</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4b35c2058a9a6e502e759d40b38d0938</sys_id><sys_mod_count>7</sys_mod_count><sys_name>chrome_menu</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_page_property_4b35c2058a9a6e502e759d40b38d0938</sys_update_name><sys_updated_by>parvathi03</sys_updated_by><sys_updated_on>2025-06-21 06:31:16</sys_updated_on><type>json</type><unique_name>x_1759476_tal_con.4335c205609a6e5087998943816a1831.root.global.chrome_menu</unique_name><value>[&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+            "translatable":true, &#13;
+            "message":"Candidate"&#13;
+          }&#13;
+       },&#13;
+       "children":{&#13;
+          "action":{&#13;
+             "label": {&#13;
+                "translatable":true, &#13;
+                "message":"Create New Candidate"&#13;
+              },&#13;
+             "type":"route",&#13;
+             "rightIcon":"chevron-right-fill",&#13;
+             "value":{&#13;
+                "route":"catalog",&#13;
+                "reload":true,&#13;
+                "fields":{&#13;
+                   "sysId": "b41be3f8935e2e50849830018bba105d"&#13;
+                }&#13;
+             }&#13;
+          },&#13;
+          "items":[&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 1"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                          "translatable":true, &#13;
+                          "message":"Browse Menu Item 1"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                          "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                              "translatable":true, &#13;
+                              "message":"Menu Item 1.1"&#13;
+                            },&#13;
+                            "type":"route",&#13;
+                            "value":{&#13;
+                              "route":"article",&#13;
+                                 "fields":{&#13;
+                                    "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                              }&#13;
+                            }&#13;
+                          }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                              "translatable":true, &#13;
+                              "message":"Menu Item 1.2"&#13;
+                            },&#13;
+                            "type":"route",&#13;
+                            "value":{&#13;
+                              "route":"article",&#13;
+                                 "fields":{&#13;
+                                    "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                              }&#13;
+                            }&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             },&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 2"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                        "translatable":true, &#13;
+                        "message":"Browse Menu Item 2"&#13;
+                      },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "3020c9b1474321009db4b5b08b9a712d"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.1"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.2"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label": {&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.3"&#13;
+                              },&#13;
+                            "type":"external",&#13;
+                            "rightIcon":"open-link-fill",&#13;
+                            "value":{"href": "www.servicenow.com"}&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             }&#13;
+          ]&#13;
+       }&#13;
+    },&#13;
+    {&#13;
+       "value":{&#13;
+          "label": {&#13;
+              "translatable":true, &#13;
+              "message":"Jobs"&#13;
+            }&#13;
+       },&#13;
+       "children":{&#13;
+          "action":{&#13;
+             "label": {&#13;
+                "translatable":true, &#13;
+                "message":"Create New Job"&#13;
+              },&#13;
+             "type":"route",&#13;
+             "rightIcon":"chevron-right-fill",&#13;
+             "value":{&#13;
+                "route":"catalog",&#13;
+                    "fields":{&#13;
+                      "sysId": "cf719c4d93126e50849830018bba102e"&#13;
+                }&#13;
+             }&#13;
+          },&#13;
+          "items":[&#13;
+             {&#13;
+                "value":{&#13;
+                   "label": {&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 1"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label": {&#13;
+                          "translatable":true, &#13;
+                       "message":"Browse all Menu Item 1"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                            "fields":{&#13;
+                              "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 1.1"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                  "translatable": true, &#13;
+                   "message": "Browse all Menu Item 1.1"&#13;
+                                },&#13;
+                               "type": "route",&#13;
+                               "rightIcon": "chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route": "article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable": true, &#13;
+                                        "message": "Menu Item 1.1.1"&#13;
+                                      },&#13;
+                                     "type": "route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.1.2"&#13;
+                                      },&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                          }&#13;
+                                      }&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 1.2"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label": {&#13;
+                                  "translatable":true, &#13;
+                                  "message":"Browse all Menu Item 1.2"&#13;
+                                },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.1"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label": {&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.2"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 1.2.3"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             },&#13;
+             {&#13;
+                "value":{&#13;
+                   "label":{&#13;
+                      "translatable":true, &#13;
+                      "message":"Menu Item 2"&#13;
+                    }&#13;
+                },&#13;
+                "children":{&#13;
+                   "action":{&#13;
+                      "label":{&#13;
+                          "translatable":true, &#13;
+                      "message":"Browse all Menu Item 2"&#13;
+                        },&#13;
+                      "type":"route",&#13;
+                      "rightIcon":"chevron-right-fill",&#13;
+                      "value":{&#13;
+                        "route":"article",&#13;
+                          "fields":{&#13;
+                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                        }&#13;
+                      }&#13;
+                   },&#13;
+                   "items":[&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.1"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                    "translatable":true, &#13;
+                  "message":"Browse all Menu Item 2.1"&#13;
+                                  },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 2.1.1"&#13;
+                                      },&#13;
+                                     "type":"route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               },&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                          "translatable":true, &#13;
+                "message":"Menu Item 2.1.2"&#13;
+                                        },&#13;
+                                     "type":"route",&#13;
+                                     "value":{&#13;
+                                        "route":"article",&#13;
+                                          "fields":{&#13;
+                                            "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                        }&#13;
+                                      }&#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      },&#13;
+                      {&#13;
+                         "value":{&#13;
+                            "label":{&#13;
+                                "translatable":true, &#13;
+                                "message":"Menu Item 2.2"&#13;
+                              }&#13;
+                         },&#13;
+                         "children":{&#13;
+                            "action":{&#13;
+                               "label":{&#13;
+                                    "translatable":true, &#13;
+                 "message":"Browse all Menu Item 2.2"&#13;
+                                  },&#13;
+                               "type":"route",&#13;
+                               "rightIcon":"chevron-right-fill",&#13;
+                               "value":{&#13;
+                                  "route":"article",&#13;
+                                    "fields":{&#13;
+                                      "sysId": "8aef1935474321009db4b5b08b9a7113"&#13;
+                                  }&#13;
+                               }&#13;
+                            },&#13;
+                            "items":[&#13;
+                               {&#13;
+                                  "value":{&#13;
+                                     "label":{&#13;
+                                        "translatable":true, &#13;
+                                        "message":"Menu Item 2.2.1"&#13;
+                                      },&#13;
+                                     "type":"external",&#13;
+                                     "rightIcon":"open-link-fill",&#13;
+                                     "value":{"href": "www.servicenow.com"}&#13;
+&#13;
+                                     &#13;
+                                  }&#13;
+                               }&#13;
+                            ]&#13;
+                         }&#13;
+                      }&#13;
+                   ]&#13;
+                }&#13;
+             }&#13;
+          ]&#13;
+       }&#13;
+    },&#13;
+&#13;
+    {&#13;
+       "value":{&#13;
+          "label":{&#13;
+              "translatable":true, &#13;
+              "message":"Direct action"&#13;
+            },&#13;
+          "target":"",&#13;
+          "type":"route",&#13;
+          "value":{&#13;
+            "route":"article",&#13;
+              "fields":{&#13;
+                "sysId": "7c8f75b5474321009db4b5b08b9a71b5"&#13;
+            }&#13;
+          }&#13;
+       }&#13;
+    }&#13;
+ ]</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=4b35c2058a9a6e502e759d40b38d0938"/></record_update>]]></payload>
+        <payload_hash>999580467</payload_hash>
+        <record_name>chrome_menu</record_name>
+        <reverted_from/>
+        <source>e3f9b3739365a210849830018bba10f6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-21 06:31:16</sys_created_on>
+        <sys_id>c4e39e0993da6e50849830018bba108e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197912f27600000001</sys_recorded_at>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-21 06:31:16</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>8ce39e0907da6e506b4453306ba9bc8d</update_guid>
+        <update_guid_history>8ce39e0907da6e506b4453306ba9bc8d:999580467,7ca356497fda6e50a2087f3fa9c1b934:-1258964934,d8331e85d7da6e501b405b76ab7aa7a4:1172606465,b2e21685a0da6e50a7ce28a0d6bbb76c:1929590338,2b4152052fda6e5046b2e177f18518c2:-1431416062,ca5f86c16eda6e50fed5abf91be9c15c:-1013941945,992d42cdb59a6e50debd194623e3231b:1737442713,dd2d42cdff9a6e500a645209d3bd8719:432655515</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-07-18 05:20:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>0eab5fe27f104a3e86acee38ff9d0ba1</sys_id>
+        <sys_metadata>4b35c2058a9a6e502e759d40b38d0938</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_menu</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_4b35c2058a9a6e502e759d40b38d0938</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_4b35c2058a9a6e502e759d40b38d0938">c4e39e0993da6e50849830018bba108e</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-07-18 05:20:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

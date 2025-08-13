@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>vendor_fee</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-25 04:56:40</sys_created_on>
+        <sys_id>f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vendor_fee</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ui_policy_action_f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-25 04:56:40</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <ui_policy display_value="source is vendor vendor details visible">31440dc8fb8b6a50bebdf59f5eefdcd0</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ui_policy_action_f5440dc8fb8b6a50bebdf59f5eefdcd5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>vendor_fee</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>ParvathiB</sys_created_by><sys_created_on>2025-07-25 04:56:40</sys_created_on><sys_id>f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>vendor_fee</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ui_policy_action_f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_update_name><sys_updated_by>ParvathiB</sys_updated_by><sys_updated_on>2025-07-25 04:56:40</sys_updated_on><table>x_1759476_tal_con_job_requirement</table><ui_policy display_value="source is vendor vendor details visible">31440dc8fb8b6a50bebdf59f5eefdcd0</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action></record_update>]]></payload>
+        <payload_hash>358283285</payload_hash>
+        <record_name>vendor_fee</record_name>
+        <reverted_from/>
+        <source>6ca188d33bfee2506e40ad9c73e45a14</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-25 04:56:40</sys_created_on>
+        <sys_id>3d440dc8fb8b6a50bebdf59f5eefdcd7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1983ff0c6ea0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-25 04:56:40</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>31440dc85e8b6a50d7e3857e55bcd2d7</update_guid>
+        <update_guid_history>31440dc85e8b6a50d7e3857e55bcd2d7:358283285</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-07-25 05:10:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>6d3ef298a15e4fbc923480469dc6f090</sys_id>
+        <sys_metadata>f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vendor_fee</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_f5440dc8fb8b6a50bebdf59f5eefdcd5</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_f5440dc8fb8b6a50bebdf59f5eefdcd5">3d440dc8fb8b6a50bebdf59f5eefdcd7</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-07-25 05:10:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

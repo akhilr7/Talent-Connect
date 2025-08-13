@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="canvas_user" name="canvas_user">8536f54bc713330072b211d4d8c26080</contains>
+        <role display_value="x_1759476_tal_con.candidate_job_user" name="x_1759476_tal_con.candidate_job_user">a2c1bccc9379a210849830018bba1086</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-05 14:20:39</sys_created_on>
+        <sys_id>e2dea76b3b43a6906e40ad9c73e45ac0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>canvas_user.x_1759476_tal_con.candidate_job_user</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_user_role_contains_e2dea76b3b43a6906e40ad9c73e45ac0</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-05 14:20:39</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

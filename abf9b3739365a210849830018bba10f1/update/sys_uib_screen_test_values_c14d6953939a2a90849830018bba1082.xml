@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "sysId": "0069641493966a50849830018bba1017",
+    "table": "sysapproval_approver"
+}</macroponent_config>
+        <screen display_value="Record Page(request) Default">cf35c205ec9a6e5072684580c59bf935</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-28 03:28:55</sys_created_on>
+        <sys_id>c14d6953939a2a90849830018bba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_c14d6953939a2a90849830018bba1082</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-28 03:28:55</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>
