@@ -280,6 +280,93 @@
                                                                         "type": "EVENT"
                                                                     }
                                                                 ]
+                                                            },
+                                                            {
+                                                                "eventMappingId": "KkWMFvXLCkWqjjccYBeeddfdhtFQg",
+                                                                "isConfiguration": false,
+                                                                "offRowStorageId": null,
+                                                                "sourceEventApiName": "sn_record_list_con.NOW_RECORD_LIST_CONNECTED#ROW_CLICKED",
+                                                                "sourceEventCorrelationId": null,
+                                                                "sourceEventDefinition": {
+                                                                    "apiName": "sn_record_list_con.NOW_RECORD_LIST_CONNECTED#ROW_CLICKED",
+                                                                    "id": null,
+                                                                    "type": "UXEVENT"
+                                                                },
+                                                                "sourceEventSysId": null,
+                                                                "targets": [
+                                                                    {
+                                                                        "broker": null,
+                                                                        "clientScript": null,
+                                                                        "clientTransformScript": "",
+                                                                        "conditional": null,
+                                                                        "declarativeAction": null,
+                                                                        "event": {
+                                                                            "apiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_16ce01a493a26610849830018bba10f9",
+                                                                            "payload": {
+                                                                                "container": {
+                                                                                    "external": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "fields": {
+                                                                                        "container": {
+                                                                                            "sysId": {
+                                                                                                "binding": {
+                                                                                                    "address": [
+                                                                                                        "sys_id"
+                                                                                                    ]
+                                                                                                },
+                                                                                                "type": "EVENT_PAYLOAD_BINDING"
+                                                                                            },
+                                                                                            "table": {
+                                                                                                "type": "JSON_LITERAL",
+                                                                                                "value": "x_1759476_tal_con_job_requirement"
+                                                                                            }
+                                                                                        },
+                                                                                        "type": "MAP_CONTAINER"
+                                                                                    },
+                                                                                    "multiInstField": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "navigationOptions": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "params": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "passiveNavigation": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "redirect": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "route": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": "editable-form-of-job-req"
+                                                                                    },
+                                                                                    "targetRoute": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    },
+                                                                                    "title": {
+                                                                                        "type": "JSON_LITERAL",
+                                                                                        "value": null
+                                                                                    }
+                                                                                },
+                                                                                "type": "MAP_CONTAINER"
+                                                                            },
+                                                                            "sysId": "b7c4878293226e10849830018bba1078"
+                                                                        },
+                                                                        "operation": null,
+                                                                        "targetId": "MqgHifxQCkfhjjjjcKiiiqhyNPM",
+                                                                        "type": "EVENT"
+                                                                    }
+                                                                ]
                                                             }
                                                         ],
                                                         "isHidden": {
@@ -3786,14 +3873,14 @@
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-07-01 22:28:08</sys_created_on>
         <sys_id>16ce01a493a26610849830018bba10f9</sys_id>
-        <sys_mod_count>25</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_name>page</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_macroponent_16ce01a493a26610849830018bba10f9</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-08-01 14:39:37</sys_updated_on>
+        <sys_updated_on>2025-08-18 17:31:09</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=16ce01a493a26610849830018bba10f9"/>
 </record_update>

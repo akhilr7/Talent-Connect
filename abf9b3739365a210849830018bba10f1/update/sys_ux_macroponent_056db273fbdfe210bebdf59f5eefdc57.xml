@@ -116,6 +116,31 @@
                                 },
                                 "slot": null,
                                 "styles": null
+                            },
+                            {
+                                "bundleLink": {
+                                    "bundleInstanceId": "form_1",
+                                    "elementType": "member",
+                                    "originalElementId": "display_only_record_form"
+                                },
+                                "definition": {
+                                    "id": "f4d3254a798ef092d9023d408f257789",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementId": "display_only_record_form",
+                                "elementLabel": "Display Only Form",
+                                "eventMappings": [],
+                                "isHidden": {
+                                    "type": "JSON_LITERAL",
+                                    "value": null
+                                },
+                                "preset": {
+                                    "controllerElementId": "record",
+                                    "id": "d47e3591999fa213338037c11623e30f"
+                                },
+                                "propertyValues": {},
+                                "slot": null,
+                                "styles": null
                             }
                         ],
                         "layout": {
@@ -128,6 +153,13 @@
                                             "align-self": "flex-end",
                                             "position": "absolute",
                                             "z-index": "99"
+                                        }
+                                    },
+                                    {
+                                        "element_id": "display_only_record_form",
+                                        "styles": {
+                                            "min-height": "80px",
+                                            "min-width": "504px"
                                         }
                                     }
                                 ],
@@ -179,8 +211,8 @@
             "id": "d356d14b6e293a3020a244b63d278d8f",
             "type": "MACROPONENT"
         },
-        "elementId": "container_1",
-        "elementLabel": "Container 1",
+        "elementId": "column_layout_1",
+        "elementLabel": "Column layout 1",
         "eventMappings": [],
         "isHidden": {
             "type": "JSON_LITERAL",
@@ -190,264 +222,34 @@
             "composition": [
                 {
                     "definition": {
-                        "id": "4335ba6dca80378f7ba7a67cd6667bec",
-                        "type": "MACROPONENT"
-                    },
-                    "elementId": "stylized_text_1",
-                    "elementLabel": "Stylized text 1",
-                    "eventMappings": [],
-                    "isHidden": {
-                        "type": "JSON_LITERAL",
-                        "value": null
-                    },
-                    "preset": null,
-                    "propertyValues": {
-                        "configAria": {
-                            "container": {},
-                            "type": "MAP_CONTAINER"
-                        },
-                        "css": {
-                            "type": "JSON_LITERAL",
-                            "value": "* { \r\n    font-size: 25px;\r\n}"
-                        },
-                        "tag": {
-                            "type": "JSON_LITERAL",
-                            "value": "span"
-                        },
-                        "text": {
-                            "type": "TRANSLATION_LITERAL",
-                            "value": {
-                                "code": null,
-                                "comment": "",
-                                "message": "Candidate form"
-                            }
-                        }
-                    },
-                    "slot": null,
-                    "styles": null
-                },
-                {
-                    "definition": {
                         "id": "d356d14b6e293a3020a244b63d278d8f",
                         "type": "MACROPONENT"
                     },
-                    "elementId": "column_layout_1",
-                    "elementLabel": "Column layout 1",
+                    "elementId": "__YddyWReehhhhTCkddKjjocCCqZzffyIaa__column_1",
+                    "elementLabel": "Column 1",
                     "eventMappings": [],
                     "isHidden": {
                         "type": "JSON_LITERAL",
                         "value": null
                     },
                     "overrides": {
-                        "composition": [
-                            {
-                                "definition": {
-                                    "id": "d356d14b6e293a3020a244b63d278d8f",
-                                    "type": "MACROPONENT"
-                                },
-                                "elementId": "__eehhskirPiiuAaawljjYsJobcuSddUm__column_1",
-                                "elementLabel": "Column 1",
-                                "eventMappings": [],
-                                "isHidden": {
-                                    "type": "JSON_LITERAL",
-                                    "value": null
-                                },
-                                "overrides": {
-                                    "composition": [
-                                        {
-                                            "bundleLink": {
-                                                "bundleInstanceId": "form_1",
-                                                "elementType": "root",
-                                                "originalElementId": "form_default"
-                                            },
-                                            "definition": {
-                                                "id": "cdf8d604a3fda59e69ccd6dd407263d6",
-                                                "type": "MACROPONENT"
-                                            },
-                                            "elementId": "form_default",
-                                            "elementLabel": "Form Default",
-                                            "eventMappings": [],
-                                            "extensionPoints": [],
-                                            "isHero": false,
-                                            "isNonDestructive": false,
-                                            "items": [],
-                                            "overrides": null,
-                                            "preset": {
-                                                "controllerElementId": "record",
-                                                "disabledEventTargetIds": [],
-                                                "id": "187b98f917f400e17ab765dee8b4fb04"
-                                            },
-                                            "propertyValues": {
-                                                "disableCollapse": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "inRecordPageTab": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "inUiBuilder": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": true
-                                                },
-                                                "isContextMenuHidden": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "isFormOptionsHidden": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "isRemovePaddingLeft": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "isSectionMenuHidden": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "isSectionTitleHidden": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": false
-                                                },
-                                                "scrollableHost": {
-                                                    "type": "JSON_LITERAL",
-                                                    "value": null
-                                                }
-                                            },
-                                            "slot": null,
-                                            "styles": null
-                                        },
-                                        {
-                                            "bundleLink": {
-                                                "bundleInstanceId": "form_1",
-                                                "elementType": "root",
-                                                "originalElementId": "domain_form_layout"
-                                            },
-                                            "definition": {
-                                                "id": "b6151414a3cbd00c6e3421d3dee5de8b",
-                                                "type": "MACROPONENT"
-                                            },
-                                            "elementId": "domain_form_layout",
-                                            "elementLabel": "Domain Form Layout",
-                                            "eventMappings": [],
-                                            "extensionPoints": [],
-                                            "isHero": false,
-                                            "isNonDestructive": false,
-                                            "items": [],
-                                            "overrides": null,
-                                            "preset": {
-                                                "controllerElementId": "record",
-                                                "disabledEventTargetIds": [],
-                                                "id": "83581462835c111ce7b6f31b42c23b26"
-                                            },
-                                            "propertyValues": {},
-                                            "slot": null,
-                                            "styles": null
-                                        }
-                                    ],
-                                    "layout": {
-                                        "default": {
-                                            "children": null,
-                                            "items": [
-                                                {
-                                                    "element_id": "form_default"
-                                                },
-                                                {
-                                                    "element_id": "domain_form_layout"
-                                                }
-                                            ],
-                                            "root": null,
-                                            "styles": {
-                                                "align-items": "stretch",
-                                                "box-sizing": "border-box",
-                                                "flex-direction": "column",
-                                                "height": "100%",
-                                                "justify-content": "flex-start",
-                                                "overflow": "auto"
-                                            },
-                                            "type": "flex"
-                                        },
-                                        "disableAutoReflow": true,
-                                        "version": "3.1.0"
-                                    }
-                                },
-                                "preset": null,
-                                "propertyValues": {
-                                    "hideEmptyStateUi": {
-                                        "type": "JSON_LITERAL",
-                                        "value": true
-                                    },
-                                    "slotWrapperBehavior": {
-                                        "type": "JSON_LITERAL",
-                                        "value": "contents"
-                                    }
-                                },
-                                "scratchPad": {
-                                    "uib": {
-                                        "layout": {
-                                            "column": {
-                                                "columnNumber": 0,
-                                                "id": "default",
-                                                "styleConfig": {
-                                                    "external": {},
-                                                    "internal": {}
-                                                }
-                                            },
-                                            "type": "column"
-                                        },
-                                        "version": "1.0.0"
-                                    }
-                                },
-                                "slot": null,
-                                "styles": {
-                                    "default": {
-                                        "display": "contents"
-                                    }
-                                }
-                            }
-                        ],
+                        "composition": [],
                         "layout": {
                             "default": {
                                 "children": null,
-                                "isInline": null,
-                                "items": [
-                                    {
-                                        "element_id": "__eehhskirPiiuAaawljjYsJobcuSddUm__column_1"
-                                    }
-                                ],
+                                "items": [],
                                 "root": null,
-                                "rules": null,
                                 "styles": {
+                                    "align-items": "stretch",
                                     "box-sizing": "border-box",
-                                    "grid-template-columns": "100fr",
-                                    "grid-template-rows": "1fr",
-                                    "width": "auto"
+                                    "flex-direction": "column",
+                                    "height": "100%",
+                                    "justify-content": "flex-start",
+                                    "overflow": "auto"
                                 },
-                                "type": "grid"
+                                "type": "flex"
                             },
                             "disableAutoReflow": true,
-                            "queries": [
-                                {
-                                    "layout": {
-                                        "children": null,
-                                        "isInline": null,
-                                        "items": [],
-                                        "root": null,
-                                        "rules": null,
-                                        "styles": {
-                                            "grid-template-columns": "1fr",
-                                            "height": "fit-content",
-                                            "max-height": "max-content",
-                                            "min-height": "min-content"
-                                        },
-                                        "type": "grid"
-                                    },
-                                    "query": {
-                                        "max-width": 640
-                                    }
-                                }
-                            ],
                             "version": "3.1.0"
                         }
                     },
@@ -465,33 +267,188 @@
                     "scratchPad": {
                         "uib": {
                             "layout": {
-                                "columnSection": {
-                                    "breakpoints": [
-                                        {
-                                            "behavior": "stack",
-                                            "max-width": 640,
-                                            "styles": {
-                                                "grid-template-columns": "1fr",
-                                                "height": "fit-content",
-                                                "max-height": "max-content",
-                                                "min-height": "min-content"
-                                            }
-                                        }
-                                    ],
-                                    "children": [
-                                        {
-                                            "columnNumber": 1,
-                                            "unit": "%",
-                                            "width": 100
-                                        }
-                                    ],
-                                    "id": "UIB_COLUMN_SECTION_SINGLE_COLUMN_SECTION",
+                                "column": {
+                                    "columnNumber": 0,
+                                    "id": "default",
                                     "styleConfig": {
                                         "external": {},
                                         "internal": {}
                                     }
                                 },
-                                "type": "columnSection"
+                                "type": "column"
+                            },
+                            "version": "1.0.0"
+                        }
+                    },
+                    "slot": null,
+                    "styles": {
+                        "default": {
+                            "display": "contents"
+                        }
+                    }
+                },
+                {
+                    "definition": {
+                        "id": "d356d14b6e293a3020a244b63d278d8f",
+                        "type": "MACROPONENT"
+                    },
+                    "elementId": "__aaiddeetvizAaahHjjuEEiKJfhBRr__column_2",
+                    "elementLabel": "Column 2",
+                    "eventMappings": [],
+                    "isHidden": {
+                        "type": "JSON_LITERAL",
+                        "value": null
+                    },
+                    "overrides": {
+                        "composition": [
+                            {
+                                "definition": {
+                                    "id": "d37ce8abca89d02905fed903c8e34d8e",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementId": "button_1",
+                                "elementLabel": "Button 1",
+                                "eventMappings": [
+                                    {
+                                        "eventMappingId": "FteeddiipvJddDaajnjjrMFQSccMeeIlT",
+                                        "isConfiguration": false,
+                                        "offRowStorageId": null,
+                                        "sourceEventApiName": "sn_button.NOW_BUTTON#CLICKED",
+                                        "sourceEventCorrelationId": null,
+                                        "sourceEventDefinition": {
+                                            "apiName": "sn_button.NOW_BUTTON#CLICKED",
+                                            "id": null,
+                                            "type": "UXEVENT"
+                                        },
+                                        "sourceEventSysId": null,
+                                        "targets": [
+                                            {
+                                                "broker": null,
+                                                "clientScript": null,
+                                                "clientTransformScript": "",
+                                                "conditional": null,
+                                                "declarativeAction": null,
+                                                "event": null,
+                                                "operation": {
+                                                    "dataBrokerId": "029f04e053610110ac9bddeeff7b1294",
+                                                    "operationName": "CTRL_RECORD#SAVE_FORM",
+                                                    "parentResourceId": "record",
+                                                    "payload": {
+                                                        "type": "JSON_LITERAL",
+                                                        "value": {}
+                                                    }
+                                                },
+                                                "targetId": "cczJFYfiihAEiWjjffYASmzovaaeehho",
+                                                "type": "DATABROKER_OP"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "isHidden": {
+                                    "type": "JSON_LITERAL",
+                                    "value": null
+                                },
+                                "preset": null,
+                                "propertyValues": {
+                                    "animatedIcon": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "configAria": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "disabled": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "icon": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "label": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "comment": "",
+                                            "message": "save"
+                                        }
+                                    },
+                                    "landmark": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "size": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "md"
+                                    },
+                                    "tooltipContent": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "comment": "",
+                                            "message": "Enter a label"
+                                        }
+                                    },
+                                    "variant": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "secondary"
+                                    }
+                                },
+                                "slot": null,
+                                "styles": {
+                                    "default": {
+                                        "align-self": "flex-end"
+                                    }
+                                }
+                            }
+                        ],
+                        "layout": {
+                            "default": {
+                                "children": null,
+                                "items": [
+                                    {
+                                        "element_id": "button_1"
+                                    }
+                                ],
+                                "root": null,
+                                "styles": {
+                                    "align-items": "stretch",
+                                    "box-sizing": "border-box",
+                                    "flex-direction": "column",
+                                    "height": "100%",
+                                    "justify-content": "flex-start",
+                                    "overflow": "auto"
+                                },
+                                "type": "flex"
+                            },
+                            "disableAutoReflow": true,
+                            "version": "3.1.0"
+                        }
+                    },
+                    "preset": null,
+                    "propertyValues": {
+                        "hideEmptyStateUi": {
+                            "type": "JSON_LITERAL",
+                            "value": true
+                        },
+                        "slotWrapperBehavior": {
+                            "type": "JSON_LITERAL",
+                            "value": "contents"
+                        }
+                    },
+                    "scratchPad": {
+                        "uib": {
+                            "layout": {
+                                "column": {
+                                    "columnNumber": 0,
+                                    "id": "default",
+                                    "styleConfig": {
+                                        "external": {},
+                                        "internal": {}
+                                    }
+                                },
+                                "type": "column"
                             },
                             "version": "1.0.0"
                         }
@@ -507,33 +464,45 @@
             "layout": {
                 "default": {
                     "children": null,
+                    "isInline": null,
                     "items": [
                         {
-                            "element_id": "stylized_text_1"
+                            "element_id": "__YddyWReehhhhTCkddKjjocCCqZzffyIaa__column_1"
                         },
                         {
-                            "element_id": "column_layout_1"
+                            "element_id": "__aaiddeetvizAaahHjjuEEiKJfhBRr__column_2"
                         }
                     ],
                     "root": null,
                     "rules": null,
                     "styles": {
-                        "display": "flex",
-                        "flex-direction": "column"
+                        "box-sizing": "border-box",
+                        "grid-template-columns": "50fr 50fr",
+                        "grid-template-rows": "1fr",
+                        "width": "auto"
                     },
-                    "templateId": "5832fd4d53c31010e6bcddeeff7b12db",
-                    "type": "flex"
+                    "type": "grid"
                 },
+                "disableAutoReflow": true,
                 "queries": [
                     {
                         "layout": {
+                            "children": null,
+                            "isInline": null,
                             "items": [],
+                            "root": null,
+                            "rules": null,
                             "styles": {
-                                "height": "auto"
+                                "grid-template-columns": "1fr",
+                                "height": "fit-content",
+                                "max-height": "max-content",
+                                "min-height": "min-content"
                             },
-                            "type": "flex"
+                            "type": "grid"
                         },
-                        "queryId": "custom_ff_1"
+                        "query": {
+                            "max-width": 640
+                        }
                     }
                 ],
                 "version": "3.1.0"
@@ -541,51 +510,151 @@
         },
         "preset": null,
         "propertyValues": {
-            "ariaRegionHeadingLevel": {
-                "type": "JSON_LITERAL",
-                "value": "1"
-            },
-            "ariaRegionName": {
-                "type": "TRANSLATION_LITERAL",
-                "value": {
-                    "code": null,
-                    "comment": "",
-                    "message": ""
-                }
-            },
-            "ariaRole": {
-                "type": "JSON_LITERAL",
-                "value": ""
-            },
             "hideEmptyStateUi": {
                 "type": "JSON_LITERAL",
                 "value": true
             },
-            "includeAriaHeading": {
-                "type": "JSON_LITERAL",
-                "value": false
-            },
             "slotWrapperBehavior": {
                 "type": "JSON_LITERAL",
-                "value": "fullheight"
-            },
-            "type": {
-                "type": "JSON_LITERAL",
-                "value": "section"
+                "value": "contents"
+            }
+        },
+        "scratchPad": {
+            "uib": {
+                "layout": {
+                    "columnSection": {
+                        "breakpoints": [
+                            {
+                                "behavior": "stack",
+                                "max-width": 640,
+                                "styles": {
+                                    "grid-template-columns": "1fr",
+                                    "height": "fit-content",
+                                    "max-height": "max-content",
+                                    "min-height": "min-content"
+                                }
+                            }
+                        ],
+                        "children": [
+                            {
+                                "columnNumber": 1,
+                                "unit": "%",
+                                "width": 50
+                            },
+                            {
+                                "columnNumber": 2,
+                                "unit": "%",
+                                "width": 50
+                            }
+                        ],
+                        "id": "UIB_COLUMN_SECTION_SINGLE_COLUMN_SECTION",
+                        "styleConfig": {
+                            "external": {},
+                            "internal": {}
+                        }
+                    },
+                    "type": "columnSection"
+                },
+                "version": "1.0.0"
             }
         },
         "slot": null,
         "styles": {
-            "default": {},
-            "queries": [
-                {
-                    "queryId": "custom_ff_1",
-                    "value": {
-                        "height": "auto"
-                    }
-                }
-            ]
+            "default": {
+                "display": "contents"
+            }
         }
+    },
+    {
+        "bundleLink": {
+            "bundleInstanceId": "form_1",
+            "elementType": "root",
+            "originalElementId": "form_default"
+        },
+        "definition": {
+            "id": "cdf8d604a3fda59e69ccd6dd407263d6",
+            "type": "MACROPONENT"
+        },
+        "elementId": "form_default",
+        "elementLabel": "Form Default",
+        "eventMappings": [],
+        "extensionPoints": [],
+        "isHero": false,
+        "isNonDestructive": false,
+        "items": [],
+        "overrides": null,
+        "preset": {
+            "controllerElementId": "record",
+            "disabledEventTargetIds": [],
+            "id": "187b98f917f400e17ab765dee8b4fb04"
+        },
+        "propertyValues": {
+            "disableCollapse": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "inRecordPageTab": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "inUiBuilder": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "isContextMenuHidden": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "isFormOptionsHidden": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "isRemovePaddingLeft": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "isSectionMenuHidden": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "isSectionTitleHidden": {
+                "type": "JSON_LITERAL",
+                "value": false
+            },
+            "scrollableHost": {
+                "type": "JSON_LITERAL",
+                "value": null
+            }
+        },
+        "slot": null,
+        "styles": null
+    },
+    {
+        "bundleLink": {
+            "bundleInstanceId": "form_1",
+            "elementType": "root",
+            "originalElementId": "domain_form_layout"
+        },
+        "definition": {
+            "id": "b6151414a3cbd00c6e3421d3dee5de8b",
+            "type": "MACROPONENT"
+        },
+        "elementId": "domain_form_layout",
+        "elementLabel": "Domain Form Layout",
+        "eventMappings": [],
+        "extensionPoints": [],
+        "isHero": false,
+        "isNonDestructive": false,
+        "items": [],
+        "overrides": null,
+        "preset": {
+            "controllerElementId": "record",
+            "disabledEventTargetIds": [],
+            "id": "83581462835c111ce7b6f31b42c23b26"
+        },
+        "propertyValues": {},
+        "slot": null,
+        "styles": null
     }
 ]</composition>
         <da_relay_models/>
@@ -1092,24 +1161,44 @@
                 "type": "CONTEXT_BINDING"
             },
             "activityLogs": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "activityLogs"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "delayRecommendationFetching": {
                 "type": "JSON_LITERAL",
                 "value": ""
             },
             "detailsContext": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "activityLogs"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "fields": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "fields"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "forcedViewName": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "views"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "headerConfigId": {
                 "binding": {
@@ -1130,24 +1219,40 @@
                 "type": "CONTEXT_BINDING"
             },
             "inputExtraParams": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "extraParams"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "inputQuery": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "query"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "inputSysId": {
                 "binding": {
                     "address": [
-                        "candidate ID"
-                    ]
+                        "sysId"
+                    ],
+                    "category": "props"
                 },
-                "type": "STATE_BINDING"
+                "type": "CONTEXT_BINDING"
             },
             "inputTable": {
-                "type": "JSON_LITERAL",
-                "value": "x_1759476_tal_con_candidate_details"
+                "binding": {
+                    "address": [
+                        "table"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "isMappedToAppShell": {
                 "type": "JSON_LITERAL",
@@ -1167,20 +1272,35 @@
                 "type": "CONTEXT_BINDING"
             },
             "screen": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "screen"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "selectedTabIndex": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "selectedTabIndex"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "shouldSuppressGlobalEvents": {
                 "type": "JSON_LITERAL",
                 "value": true
             },
             "userPrefs": {
-                "type": "JSON_LITERAL",
-                "value": ""
+                "binding": {
+                    "address": [
+                        "userPrefs"
+                    ],
+                    "category": "props"
+                },
+                "type": "CONTEXT_BINDING"
             },
             "view": {
                 "binding": {
@@ -1228,7 +1348,13 @@
         "children": null,
         "items": [
             {
-                "element_id": "container_1"
+                "element_id": "column_layout_1"
+            },
+            {
+                "element_id": "form_default"
+            },
+            {
+                "element_id": "domain_form_layout"
             }
         ],
         "root": null,
@@ -1256,9 +1382,22 @@
     "version": "3.1.0"
 }</layout>
         <macroponent_dependencies/>
-        <name>candidate</name>
+        <name>Default</name>
         <output_prop_mapping/>
         <props>[
+    {
+        "defaultValue": "",
+        "description": null,
+        "disabled": false,
+        "fieldType": "string",
+        "label": "sysid",
+        "mandatory": false,
+        "name": "sysid",
+        "readOnly": true,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
     {
         "defaultValue": "",
         "description": null,
@@ -1271,10 +1410,130 @@
         "selectable": false,
         "typeMetadata": null,
         "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "LrmLvvjjXAESljjtQGHjjMDkIobb",
+        "inherited": false,
+        "label": "sysId",
+        "mandatory": false,
+        "name": "sysId",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "eeeehhaaqdfjjhhCEEbjjeeddeeEhcXnbbFLk",
+        "inherited": false,
+        "label": "query",
+        "mandatory": false,
+        "name": "query",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "DinoeehhfkMDaaYFjjQIBZlOyvjwL",
+        "inherited": false,
+        "label": "views",
+        "mandatory": false,
+        "name": "views",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "mbbkmiiPamCUcNjjkwPAiQwYvDn",
+        "inherited": false,
+        "label": "activityLogs",
+        "mandatory": false,
+        "name": "activityLogs",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "ZYeeccIvswBkTWjjeehhEBXvPffzkqm",
+        "inherited": false,
+        "label": "extraParams",
+        "mandatory": false,
+        "name": "extraParams",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "vEMGbvzvAaaeeddqjjSgPFQaasNobeehh",
+        "inherited": false,
+        "label": "fields",
+        "mandatory": false,
+        "name": "fields",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "eehhnHueehhPcQDknNjjrcJCiiyygmjji",
+        "inherited": false,
+        "label": "screen",
+        "mandatory": false,
+        "name": "screen",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "PRCfjPoeAUQYjjegAuxffbbNDkO",
+        "inherited": false,
+        "label": "selectedTabIndex",
+        "mandatory": false,
+        "name": "selectedTabIndex",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
+    },
+    {
+        "description": "",
+        "fieldType": "string",
+        "id": "xhzIePaaKAkpffjjaaQMwzhhFcciiOx",
+        "inherited": false,
+        "label": "userPrefs",
+        "mandatory": false,
+        "name": "userPrefs",
+        "readOnly": false,
+        "selectable": false,
+        "typeMetadata": null,
+        "valueType": "string"
     }
 ]</props>
         <required_translations>[ {
-  "message" : "Candidate form",
+  "message" : "Enter a label",
+  "comment" : ""
+}, {
+  "message" : "save",
   "comment" : ""
 } ]</required_translations>
         <root_component/>
@@ -1282,33 +1541,20 @@
         <root_component_definition/>
         <schema_version>1.0.0</schema_version>
         <state_persistence_config/>
-        <state_properties>[
-    {
-        "description": null,
-        "fieldType": "string",
-        "initialValue": {
-            "type": "JSON_LITERAL",
-            "value": null
-        },
-        "label": "newClientStateParam1",
-        "name": "candidate ID",
-        "shape": "",
-        "valueType": "string"
-    }
-]</state_properties>
+        <state_properties>[]</state_properties>
         <style_config>{}</style_config>
         <sys_class_name>sys_ux_macroponent</sys_class_name>
         <sys_created_by>ParvathiB</sys_created_by>
-        <sys_created_on>2025-08-07 01:48:01</sys_created_on>
-        <sys_id>4dc51b8c3b5362106e40ad9c73e45afd</sys_id>
+        <sys_created_on>2025-08-18 15:38:43</sys_created_on>
+        <sys_id>056db273fbdfe210bebdf59f5eefdc57</sys_id>
         <sys_mod_count>2</sys_mod_count>
-        <sys_name>candidate</sys_name>
+        <sys_name>Default</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_ux_macroponent_4dc51b8c3b5362106e40ad9c73e45afd</sys_update_name>
+        <sys_update_name>sys_ux_macroponent_056db273fbdfe210bebdf59f5eefdc57</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-08-07 01:59:50</sys_updated_on>
+        <sys_updated_on>2025-08-18 15:43:24</sys_updated_on>
     </sys_ux_macroponent>
-    <sys_translated_text action="delete_multiple" query="documentkey=4dc51b8c3b5362106e40ad9c73e45afd"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=056db273fbdfe210bebdf59f5eefdc57"/>
 </record_update>

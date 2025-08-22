@@ -3,27 +3,27 @@
         <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
         <description/>
         <extension_point/>
-        <fields>table</fields>
+        <fields>table,sysId</fields>
         <icon/>
-        <name>editable form page</name>
-        <optional_parameters/>
+        <name>Editable approval record</name>
+        <optional_parameters>query,extraParams,views,selectedTab</optional_parameters>
         <order>0</order>
         <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
         <parent_macroponent_composition_element_id/>
-        <route_type>editable-form-page</route_type>
-        <screen_type display_value="editable form page">89c51b8c3b5362106e40ad9c73e45af8</screen_type>
+        <route_type>editable-approval-record</route_type>
+        <screen_type display_value="Editable approval record">6bb81f7ffb132610bebdf59f5eefdc97</screen_type>
         <sys_class_name>sys_ux_app_route</sys_class_name>
         <sys_created_by>ParvathiB</sys_created_by>
-        <sys_created_on>2025-08-07 01:48:01</sys_created_on>
-        <sys_id>81c51b8c3b5362106e40ad9c73e45afb</sys_id>
+        <sys_created_on>2025-08-18 17:38:13</sys_created_on>
+        <sys_id>2bb853bffb132610bebdf59f5eefdcf2</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>editable form page</sys_name>
+        <sys_name>Editable approval record</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb</sys_update_name>
+        <sys_update_name>sys_ux_app_route_2bb853bffb132610bebdf59f5eefdcf2</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-08-07 01:48:01</sys_updated_on>
+        <sys_updated_on>2025-08-18 17:38:13</sys_updated_on>
     </sys_ux_app_route>
-    <sys_translated_text action="delete_multiple" query="documentkey=81c51b8c3b5362106e40ad9c73e45afb"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=2bb853bffb132610bebdf59f5eefdcf2"/>
 </record_update>

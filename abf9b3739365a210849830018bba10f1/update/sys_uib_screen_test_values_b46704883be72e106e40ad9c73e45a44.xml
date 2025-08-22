@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "activityLogs": null,
+        "detailsContext": null,
+        "fields": null,
+        "forcedViewName": null,
+        "inputExtraParams": null,
+        "inputQuery": null,
+        "inputSysId": "d05ee7d2fbd3a610bebdf59f5eefdc26",
+        "inputTable": "sysapproval_approver",
+        "isMappedToAppShell": true,
+        "screen": null,
+        "shouldSuppressGlobalEvents": true,
+        "userPrefs": null
+    },
+    "sysId": "007a44badba52200a6a2b31be0b8f525",
+    "table": "sysapproval_approver"
+}</macroponent_config>
+        <screen display_value="Record Page(request) Default">4a45d893f1d22a9002953781be73626d</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-18 21:02:02</sys_created_on>
+        <sys_id>b46704883be72e106e40ad9c73e45a44</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_b46704883be72e106e40ad9c73e45a44</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-18 21:02:02</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

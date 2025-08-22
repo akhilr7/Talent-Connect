@@ -1,12 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="24846cd73b7226506e40ad9c73e45a3c" extends="sys_import_set_row" label="candidate importset" max_length="40" name="x_1759476_tal_con_candidate_importset" text_index="true" type="collection">
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=First Name" label="First Name" max_length="40" name="u_first_name" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_on5" label="sys_created_on5" max_length="40" name="u_sys_created_on5" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_updated_on" label="sys_updated_on" max_length="40" name="u_sys_updated_on" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=table_name" label="table_name" max_length="40" name="u_table_name" type="string"/>
+        <element attributes="import_attribute_name=chunk_size_bytes" label="chunk_size_bytes" max_length="40" name="u_chunk_size_bytes" type="integer"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=Candidate ID" label="Candidate ID" max_length="40" name="u_candidate_id" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Resume" label="Resume" max_length="40" name="u_resume" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=candidate_address" label="candidate_address" max_length="40" name="u_candidate_address" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=First Name" label="First Name" max_length="40" name="u_first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone" label="Phone" max_length="40" name="u_phone" type="string"/>
+        <element attributes="import_attribute_name=position" label="position" max_length="40" name="u_position" type="integer"/>
         <element attributes="edge_encryption_enabled=true,import_attribute_name=Last Name" label="Last Name" max_length="40" name="u_last_name" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email " max_length="40" name="u_email" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone" label="Phone " max_length="40" name="u_phone" type="string"/>
-        <element attributes="edge_encryption_enabled=true,import_attribute_name=Linked In ID" label="Linked In ID " max_length="40" name="u_linked_in_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=image_height" label="image_height" max_length="40" name="u_image_height" type="string"/>
+        <element attributes="import_attribute_name=length" label="length" max_length="40" name="u_length" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=employment_type" label="employment_type" max_length="40" name="u_employment_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=hash" label="hash" max_length="40" name="u_hash" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=image_width" label="image_width" max_length="40" name="u_image_width" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=preferred_role" label="preferred_role" max_length="40" name="u_preferred_role" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_by4" label="sys_created_by4" max_length="40" name="u_sys_created_by4" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_by12" label="sys_created_by12" max_length="40" name="u_sys_created_by12" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_by" label="sys_created_by" max_length="40" name="u_sys_created_by" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_id6" label="sys_id6" max_length="40" name="u_sys_id6" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=willing_to_relocate" label="willing_to_relocate" max_length="40" name="u_willing_to_relocate" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=visa_type" label="visa_type" max_length="40" name="u_visa_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=table_sys_id" label="table_sys_id" max_length="40" name="u_table_sys_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=unload_date" label="unload_date" max_length="40" name="u_unload_date" type="string"/>
+        <element attributes="import_attribute_name=experience" label="experience" max_length="40" name="u_experience" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_attachment" label="sys_attachment" max_length="40" name="u_sys_attachment" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=compressed" label="compressed" max_length="40" name="u_compressed" type="string"/>
+        <element attributes="import_attribute_name=expected_pay" label="expected_pay" max_length="40" name="u_expected_pay" type="integer"/>
+        <element attributes="import_attribute_name=size_bytes" label="size_bytes" max_length="40" name="u_size_bytes" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=source" label="source" max_length="40" name="u_source" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_on13" label="sys_created_on13" max_length="40" name="u_sys_created_on13" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_created_on" label="sys_created_on" max_length="40" name="u_sys_created_on" type="string"/>
+        <element attributes="import_attribute_name=sys_mod_count7" label="sys_mod_count7" max_length="40" name="u_sys_mod_count7" type="integer"/>
+        <element attributes="import_attribute_name=sys_mod_count" label="sys_mod_count" max_length="40" name="u_sys_mod_count" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=action10" label="action10" max_length="40" name="u_action10" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Resume" label="Resume" max_length="40" name="u_resume" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=work_authorization" label="work_authorization" max_length="40" name="u_work_authorization" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=action" label="action" max_length="40" name="u_action" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Linked In ID" label="Linked In ID" max_length="40" name="u_linked_in_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=middle_name" label="middle_name" max_length="40" name="u_middle_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email" max_length="40" name="u_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=display_value" label="display_value" max_length="40" name="u_display_value" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=content_type" label="content_type" max_length="40" name="u_content_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_id" label="sys_id" max_length="40" name="u_sys_id" type="string"/>
+        <element attributes="import_attribute_name=size_compressed" label="size_compressed" max_length="40" name="u_size_compressed" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_id14" label="sys_id14" max_length="40" name="u_sys_id14" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_updated_by" label="sys_updated_by" max_length="40" name="u_sys_updated_by" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_updated_by8" label="sys_updated_by8" max_length="40" name="u_sys_updated_by8" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=action2" label="action2" max_length="40" name="u_action2" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=available_from" label="available_from" max_length="40" name="u_available_from" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_updated_on9" label="sys_updated_on9" max_length="40" name="u_sys_updated_on9" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=average_image_color" label="average_image_color" max_length="40" name="u_average_image_color" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=data" label="data" max_length="40" name="u_data" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=file_name" label="file_name" max_length="40" name="u_file_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=number" label="number" max_length="40" name="u_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=sys_id11" label="sys_id11" max_length="40" name="u_sys_id11" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=state3" label="state3" max_length="40" name="u_state3" type="string"/>
     </element>
 </database>

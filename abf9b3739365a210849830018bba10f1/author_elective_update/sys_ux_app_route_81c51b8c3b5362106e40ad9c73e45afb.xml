@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>editable form page</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>editable-form-page</route_type>
+        <screen_type display_value="editable form page">89c51b8c3b5362106e40ad9c73e45af8</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-07 01:48:01</sys_created_on>
+        <sys_id>81c51b8c3b5362106e40ad9c73e45afb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>editable form page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-07 01:48:01</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=81c51b8c3b5362106e40ad9c73e45afb"/>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table</fields>
+        <icon/>
+        <name>editable form page</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>editable-form-page</route_type>
+        <screen_type display_value="editable form page">89c51b8c3b5362106e40ad9c73e45af8</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-07 01:48:01</sys_created_on>
+        <sys_id>81c51b8c3b5362106e40ad9c73e45afb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>editable form page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-07 01:48:01</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=81c51b8c3b5362106e40ad9c73e45afb"/>
+</record_update>]]></payload>
+        <payload_hash>1859015820</payload_hash>
+        <record_name>editable form page</record_name>
+        <reverted_from/>
+        <source>2ffeb646fb9f2610bebdf59f5eefdc49</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-13 05:18:00</sys_created_on>
+        <sys_id>6f5fbec6fb9f2610bebdf59f5eefdc68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198a1dd21bb0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-13 05:18:00</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>2b5fbec60f9f2610b515f79f00853f68</update_guid>
+        <update_guid_history>2b5fbec60f9f2610b515f79f00853f68:0,4dbb208e415fe2107fc2f84b409eccd8:-1568086424,29f31fed941fa210fc72c0f290734e09:-353369752,89c51b8cd8536210d3828271448fabfc:-558265748</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-18 20:47:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>4e6439706d6248d09d95e1a8804df440</sys_id>
+        <sys_metadata>81c51b8c3b5362106e40ad9c73e45afb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>editable form page</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_81c51b8c3b5362106e40ad9c73e45afb">6f5fbec6fb9f2610bebdf59f5eefdc68</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-18 20:47:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
