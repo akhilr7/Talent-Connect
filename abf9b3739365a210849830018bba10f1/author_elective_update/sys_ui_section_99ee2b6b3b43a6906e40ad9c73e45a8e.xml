@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="99ee2b6b3b43a6906e40ad9c73e45a8e" sys_domain="global" table="x_1759476_tal_con_candidate_job" version="3" view="workspace-talent-connect-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id</element>
+            <position>0</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a92</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.client_name</element>
+            <position>1</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a93</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.job_title</element>
+            <position>2</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a93</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.work_mode</element>
+            <position>3</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a94</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.duration</element>
+            <position>4</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a94</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.net_pay</element>
+            <position>5</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a95</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>6</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a95</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>job_id.job_description</element>
+            <position>7</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a96</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>8</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a96</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>final_pay</element>
+            <position>9</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a97</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>operating_margin</element>
+            <position>10</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a97</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id</element>
+            <position>11</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a98</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id.first_name</element>
+            <position>12</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a98</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id.last_name</element>
+            <position>13</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a99</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id.email</element>
+            <position>14</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a99</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id.phone</element>
+            <position>15</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a9a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_id.expected_pay</element>
+            <position>16</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a9a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>owner</element>
+            <position>17</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f1e9e6893b6f62506e40ad9c73e45a9b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>approver</element>
+            <position>18</position>
+            <sys_created_by>AkhilR</sys_created_by>
+            <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+            <sys_id>f9e9e6893b6f62506e40ad9c73e45a9b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section>
+            <sys_updated_by>AkhilR</sys_updated_by>
+            <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1759476_tal_con_candidate_job</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-05 14:20:50</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>99ee2b6b3b43a6906e40ad9c73e45a8e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1759476_tal_con_candidate_job</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_section_99ee2b6b3b43a6906e40ad9c73e45a8e</sys_update_name>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-05 14:20:50</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace Talent Connect 0" name="workspace-talent-connect-0">2cde276b9c43a6907483df159835eb14</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ui_section_99ee2b6b3b43a6906e40ad9c73e45a8e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="99ee2b6b3b43a6906e40ad9c73e45a8e" sys_domain="global" table="x_1759476_tal_con_candidate_job" version="3" view="workspace-talent-connect-0"><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id</element><position>0</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a92</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.client_name</element><position>1</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a93</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.job_title</element><position>2</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a93</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.work_mode</element><position>3</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a94</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.duration</element><position>4</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a94</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.net_pay</element><position>5</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a95</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>state</element><position>6</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a95</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>job_id.job_description</element><position>7</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a96</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>8</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a96</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>final_pay</element><position>9</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a97</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>operating_margin</element><position>10</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a97</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id</element><position>11</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a98</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id.first_name</element><position>12</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a98</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id.last_name</element><position>13</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a99</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id.email</element><position>14</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a99</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id.phone</element><position>15</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a9a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>candidate_id.expected_pay</element><position>16</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a9a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>owner</element><position>17</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f1e9e6893b6f62506e40ad9c73e45a9b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>approver</element><position>18</position><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:25:59</sys_created_on><sys_id>f9e9e6893b6f62506e40ad9c73e45a9b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_job" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">99ee2b6b3b43a6906e40ad9c73e45a8e</sys_ui_section><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:25:59</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1759476_tal_con_candidate_job</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>ParvathiB</sys_created_by><sys_created_on>2025-08-05 14:20:50</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>99ee2b6b3b43a6906e40ad9c73e45a8e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1759476_tal_con_candidate_job</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ui_section_99ee2b6b3b43a6906e40ad9c73e45a8e</sys_update_name><sys_updated_by>ParvathiB</sys_updated_by><sys_updated_on>2025-08-05 14:20:50</sys_updated_on><sys_user/><title>true</title><view display_value="Workspace Talent Connect 0" name="workspace-talent-connect-0">2cde276b9c43a6907483df159835eb14</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1287549261</payload_hash>
+        <record_name>Candidate Job</record_name>
+        <reverted_from/>
+        <source>c0477045fb232a10bebdf59f5eefdc97</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-22 11:25:59</sys_created_on>
+        <sys_id>3de9e6893b6f62506e40ad9c73e45a9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198d187452d0000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-22 11:25:59</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>f1e9e689b16f6250f4a098b00964e89e</update_guid>
+        <update_guid_history>f1e9e689b16f6250f4a098b00964e89e:1287549261,ab6e9ac99b2f6250179e14ee47c74370:-1275958302,d03e56c9cc2f6250bd14741bc7ecd217:-917656932,489c9649c32f6250143134cf261792c1:1196972952,6e0c1e09e32f62501e7a93e733e6cc5f:1220970764,983b9ac54a2f62502e1b5fcbc7f6c789:-844968410,55285205772f62508ada7ed71a5de4f5:-1007335491,465ffac61b9f26106cf76ff000406b2b:0,7fcc7a4e5c5f2610044f374d5d941466:1497733824,4090bc06379fe210e8ce84efe4e5f537:941347385,95eeab6b2143a6903bc02e27d1b4be73:-1586244247</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-22 11:26:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>9d4cb512c96d4ab1b3e2190fccba8471</sys_id>
+        <sys_metadata>99ee2b6b3b43a6906e40ad9c73e45a8e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1759476_tal_con_candidate_job</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Candidate Job">64a1748c9379a210849830018bba1061</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ui_section_99ee2b6b3b43a6906e40ad9c73e45a8e</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_99ee2b6b3b43a6906e40ad9c73e45a8e">3de9e6893b6f62506e40ad9c73e45a9e</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-22 11:26:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
