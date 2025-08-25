@@ -1109,6 +1109,7 @@
                                         "version": "3.0.0"
                                     }
                                 },
+                                "preset": null,
                                 "propertyValues": {
                                     "ariaRegionHeadingLevel": {
                                         "type": "JSON_LITERAL",
@@ -1126,9 +1127,17 @@
                                         "type": "JSON_LITERAL",
                                         "value": ""
                                     },
+                                    "hideEmptyStateUi": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
                                     "includeAriaHeading": {
                                         "type": "JSON_LITERAL",
                                         "value": false
+                                    },
+                                    "slotWrapperBehavior": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "fullheight"
                                     },
                                     "type": {
                                         "type": "JSON_LITERAL",
@@ -2651,6 +2660,75 @@
         "styles": {
             "width": "100%"
         }
+    },
+    {
+        "definition": {
+            "id": "9c2e48402c6c25d281faeb20637f6106",
+            "type": "MACROPONENT"
+        },
+        "elementId": "breadcrumbs_1",
+        "elementLabel": "Breadcrumbs 1",
+        "eventMappings": [],
+        "isHidden": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "preset": null,
+        "propertyValues": {
+            "delimiter": {
+                "type": "JSON_LITERAL",
+                "value": "chevron"
+            },
+            "items": {
+                "container": [
+                    {
+                        "container": {
+                            "hideLabel": {
+                                "type": "JSON_LITERAL",
+                                "value": true
+                            },
+                            "href": {
+                                "type": "JSON_LITERAL",
+                                "value": "x/1759476/talent-connect-app/mappings-details"
+                            },
+                            "icon": {
+                                "type": "JSON_LITERAL",
+                                "value": "home-outline"
+                            },
+                            "label": {
+                                "type": "JSON_LITERAL",
+                                "value": "Home"
+                            }
+                        },
+                        "type": "MAP_CONTAINER"
+                    },
+                    {
+                        "container": {
+                            "href": {
+                                "type": "JSON_LITERAL",
+                                "value": "#"
+                            },
+                            "label": {
+                                "type": "JSON_LITERAL",
+                                "value": "mapping form"
+                            }
+                        },
+                        "type": "MAP_CONTAINER"
+                    }
+                ],
+                "type": "LIST_CONTAINER"
+            },
+            "overflow": {
+                "type": "JSON_LITERAL",
+                "value": "collapse"
+            },
+            "overflowMenuPosition": {
+                "type": "JSON_LITERAL",
+                "value": "start"
+            }
+        },
+        "slot": null,
+        "styles": null
     },
     {
         "definition": {
@@ -4459,6 +4537,7 @@
                     "isNonDestructive": false,
                     "items": [],
                     "overrides": null,
+                    "preset": null,
                     "propertyValues": {
                         "hasNoMargin": {
                             "type": "JSON_LITERAL",
@@ -5396,6 +5475,10 @@
         "isInline": null,
         "items": [
             {
+                "element_id": "breadcrumbs_1",
+                "styles": {}
+            },
+            {
                 "element_id": "top_container",
                 "styles": {}
             },
@@ -5642,14 +5725,14 @@
         <sys_created_by>ParvathiB</sys_created_by>
         <sys_created_on>2025-07-31 03:08:53</sys_created_on>
         <sys_id>d1252331fb8f6290bebdf59f5eefdcb4</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name>mapping</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_macroponent_d1252331fb8f6290bebdf59f5eefdcb4</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-08-07 17:40:01</sys_updated_on>
+        <sys_updated_on>2025-08-14 03:38:53</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=d1252331fb8f6290bebdf59f5eefdcb4"/>
 </record_update>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Make mapped fileds read-only</name>
+        <order/>
+        <script/>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-22 11:36:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>743ce20d3b6f62506e40ad9c73e45ac2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Make mapped fileds read-only</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_743ce20d3b6f62506e40ad9c73e45ac2</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-22 11:36:26</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_job</table>
+        <type/>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_script_client_743ce20d3b6f62506e40ad9c73e45ac2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client"><sys_script_client action="INSERT_OR_UPDATE"><active>true</active><applies_extended>false</applies_extended><condition/><description/><field/><global>true</global><isolate_script>true</isolate_script><messages/><name>Make mapped fileds read-only</name><order/><script/><sys_class_name>sys_script_client</sys_class_name><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-08-22 11:36:26</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>743ce20d3b6f62506e40ad9c73e45ac2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Make mapped fileds read-only</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_script_client_743ce20d3b6f62506e40ad9c73e45ac2</sys_update_name><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-08-22 11:36:26</sys_updated_on><table>x_1759476_tal_con_candidate_job</table><type/><ui_type>0</ui_type><view/></sys_script_client></record_update>]]></payload>
+        <payload_hash>-39040857</payload_hash>
+        <record_name>Make mapped fileds read-only</record_name>
+        <reverted_from/>
+        <source>c0477045fb232a10bebdf59f5eefdc97</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-22 11:36:26</sys_created_on>
+        <sys_id>324c6a4d3b6f62506e40ad9c73e45a8b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198d190d5550000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-22 11:36:26</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>364c6a4dae6f6250628c9a158c44618a</update_guid>
+        <update_guid_history>364c6a4dae6f6250628c9a158c44618a:-39040857</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-22 11:37:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>4ae929a0de264f11967508ee3553fc61</sys_id>
+        <sys_metadata>743ce20d3b6f62506e40ad9c73e45ac2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Make mapped fileds read-only</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Candidate Job">64a1748c9379a210849830018bba1061</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_client_743ce20d3b6f62506e40ad9c73e45ac2</sys_update_name>
+        <sys_update_version display_value="sys_script_client_743ce20d3b6f62506e40ad9c73e45ac2">324c6a4d3b6f62506e40ad9c73e45a8b</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-22 11:37:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

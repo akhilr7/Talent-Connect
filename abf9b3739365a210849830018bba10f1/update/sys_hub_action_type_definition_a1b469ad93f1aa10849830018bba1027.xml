@@ -37,8 +37,8 @@
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_a1b469ad93f1aa10849830018bba1027</sys_update_name>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-07-22 00:25:01</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-22 02:48:03</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -886,25 +886,25 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
     </sys_hub_action_status_metadata>
     <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=3f16a1259335aa10849830018bba10b6"/>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>email_record_sys_id</element>
+        <element>source_table_sys_id</element>
         <help/>
         <hint/>
-        <label>Email Record Sys ID</label>
+        <label>Source Table Sys ID</label>
         <language>en</language>
         <name>var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
-        <sys_created_on>2025-05-28 22:36:10</sys_created_on>
-        <sys_id>249a866593f5aa10849830018bba102e</sys_id>
+        <sys_created_on>2025-05-28 19:56:55</sys_created_on>
+        <sys_id>1a2f3a86fb9f2610bebdf59f5eefdc65</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>Email Record Sys ID</sys_name>
+        <sys_name>Source Table Sys ID</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027_email_record_sys_id_en</sys_update_name>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027_source_table_sys_id_en</sys_update_name>
         <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-05-28 22:36:10</sys_updated_on>
+        <sys_updated_on>2025-05-28 19:56:55</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
@@ -919,7 +919,7 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-05-28 19:56:55</sys_created_on>
-        <sys_id>2f1629e19335aa10849830018bba10a3</sys_id>
+        <sys_id>1e2f3a86fb9f2610bebdf59f5eefdc61</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Source Table</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -932,52 +932,29 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>source_table_sys_id</element>
+        <element>email_record_sys_id</element>
         <help/>
         <hint/>
-        <label>Source Table Sys ID</label>
+        <label>Email Record Sys ID</label>
         <language>en</language>
         <name>var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
-        <sys_created_on>2025-05-28 19:56:55</sys_created_on>
-        <sys_id>ef16a1259335aa10849830018bba1014</sys_id>
+        <sys_created_on>2025-05-28 22:36:10</sys_created_on>
+        <sys_id>d62f3a86fb9f2610bebdf59f5eefdc5d</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>Source Table Sys ID</sys_name>
+        <sys_name>Email Record Sys ID</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027_source_table_sys_id_en</sys_update_name>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027_email_record_sys_id_en</sys_update_name>
         <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-05-28 19:56:55</sys_updated_on>
+        <sys_updated_on>2025-05-28 22:36:10</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_a1b469ad93f1aa10849830018bba1027"/>
-    <sys_documentation action="INSERT_OR_UPDATE">
-        <element>__dont_treat_as_error__</element>
-        <help/>
-        <hint/>
-        <label>Don't Treat as Error</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_output_a1b469ad93f1aa10849830018bba1027</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>sangeetha01</sys_created_by>
-        <sys_created_on>2025-05-28 19:56:56</sys_created_on>
-        <sys_id>7716a1259335aa10849830018bba10b0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name>Don't Treat as Error</sys_name>
-        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_a1b469ad93f1aa10849830018bba1027___dont_treat_as_error___en</sys_update_name>
-        <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-05-28 19:56:56</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>__action_status__</element>
         <help/>
@@ -989,13 +966,36 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-05-28 19:56:56</sys_created_on>
-        <sys_id>fb16a1259335aa10849830018bba10a9</sys_id>
+        <sys_id>1a2f3a86fb9f2610bebdf59f5eefdc71</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Action Status</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_documentation_var__m_sys_hub_action_output_a1b469ad93f1aa10849830018bba1027___action_status___en</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-28 19:56:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_a1b469ad93f1aa10849830018bba1027</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-28 19:56:56</sys_created_on>
+        <sys_id>1e2f3a86fb9f2610bebdf59f5eefdc75</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_a1b469ad93f1aa10849830018bba1027___dont_treat_as_error___en</sys_update_name>
         <sys_updated_by>sangeetha01</sys_updated_by>
         <sys_updated_on>2025-05-28 19:56:56</sys_updated_on>
         <url/>
@@ -1911,36 +1911,13 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-05-28 19:58:20</sys_created_on>
-        <sys_id>2476a9259335aa10849830018bba108d</sys_id>
+        <sys_id>522f3a86fb9f2610bebdf59f5eefdc55</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Source Table</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_documentation_var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086_source_table_en</sys_update_name>
-        <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-05-28 19:58:20</sys_updated_on>
-        <url/>
-        <url_target/>
-    </sys_documentation>
-    <sys_documentation action="INSERT_OR_UPDATE">
-        <element>source_table_sys_id</element>
-        <help/>
-        <hint/>
-        <label>Source Table Sys ID</label>
-        <language>en</language>
-        <name>var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086</name>
-        <plural/>
-        <sys_class_name>sys_documentation</sys_class_name>
-        <sys_created_by>sangeetha01</sys_created_by>
-        <sys_created_on>2025-05-28 19:58:20</sys_created_on>
-        <sys_id>2476a9259335aa10849830018bba1091</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name>Source Table Sys ID</sys_name>
-        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086_source_table_sys_id_en</sys_update_name>
         <sys_updated_by>sangeetha01</sys_updated_by>
         <sys_updated_on>2025-05-28 19:58:20</sys_updated_on>
         <url/>
@@ -1957,7 +1934,7 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-05-28 22:36:17</sys_created_on>
-        <sys_id>5e9ac66593f5aa10849830018bba107c</sys_id>
+        <sys_id>5e2f3a86fb9f2610bebdf59f5eefdc50</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Email Record Sys ID</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -1969,30 +1946,30 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086"/>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>__dont_treat_as_error__</element>
+        <element>source_table_sys_id</element>
         <help/>
         <hint/>
-        <label>Don't Treat as Error</label>
+        <label>Source Table Sys ID</label>
         <language>en</language>
-        <name>var__m_sys_hub_action_output_1476a9259335aa10849830018bba1086</name>
+        <name>var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
-        <sys_created_on>2025-05-28 19:58:21</sys_created_on>
-        <sys_id>a076e9259335aa10849830018bba101b</sys_id>
+        <sys_created_on>2025-05-28 19:58:20</sys_created_on>
+        <sys_id>962f3a86fb9f2610bebdf59f5eefdc59</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>Don't Treat as Error</sys_name>
+        <sys_name>Source Table Sys ID</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
-        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_1476a9259335aa10849830018bba1086___dont_treat_as_error___en</sys_update_name>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086_source_table_sys_id_en</sys_update_name>
         <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-05-28 19:58:21</sys_updated_on>
+        <sys_updated_on>2025-05-28 19:58:20</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_1476a9259335aa10849830018bba1086"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>__action_status__</element>
         <help/>
@@ -2004,7 +1981,7 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>sangeetha01</sys_created_by>
         <sys_created_on>2025-05-28 19:58:21</sys_created_on>
-        <sys_id>e076e9259335aa10849830018bba1015</sys_id>
+        <sys_id>162f3a86fb9f2610bebdf59f5eefdc69</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Action Status</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -2016,10 +1993,33 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_1476a9259335aa10849830018bba1086</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>sangeetha01</sys_created_by>
+        <sys_created_on>2025-05-28 19:58:21</sys_created_on>
+        <sys_id>5a2f3a86fb9f2610bebdf59f5eefdc6d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Don't Treat as Error</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_action_output_1476a9259335aa10849830018bba1086___dont_treat_as_error___en</sys_update_name>
+        <sys_updated_by>sangeetha01</sys_updated_by>
+        <sys_updated_on>2025-05-28 19:58:21</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
     <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_1476a9259335aa10849830018bba1086"/>
     <sys_hub_action_type_definition action="UPDATE">
         <sys_id>a1b469ad93f1aa10849830018bba1027</sys_id>
         <latest_snapshot>1476a9259335aa10849830018bba1086</latest_snapshot>
-        <compiler_build>glide-yokohama-12-18-2024__patch4-05-14-2025_06-04-2025_1836.zip</compiler_build>
+        <compiler_build>glide-yokohama-12-18-2024__patch4a-06-26-2025_07-15-2025_1916.zip</compiler_build>
     </sys_hub_action_type_definition>
 </record_update>
