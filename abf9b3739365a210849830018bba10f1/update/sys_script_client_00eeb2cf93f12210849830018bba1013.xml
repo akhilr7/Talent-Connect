@@ -35,18 +35,18 @@ function callBack(response) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>00eeb2cf93f12210849830018bba1013</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_name>Update/Delete Resume</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_00eeb2cf93f12210849830018bba1013</sys_update_name>
-        <sys_updated_by>sangeetha01</sys_updated_by>
-        <sys_updated_on>2025-06-03 17:49:35</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-13 14:52:02</sys_updated_on>
         <table>x_1759476_tal_con_candidate_details</table>
         <type>onChange</type>
-        <ui_type>0</ui_type>
+        <ui_type>10</ui_type>
         <view/>
     </sys_script_client>
 </record_update>

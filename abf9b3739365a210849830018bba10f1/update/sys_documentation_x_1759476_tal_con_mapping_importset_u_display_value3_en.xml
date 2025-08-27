@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_display_value3" label="display_value3" language="en" table="x_1759476_tal_con_mapping_importset">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_display_value3</element>
+            <help/>
+            <hint/>
+            <label>display_value3</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_mapping_importset</name>
+            <plural>display_value3s</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-08-22 03:04:54</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>display_value3</sys_name>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_documentation_x_1759476_tal_con_mapping_importset_u_display_value3_en</sys_update_name>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-08-22 03:04:54</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

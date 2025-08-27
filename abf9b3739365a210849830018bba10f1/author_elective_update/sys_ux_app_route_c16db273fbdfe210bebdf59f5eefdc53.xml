@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table,sysId</fields>
+        <icon/>
+        <name>test record page for candidate</name>
+        <optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>test-record-page-for-candidate</route_type>
+        <screen_type display_value="test record page for candidate">f46db273fbdfe210bebdf59f5eefdc4e</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-18 15:38:43</sys_created_on>
+        <sys_id>c16db273fbdfe210bebdf59f5eefdc53</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>test record page for candidate</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_app_route_c16db273fbdfe210bebdf59f5eefdc53</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-18 15:41:26</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="DELETE" query="documentkey=c16db273fbdfe210bebdf59f5eefdc53"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_app_route_c16db273fbdfe210bebdf59f5eefdc53</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Talent Connect App App Config">0245d8933ad22a908337c4727f1ed469</app_config><description/><extension_point/><fields>table,sysId</fields><icon/><name>test record page for candidate</name><optional_parameters>query,views,activityLogs,extraParams,fields,screen,selectedTabIndex,userPrefs</optional_parameters><order>0</order><parent_macroponent display_value="Portal App Shell">b66bf1075b31101016fd7c1bf481c7a7</parent_macroponent><parent_macroponent_composition_element_id/><route_type>test-record-page-for-candidate</route_type><screen_type display_value="test record page for candidate">f46db273fbdfe210bebdf59f5eefdc4e</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>ParvathiB</sys_created_by><sys_created_on>2025-08-18 15:38:43</sys_created_on><sys_id>c16db273fbdfe210bebdf59f5eefdc53</sys_id><sys_mod_count>3</sys_mod_count><sys_name>test record page for candidate</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_app_route_c16db273fbdfe210bebdf59f5eefdc53</sys_update_name><sys_updated_by>ParvathiB</sys_updated_by><sys_updated_on>2025-08-18 15:41:26</sys_updated_on></sys_ux_app_route><sys_translated_text action="delete_multiple" query="documentkey=c16db273fbdfe210bebdf59f5eefdc53"/></record_update>]]></payload>
+        <payload_hash>1193751523</payload_hash>
+        <record_name>test record page for candidate</record_name>
+        <reverted_from/>
+        <source>43dfbe06fb9f2610bebdf59f5eefdc5c</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-18 15:41:26</sys_created_on>
+        <sys_id>380e3e73fbdfe210bebdf59f5eefdc2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198bdd7b2460000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-18 15:41:26</sys_updated_on>
+        <type>UX App Route</type>
+        <update_guid>bc0e3e73aedfe210b5cbecafb063722e</update_guid>
+        <update_guid_history>bc0e3e73aedfe210b5cbecafb063722e:1193751523,7edd7a7348dfe210df0614500dd01e0c:1767229379,98ad7273b9dfe210269487e809778948:1852674015,8d6db273f2dfe210d6659b208bade055:-1077905346</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-18 20:51:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>a41e64abad4f4c989961ee20dbb6fea9</sys_id>
+        <sys_metadata>c16db273fbdfe210bebdf59f5eefdc53</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>test record page for candidate</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_c16db273fbdfe210bebdf59f5eefdc53</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_c16db273fbdfe210bebdf59f5eefdc53">380e3e73fbdfe210bebdf59f5eefdc2f</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-18 20:51:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
