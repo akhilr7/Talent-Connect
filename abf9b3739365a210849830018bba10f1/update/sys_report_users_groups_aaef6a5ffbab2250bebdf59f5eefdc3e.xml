@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id/>
+        <report_id display_value="State of Mapped Candidates">eeef6a5ffbab2250bebdf59f5eefdc3d</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 11:38:35</sys_created_on>
+        <sys_id>aaef6a5ffbab2250bebdf59f5eefdc3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>eeef6a5ffbab2250bebdf59f5eefdc3d</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_report_users_groups_aaef6a5ffbab2250bebdf59f5eefdc3e</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 11:38:35</sys_updated_on>
+        <user_id display_value="Akhil R">dc883b8b3bbee2506e40ad9c73e45afd</user_id>
+    </sys_report_users_groups>
+</record_update>
