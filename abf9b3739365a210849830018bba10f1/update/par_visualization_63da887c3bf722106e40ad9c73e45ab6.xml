@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="Pareto">53e0a2b49e3ff92ba54ea7ea6f0d0583</macroponent>
+        <name>Approval Records - Copy</name>
+        <properties>{"yAxisHidden":false,"yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"yAxisStyle":"default","showLegend":true,"legendPosition":"bottom","showDataLabels":false,"dataLabelPosition":"middle","newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":null,"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"dataPassthrough":null,"sortByOrder":"desc","showChange":null,"showChangePercentage":null,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":null,"showSparkline":false,"showMetricLabel":null,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":null,"useCurrentDateForEnd":false,"period":null,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"filterConfigurations":[],"description":null,"componentId":"jv6wb2di","filterPerMetric":[],"sortBy":"value","dataCategory":"simple","colorConfig":{"type":"default"},"metrics":[{"dataSource":"dGFibGVzeXNhcHByb3ZhbF9hcHByb3ZlcjE3NTY4MjcxMjcwMDc=","id":"ZEdGaWJHVnplWE5oY0hCeWIzWmhiRjloY0hCeWIzWmxjakUzTlRZNE1qY3hNamN3TURjPTE3NTY4MjcxMjk1MzI=","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Approval","sourceType":"table","tableOrViewName":"sysapproval_approver","filterQuery":"source_table=x_1759476_tal_con_candidate_job^stateINnot requested,null,approved,requested,rejected,cancelled,not_required^approver=765b86ed3b766e106e40ad9c73e45a87^ORapprover=dc883b8b3bbee2506e40ad9c73e45afd^ORapprover=c1eb0eed3b766e106e40ad9c73e45ab2^ORapprover=e25216e9fbb2ee10bebdf59f5eefdc9e","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGVzeXNhcHByb3ZhbF9hcHByb3ZlcjE3NTY4MjcxMjcwMDc=","dataCategories":["trend","group","simple"]}],"configVersion":"23.0.0-ci-SNAPSHOT","trendBy":null,"groupBy":[{"groupBy":[{"dataSource":"dGFibGVzeXNhcHByb3ZhbF9hcHByb3ZlcjE3NTY4MjcxMjcwMDc=","groupByField":"approval_column","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}]}</properties>
+        <requested_by/>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-02 15:28:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>63da887c3bf722106e40ad9c73e45ab6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Approval Records - Copy</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_visualization_63da887c3bf722106e40ad9c73e45ab6</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:33:31</sys_updated_on>
+        <type>Pareto</type>
+    </par_visualization>
+</record_update>
