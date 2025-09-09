@@ -2,7 +2,7 @@
     <par_dashboard_tab action="INSERT_OR_UPDATE">
         <active>true</active>
         <background_color/>
-        <dashboard display_value="Candidate dashboard">1e3d16af93d62210849830018bba10c0</dashboard>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
         <name>New Tab 2</name>
         <order>2</order>
         <sys_class_name>par_dashboard_tab</sys_class_name>
