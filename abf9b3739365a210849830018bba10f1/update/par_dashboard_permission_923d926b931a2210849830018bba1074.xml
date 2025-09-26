@@ -3,7 +3,7 @@
         <can_read>true</can_read>
         <can_share>true</can_share>
         <can_write>true</can_write>
-        <dashboard display_value="Candidate dashboard">1e3d16af93d62210849830018bba10c0</dashboard>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
         <group/>
         <owner>true</owner>
         <role/>

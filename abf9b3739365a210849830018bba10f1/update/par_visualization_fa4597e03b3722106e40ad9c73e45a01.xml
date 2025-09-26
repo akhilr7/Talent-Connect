@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization">
+    <par_visualization action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <certified>false</certified>
+        <description/>
+        <macroponent display_value="List - Simple">2b1c080881e05dc63b917044290b233f</macroponent>
+        <name>Approval Records</name>
+        <properties>{"table":"sysapproval_approver","columnPreferenceKey":"","fixedQuery":"source_table=x_1759476_tal_con_candidate_job^stateINnot requested,requested,approved,rejected,cancelled,not_required^approver=dc883b8b3bbee2506e40ad9c73e45afd^ORapprover=c1eb0eed3b766e106e40ad9c73e45ab2^ORapprover=765b86ed3b766e106e40ad9c73e45a87^ORapprover=e25216e9fbb2ee10bebdf59f5eefdc9e","followFilters":true,"listTitle":"Approval records","columns":"state,approver,comments,sysapproval,sys_created_on,source_table","maxColumns":8,"query":"active=true","groupByField":null,"hideViewAll":true,"hideHighlightedValues":false,"showBorder":false,"bare":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"nrlLandmark":true,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":false,"hideDotwalk":false,"hideColumnReorder":false,"hideRowSelector":false,"hideColumnGrouping":false,"hideColumnResizing":false,"hideColumnFiltering":false,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":false,"isDashboard":true,"refreshRequested":"","limit":400,"id":"hideTitle","value":false,"noDebounce":true,"propLabel":"Hide title","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false}}</properties>
+        <requested_by/>
+        <scheduled_count>0</scheduled_count>
+        <sys_class_name>par_visualization</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-02 11:34:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fa4597e03b3722106e40ad9c73e45a01</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Approval Records</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_visualization_fa4597e03b3722106e40ad9c73e45a01</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-09-02 12:04:36</sys_updated_on>
+        <type>List - Simple</type>
+    </par_visualization>
+</record_update>

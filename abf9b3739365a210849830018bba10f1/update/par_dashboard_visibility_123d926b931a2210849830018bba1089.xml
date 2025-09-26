@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility">
     <par_dashboard_visibility action="INSERT_OR_UPDATE">
-        <dashboard display_value="Candidate dashboard">1e3d16af93d62210849830018bba10c0</dashboard>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
         <experience display_value="Talent Connect App">4e45d89356d22a90bc920ad4781b6268</experience>
         <sys_class_name>par_dashboard_visibility</sys_class_name>
         <sys_created_by>parvathi03</sys_created_by>

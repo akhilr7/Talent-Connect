@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="">e9741a11fbfb6210bebdf59f5eefdc2a</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-09-04 14:46:29</sys_created_on>
+        <sys_id>e5741a11fbfb6210bebdf59f5eefdc2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e9741a11fbfb6210bebdf59f5eefdc2a</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_embedded_help_role_e5741a11fbfb6210bebdf59f5eefdc2e</sys_update_name>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-09-04 14:46:29</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
