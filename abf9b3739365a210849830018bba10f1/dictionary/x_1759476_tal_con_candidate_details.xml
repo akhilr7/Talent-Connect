@@ -10,20 +10,20 @@
         <element label="Available From" mandatory="true" max_length="50" name="available_from" type="glide_date"/>
         <element choice="1" label="Source" max_length="50" name="source" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Careers Page" sequence="400" value="car"/>
-                <element inactive_on_update="false" label="Job portal" sequence="200" value="job"/>
                 <element inactive_on_update="false" label="Reference" sequence="300" value="ref"/>
                 <element inactive_on_update="false" label="Email" sequence="100" value="ema"/>
+                <element inactive_on_update="false" label="Careers Page" sequence="400" value="car"/>
+                <element inactive_on_update="false" label="Job portal" sequence="200" value="job"/>
             </choice>
         </element>
         <element choice="1" label="Visa type" max_length="50" name="visa_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="TN" sequence="600" value="tn"/>
-                <element inactive_on_update="false" label="EAD" sequence="400" value="ead"/>
-                <element inactive_on_update="false" label="L1" sequence="200" value="l1"/>
                 <element inactive_on_update="false" label="OPT/CPT" sequence="500" value="opt"/>
                 <element inactive_on_update="false" label="L2" sequence="300" value="l2"/>
                 <element inactive_on_update="false" label="H1B" sequence="100" value="h1b"/>
+                <element inactive_on_update="false" label="EAD" sequence="400" value="ead"/>
+                <element inactive_on_update="false" label="L1" sequence="200" value="l1"/>
+                <element inactive_on_update="false" label="TN" sequence="600" value="tn"/>
             </choice>
         </element>
         <element label="Preferred Role" max_length="100" name="preferred_role" type="string"/>
@@ -39,9 +39,9 @@
         <element label="Expected Pay (per hour)" mandatory="true" max_length="20" name="expected_pay" type="currency"/>
         <element choice="1" label="Employment Type" mandatory="true" max_length="50" name="employment_type" type="choice">
             <choice>
+                <element inactive_on_update="false" label="Contractor" sequence="200" value="contractor"/>
                 <element inactive_on_update="false" label="Full Time" sequence="100" value="full time"/>
                 <element inactive_on_update="false" label="Independent" sequence="300" value="independent"/>
-                <element inactive_on_update="false" label="Contractor" sequence="200" value="contractor"/>
             </choice>
         </element>
         <element label="Email" mandatory="true" max_length="50" name="email" type="string"/>

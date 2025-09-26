@@ -5,11 +5,11 @@
         <element label="Hourly Rate" mandatory="true" max_length="20" name="pay" type="currency"/>
         <element choice="3" default="new" label="State" max_length="40" name="state" type="choice">
             <choice>
+                <element inactive_on_update="false" label="In Progress" sequence="200" value="inprogress"/>
+                <element inactive_on_update="false" label="Closed" sequence="400" value="closed"/>
                 <element inactive_on_update="false" label="New" sequence="100" value="new"/>
                 <element inactive_on_update="false" label="Canceled" sequence="500" value="canceled"/>
                 <element inactive_on_update="false" label="Mapped" sequence="300" value="mapped"/>
-                <element inactive_on_update="false" label="Closed" sequence="400" value="closed"/>
-                <element inactive_on_update="false" label="In Progress" sequence="200" value="inprogress"/>
             </choice>
         </element>
         <element label="Duration (in years)" max_length="40" name="duration" type="integer"/>
@@ -28,8 +28,8 @@
         <element label="Position Closed Date" max_length="40" name="position_closed_date" type="glide_date"/>
         <element choice="1" label="Source" max_length="40" name="source" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Job Portal" sequence="100" value="job portal"/>
                 <element inactive_on_update="false" label="Vendor" sequence="300" value="vendor"/>
+                <element inactive_on_update="false" label="Job Portal" sequence="100" value="job portal"/>
                 <element inactive_on_update="false" label="Email" sequence="200" value="email"/>
             </choice>
         </element>
