@@ -42,7 +42,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>365307ee2bd83650251af286f291bfef</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name>Enforce e-mail validation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -50,10 +50,10 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_365307ee2bd83650251af286f291bfef</sys_update_name>
         <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-10-07 11:37:12</sys_updated_on>
+        <sys_updated_on>2025-10-08 09:33:21</sys_updated_on>
         <table>x_1759476_tal_con_job_requirement</table>
         <type>onSubmit</type>
-        <ui_type>0</ui_type>
+        <ui_type>10</ui_type>
         <view/>
     </sys_script_client>
 </record_update>
