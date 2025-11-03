@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>client_email</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>enforce email vaildation #2</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+    var fieldName = 'client_email'; // Replace with your actual field name
+    var emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    var emailValue = g_form.getValue(fieldName).trim();
+
+    // Check if the field is empty OR the format is invalid
+    if (emailValue === '' || !emailRegex.test(emailValue)) {
+        
+        var message = (emailValue === '') 
+            ? 'The Email field is mandatory and cannot be empty.' 
+            : 'Submission failed. Please correct the email address to a valid format (e.g., user@domain.com).';
+        
+        // Clear old messages and show the final error at the top of the form
+        g_form.clearMessages();
+        g_form.addErrorMessage(message);
+        
+        // Also show the message next to the field for clarity
+        g_form.showFieldMsg(fieldName, message, 'error');
+        
+        // Stop the form submission
+        return false; 
+    }
+
+    // If validation passes, allow submission
+    return true; 
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-10-14 10:33:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cbf91f822ba47e10251af286f291bffa</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>enforce email vaildation #2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_cbf91f822ba47e10251af286f291bffa</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-10-14 11:42:22</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_script_client_cbf91f822ba47e10251af286f291bffa</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;client_email&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;enforce email vaildation #2&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onSubmit() {
+    var fieldName = 'client_email'; // Replace with your actual field name
+    var emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    var emailValue = g_form.getValue(fieldName).trim();
+
+    // Check if the field is empty OR the format is invalid
+    if (emailValue === '' || !emailRegex.test(emailValue)) {
+        
+        var message = (emailValue === '') 
+            ? 'The Email field is mandatory and cannot be empty.' 
+            : 'Submission failed. Please correct the email address to a valid format (e.g., user@domain.com).';
+        
+        // Clear old messages and show the final error at the top of the form
+        g_form.clearMessages();
+        g_form.addErrorMessage(message);
+        
+        // Also show the message next to the field for clarity
+        g_form.showFieldMsg(fieldName, message, 'error');
+        
+        // Stop the form submission
+        return false; 
+    }
+
+    // If validation passes, allow submission
+    return true; 
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;AkhilR&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-10-14 10:33:01&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;cbf91f822ba47e10251af286f291bffa&lt;/sys_id&gt;&lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;&lt;sys_name&gt;enforce email vaildation #2&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_cbf91f822ba47e10251af286f291bffa&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;AkhilR&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-10-14 11:42:22&lt;/sys_updated_on&gt;&lt;table&gt;x_1759476_tal_con_job_requirement&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>672891387</payload_hash>
+        <record_name>enforce email vaildation #2</record_name>
+        <reverted_from/>
+        <source>26e6f55d2b14be10420bf74df291bfe9</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-10-14 11:42:22</sys_created_on>
+        <sys_id>1ee923c22be47e10251af286f291bf17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199e2874dd70000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-10-14 11:42:22</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>92e923c24de47e10ed753046ba224317</update_guid>
+        <update_guid_history>92e923c24de47e10ed753046ba224317:672891387,52996f8255e47e100de06a03f0e3be7d:-282563487,89576f821de47e1028b333d943769c73:-173073018,2f95afce38a47e10fbd3e7c26549cefe:1158123571,99856f02afe47e10441cbaadb3ef2325:1839075072,39746bcecfa47e10d2074884abaa4282:1215311102,4d426fc67aa47e100bb96cac9fa5cece:1929050899,72cc13c25ea47e1078bc34cfe645bd98:-249181476,ba0a134ea5647e101adb7e9151543044:-2116640549</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-10-14 11:43:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>3aa0c590410e4544a3cf40a4c6299290</sys_id>
+        <sys_metadata>cbf91f822ba47e10251af286f291bffa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>enforce email vaildation #2</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Job Requirement">435dffb79365a210849830018bba10bf</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_client_cbf91f822ba47e10251af286f291bffa</sys_update_name>
+        <sys_update_version display_value="sys_script_client_cbf91f822ba47e10251af286f291bffa">1ee923c22be47e10251af286f291bf17</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-10-14 11:43:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

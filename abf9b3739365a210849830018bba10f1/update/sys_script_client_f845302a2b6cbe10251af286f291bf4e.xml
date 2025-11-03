@@ -10,16 +10,28 @@
         <messages/>
         <name>validate vendor offered rate per hour</name>
         <order/>
-        <script><![CDATA[function onSubmit() {
+        <script><![CDATA[function onSubmit() 
+{
 
 	g_form.hideFieldMsg('vendor_offered_rate_type');
 	g_form.hideFieldMsg('vendor_fee');
 	g_form.hideFieldMsg('vedor_offered_percentage_rate');
+	g_form.hideFieldMsg('vendor_name')
 	g_form.clearMessages();
 	
     var source = g_form.getValue('source');
     
-    if (source === 'vendor') {
+    if (source === 'vendor')
+
+		var vendorName = g_form.getValue('vendor_name');
+		if (vendorName === '')
+		{
+			g_form.showFieldMsg('vendor_name', 'Vendor Name is mandatory when Source is Vendor.', 'error');
+            g_form.addErrorMessage('Submission failed: Vendor Name is required.');
+            return false;
+		}
+	
+	{
 
         var rateType = g_form.getValue('vendor_offered_rate_type');
         var rateValue;
@@ -66,14 +78,14 @@
     }
     
     return true; 
-}]]></script>
+	}]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>AkhilR</sys_created_by>
         <sys_created_on>2025-10-15 11:51:20</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f845302a2b6cbe10251af286f291bf4e</sys_id>
-        <sys_mod_count>28</sys_mod_count>
+        <sys_mod_count>36</sys_mod_count>
         <sys_name>validate vendor offered rate per hour</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -81,7 +93,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_f845302a2b6cbe10251af286f291bf4e</sys_update_name>
         <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-10-22 13:55:38</sys_updated_on>
+        <sys_updated_on>2025-10-31 11:30:46</sys_updated_on>
         <table>x_1759476_tal_con_job_requirement</table>
         <type>onSubmit</type>
         <ui_type>10</ui_type>
