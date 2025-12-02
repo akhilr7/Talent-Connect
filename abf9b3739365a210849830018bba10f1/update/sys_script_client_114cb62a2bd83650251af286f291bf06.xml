@@ -3,38 +3,40 @@
         <active>true</active>
         <applies_extended>false</applies_extended>
         <condition/>
-        <description/>
+        <description>This script prevents the record from being saved if the validation fails for Data Integrity (Enforcement).</description>
         <field>email</field>
         <global>true</global>
         <isolate_script>true</isolate_script>
         <messages/>
-        <name>Enforce e-mail validation</name>
+        <name>E-mail validation (Enforcement)</name>
         <order/>
         <script><![CDATA[function onSubmit() {
+    g_form.hideFieldMsg('email');
+    g_form.clearMessages();
 
- g_form.hideFieldMsg('email');
     var emailField = g_form.getValue('email');
 
-    // Standard Regular Expression for basic email validation
-    // This pattern checks for:
-    // 1. One or more characters (letters, numbers, underscores, dashes, dots)
-    // 2. An '@' symbol
-    // 3. One or more characters (letters, numbers, dashes, dots)
-    // 4. A dot '.'
-    // 5. 2 or more trailing letters (the domain extension, e.g., 'com', 'net', 'org')
-    var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/;
+    
+    var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-    // Check if the field is not empty and the value does NOT match the regex pattern
     if (emailField && !emailRegex.test(emailField)) {
-        // Display an error message next to the field and at the top of the form
         g_form.showFieldMsg('email', 'Please enter a valid email address (e.g., user@domain.com).', 'error');
-		g_form.addErrorMessage('Please correct the email address to submit the form')
-
-        // Prevent the form from submitting
+        g_form.addErrorMessage('Please correct the email address to submit the form');
         return false;
     }
 
-    // If the validation passes, allow the form to submit
+    
+    var domainPart = emailField.split('@')[1].toLowerCase();
+
+
+    var allowedProviders = /^(gmail|outlook|hotmail|yahoo|icloud|aol|proton|protonmail|mailfence|startmail|posteo|qq|163|126|naver|yandex|gmx|web|hanmail|daum|zoho|mail|fastmail)\./;
+
+    if (!allowedProviders.test(domainPart)) {
+        g_form.showFieldMsg('email', 'Only domains from Gmail, Outlook, Yahoo, or iCloud are allowed.', 'error');
+        g_form.addErrorMessage('The email domain is not permitted.');
+        return false;
+    }
+
     return true;
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
@@ -43,15 +45,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>114cb62a2bd83650251af286f291bf06</sys_id>
-        <sys_mod_count>28</sys_mod_count>
-        <sys_name>Enforce e-mail validation</sys_name>
+        <sys_mod_count>47</sys_mod_count>
+        <sys_name>E-mail validation (Enforcement)</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_114cb62a2bd83650251af286f291bf06</sys_update_name>
         <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-10-14 13:47:32</sys_updated_on>
+        <sys_updated_on>2025-11-28 15:55:49</sys_updated_on>
         <table>x_1759476_tal_con_candidate_details</table>
         <type>onSubmit</type>
         <ui_type>10</ui_type>
