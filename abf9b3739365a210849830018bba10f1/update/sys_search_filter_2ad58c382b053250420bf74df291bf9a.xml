@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Candidate Job">63de2b6b3b43a6906e40ad9c73e45a17</ais_search_source>
+        <label>Candidate Job</label>
+        <name>Candidate Job</name>
+        <order>200</order>
+        <search_context_config display_value="Test AI Search Configuration">f0d50c38d105325003e032f66526cd78</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-11-03 18:24:56</sys_created_on>
+        <sys_id>2ad58c382b053250420bf74df291bf9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Candidate Job</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_search_filter_2ad58c382b053250420bf74df291bf9a</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-11-03 18:24:56</sys_updated_on>
+    </sys_search_filter>
+</record_update>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_diagnostic_rule_dismiss">
+    <sys_ux_diagnostic_rule_dismiss action="INSERT_OR_UPDATE">
+        <dismiss_targets>{
+  "edd58c2a438182101f2bf7bb68b8f2c9": [
+    {
+      "dropdown_record_type_selector": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:03.466Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    },
+    {
+      "knowledge_base_dropdown": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:04.911Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    },
+    {
+      "language_dropdown": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:05.364Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ],
+  "c37c878e438942101f2bf7bb68b8f287": [
+    {
+      "input_search_inp": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:05.733Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ],
+  "945ff4359f3b1210763d485bf90a1ccb": [
+    {
+      "header_image": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:06.566Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ],
+  "568b4d84ff7b12101279ffffffffffce": [
+    {
+      "Gen_AI_icon": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:10.665Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    },
+    {
+      "icon_1": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:12.113Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ],
+  "35c2ad4cffbb12101279fffffffffffe": [
+    {
+      "loader_1": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:13.512Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    },
+    {
+      "loader_2": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:14.447Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ],
+  "1b1a3cbd9ff71210763d485bf90a1c81": [
+    {
+      "dropdown_record_type_selector": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:17.555Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    },
+    {
+      "input_search_inp": {
+        "queryId": "",
+        "dismissTimestamp": "2025-09-26T21:25:18.846Z",
+        "dismissedBy": "c1eb0eed3b766e106e40ad9c73e45ab2"
+      }
+    }
+  ]
+}</dismiss_targets>
+        <sys_class_name>sys_ux_diagnostic_rule_dismiss</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-09-26 21:27:09</sys_created_on>
+        <sys_id>59230d242b1cfa10251af286f291bf7a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_diagnostic_rule_dismiss_59230d242b1cfa10251af286f291bf7a</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-09-26 21:27:09</sys_updated_on>
+        <table_name>sys_ux_macroponent</table_name>
+        <target_id>4dd7be6893b26a50849830018bba10c3</target_id>
+    </sys_ux_diagnostic_rule_dismiss>
+</record_update>

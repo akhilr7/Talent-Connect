@@ -3916,6 +3916,50 @@
                                             },
                                             "slot": null,
                                             "styles": null
+                                        },
+                                        {
+                                            "definition": {
+                                                "id": "6759357892ba1957c0a25d74e5d2a4a4",
+                                                "type": "MACROPONENT"
+                                            },
+                                            "elementId": "action_bar_1",
+                                            "elementLabel": "Action bar 1",
+                                            "eventMappings": [],
+                                            "isHidden": {
+                                                "type": "JSON_LITERAL",
+                                                "value": null
+                                            },
+                                            "preset": {
+                                                "controllerElementId": "record",
+                                                "disabledEventTargetIds": [],
+                                                "id": "2def2c8299bd8376a39d3adfdb576b66"
+                                            },
+                                            "propertyValues": {
+                                                "actionNodes": {
+                                                    "binding": {
+                                                        "address": [
+                                                            "record",
+                                                            "actions",
+                                                            "items"
+                                                        ]
+                                                    },
+                                                    "type": "DATA_OUTPUT_BINDING"
+                                                },
+                                                "daClientActionContract": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": {}
+                                                },
+                                                "fixedButtonNumber": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": "0"
+                                                },
+                                                "landmark": {
+                                                    "type": "JSON_LITERAL",
+                                                    "value": true
+                                                }
+                                            },
+                                            "slot": null,
+                                            "styles": null
                                         }
                                     ],
                                     "layout": {
@@ -3940,6 +3984,10 @@
                                                 {
                                                     "element_id": "top_right_container",
                                                     "styles": {}
+                                                },
+                                                {
+                                                    "element_id": "action_bar_1",
+                                                    "styles": {}
                                                 }
                                             ],
                                             "root": null,
@@ -3954,6 +4002,7 @@
                                         "version": "3.0.0"
                                     }
                                 },
+                                "preset": null,
                                 "propertyValues": {
                                     "ariaRegionHeadingLevel": {
                                         "type": "JSON_LITERAL",
@@ -3971,9 +4020,17 @@
                                         "type": "JSON_LITERAL",
                                         "value": ""
                                     },
+                                    "hideEmptyStateUi": {
+                                        "type": "JSON_LITERAL",
+                                        "value": true
+                                    },
                                     "includeAriaHeading": {
                                         "type": "JSON_LITERAL",
                                         "value": false
+                                    },
+                                    "slotWrapperBehavior": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "fullheight"
                                     },
                                     "type": {
                                         "type": "JSON_LITERAL",
@@ -4010,6 +4067,7 @@
                             "version": "3.0.0"
                         }
                     },
+                    "preset": null,
                     "propertyValues": {
                         "ariaRegionHeadingLevel": {
                             "type": "JSON_LITERAL",
@@ -4027,504 +4085,17 @@
                             "type": "JSON_LITERAL",
                             "value": ""
                         },
-                        "includeAriaHeading": {
+                        "hideEmptyStateUi": {
                             "type": "JSON_LITERAL",
-                            "value": false
-                        },
-                        "type": {
-                            "type": "JSON_LITERAL",
-                            "value": "section"
-                        }
-                    },
-                    "slot": null,
-                    "styles": null
-                },
-                {
-                    "definition": {
-                        "id": "d356d14b6e293a3020a244b63d278d8f",
-                        "type": "MACROPONENT"
-                    },
-                    "elementId": "top_right_container",
-                    "elementLabel": "Top Right",
-                    "eventMappings": [],
-                    "extensionPoints": [],
-                    "isHero": false,
-                    "isHidden": {
-                        "type": "JSON_LITERAL",
-                        "value": false
-                    },
-                    "isNonDestructive": false,
-                    "items": [],
-                    "overrides": {
-                        "composition": [
-                            {
-                                "definition": {
-                                    "id": "6759357892ba1957c0a25d74e5d2a4a4",
-                                    "type": "MACROPONENT"
-                                },
-                                "elementId": "ui_action_bar",
-                                "elementLabel": "Action bar",
-                                "eventMappings": [],
-                                "extensionPoints": [],
-                                "isHero": false,
-                                "isHidden": {
-                                    "operation": {
-                                        "left": {
-                                            "operation": {
-                                                "left": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "NOT_EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": true
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                },
-                                                "operator": "AND",
-                                                "right": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "NOT_EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": false
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                }
-                                            },
-                                            "type": "BINARY"
-                                        },
-                                        "operator": "OR",
-                                        "right": {
-                                            "operation": {
-                                                "left": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": false
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                },
-                                                "operator": "OR",
-                                                "right": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "operation": {
-                                                                "operand": {
-                                                                    "binding": {
-                                                                        "address": [
-                                                                            "record",
-                                                                            "acl"
-                                                                        ]
-                                                                    },
-                                                                    "type": "DATA_OUTPUT_BINDING"
-                                                                },
-                                                                "operator": "NOT"
-                                                            },
-                                                            "type": "UNARY"
-                                                        },
-                                                        "operator": "OR",
-                                                        "right": {
-                                                            "operation": {
-                                                                "left": {
-                                                                    "binding": {
-                                                                        "address": [
-                                                                            "record",
-                                                                            "acl",
-                                                                            "canRead"
-                                                                        ]
-                                                                    },
-                                                                    "type": "DATA_OUTPUT_BINDING"
-                                                                },
-                                                                "operator": "EQUAL",
-                                                                "right": {
-                                                                    "type": "JSON_LITERAL",
-                                                                    "value": false
-                                                                }
-                                                            },
-                                                            "type": "BINARY"
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                }
-                                            },
-                                            "type": "BINARY"
-                                        }
-                                    },
-                                    "type": "BINARY"
-                                },
-                                "isNonDestructive": false,
-                                "items": [],
-                                "overrides": null,
-                                "preset": {
-                                    "controllerElementId": "record",
-                                    "disabledEventTargetIds": [],
-                                    "id": "2def2c8299bd8376a39d3adfdb576b66"
-                                },
-                                "propertyValues": {
-                                    "daClientActionContract": {
-                                        "type": "JSON_LITERAL",
-                                        "value": null
-                                    },
-                                    "fixedButtonNumber": {
-                                        "type": "JSON_LITERAL",
-                                        "value": 0
-                                    }
-                                },
-                                "slot": null,
-                                "styles": null
-                            },
-                            {
-                                "definition": {
-                                    "id": "d37ce8abca89d02905fed903c8e34d8e",
-                                    "type": "MACROPONENT"
-                                },
-                                "elementId": "button_1",
-                                "elementLabel": "Button 1",
-                                "eventMappings": [
-                                    {
-                                        "eventMappingId": "nPteeaaeehhtuAEjqjjXwNUOaHuccVE",
-                                        "isConfiguration": false,
-                                        "offRowStorageId": null,
-                                        "sourceEventApiName": "sn_button.NOW_BUTTON#CLICKED",
-                                        "sourceEventCorrelationId": null,
-                                        "sourceEventDefinition": {
-                                            "apiName": "sn_button.NOW_BUTTON#CLICKED",
-                                            "id": null,
-                                            "type": "UXEVENT"
-                                        },
-                                        "sourceEventSysId": null,
-                                        "targets": [
-                                            {
-                                                "broker": null,
-                                                "clientScript": null,
-                                                "clientTransformScript": "",
-                                                "conditional": null,
-                                                "declarativeAction": null,
-                                                "event": null,
-                                                "operation": {
-                                                    "dataBrokerId": "029f04e053610110ac9bddeeff7b1294",
-                                                    "operationName": "CTRL_RECORD#SAVE_FORM",
-                                                    "parentResourceId": "record",
-                                                    "payload": {
-                                                        "type": "JSON_LITERAL",
-                                                        "value": {}
-                                                    }
-                                                },
-                                                "targetId": "hhOoouvgDCaaYaaeeddHoFccDPCTuRT",
-                                                "type": "DATABROKER_OP"
-                                            },
-                                            {
-                                                "broker": null,
-                                                "clientScript": null,
-                                                "clientTransformScript": "",
-                                                "conditional": null,
-                                                "declarativeAction": null,
-                                                "event": {
-                                                    "apiName": "x_1759476_tal_con.NAV_ITEM_SELECTED_RELAY_4dd7be6893b26a50849830018bba10c3",
-                                                    "payload": {
-                                                        "type": "JSON_LITERAL",
-                                                        "value": {
-                                                            "external": null,
-                                                            "fields": null,
-                                                            "multiInstField": null,
-                                                            "navigationOptions": null,
-                                                            "params": null,
-                                                            "passiveNavigation": null,
-                                                            "redirect": null,
-                                                            "route": "candidate-details-page",
-                                                            "targetRoute": null,
-                                                            "title": null
-                                                        }
-                                                    },
-                                                    "sysId": "29d7fe6893b26a50849830018bba10da"
-                                                },
-                                                "operation": null,
-                                                "targetId": "YqodddeehhwaaBUcTeeddFkFnqQSfikK",
-                                                "type": "EVENT"
-                                            }
-                                        ]
-                                    }
-                                ],
-                                "isHidden": {
-                                    "type": "JSON_LITERAL",
-                                    "value": null
-                                },
-                                "preset": null,
-                                "propertyValues": {
-                                    "animatedIcon": {
-                                        "type": "JSON_LITERAL",
-                                        "value": null
-                                    },
-                                    "configAria": {
-                                        "type": "JSON_LITERAL",
-                                        "value": null
-                                    },
-                                    "disabled": {
-                                        "type": "JSON_LITERAL",
-                                        "value": false
-                                    },
-                                    "icon": {
-                                        "type": "JSON_LITERAL",
-                                        "value": null
-                                    },
-                                    "label": {
-                                        "type": "TRANSLATION_LITERAL",
-                                        "value": {
-                                            "code": null,
-                                            "comment": "",
-                                            "message": "Submit"
-                                        }
-                                    },
-                                    "landmark": {
-                                        "type": "JSON_LITERAL",
-                                        "value": null
-                                    },
-                                    "size": {
-                                        "type": "JSON_LITERAL",
-                                        "value": "md"
-                                    },
-                                    "tooltipContent": {
-                                        "type": "TRANSLATION_LITERAL",
-                                        "value": {
-                                            "code": null,
-                                            "comment": "",
-                                            "message": "Enter a label"
-                                        }
-                                    },
-                                    "variant": {
-                                        "type": "JSON_LITERAL",
-                                        "value": "secondary"
-                                    }
-                                },
-                                "slot": null,
-                                "styles": null
-                            },
-                            {
-                                "definition": {
-                                    "id": "38578e691f58049fe0580323c9551557",
-                                    "type": "MACROPONENT"
-                                },
-                                "elementId": "form_record_presence",
-                                "elementLabel": "Form record presence",
-                                "eventMappings": [],
-                                "extensionPoints": [],
-                                "isHero": false,
-                                "isHidden": {
-                                    "operation": {
-                                        "left": {
-                                            "operation": {
-                                                "left": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "NOT_EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": true
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                },
-                                                "operator": "AND",
-                                                "right": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "NOT_EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": false
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                }
-                                            },
-                                            "type": "BINARY"
-                                        },
-                                        "operator": "OR",
-                                        "right": {
-                                            "operation": {
-                                                "left": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "binding": {
-                                                                "address": [
-                                                                    "record",
-                                                                    "isValid"
-                                                                ]
-                                                            },
-                                                            "type": "DATA_OUTPUT_BINDING"
-                                                        },
-                                                        "operator": "EQUAL",
-                                                        "right": {
-                                                            "type": "JSON_LITERAL",
-                                                            "value": false
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                },
-                                                "operator": "OR",
-                                                "right": {
-                                                    "operation": {
-                                                        "left": {
-                                                            "operation": {
-                                                                "operand": {
-                                                                    "binding": {
-                                                                        "address": [
-                                                                            "record",
-                                                                            "acl"
-                                                                        ]
-                                                                    },
-                                                                    "type": "DATA_OUTPUT_BINDING"
-                                                                },
-                                                                "operator": "NOT"
-                                                            },
-                                                            "type": "UNARY"
-                                                        },
-                                                        "operator": "OR",
-                                                        "right": {
-                                                            "operation": {
-                                                                "left": {
-                                                                    "binding": {
-                                                                        "address": [
-                                                                            "record",
-                                                                            "acl",
-                                                                            "canRead"
-                                                                        ]
-                                                                    },
-                                                                    "type": "DATA_OUTPUT_BINDING"
-                                                                },
-                                                                "operator": "EQUAL",
-                                                                "right": {
-                                                                    "type": "JSON_LITERAL",
-                                                                    "value": false
-                                                                }
-                                                            },
-                                                            "type": "BINARY"
-                                                        }
-                                                    },
-                                                    "type": "BINARY"
-                                                }
-                                            },
-                                            "type": "BINARY"
-                                        }
-                                    },
-                                    "type": "BINARY"
-                                },
-                                "isNonDestructive": false,
-                                "items": [],
-                                "overrides": null,
-                                "preset": {
-                                    "controllerElementId": "record",
-                                    "disabledEventTargetIds": [],
-                                    "id": "9b4d683a06ba0776ae4fb859635deaa9"
-                                },
-                                "propertyValues": {},
-                                "slot": null,
-                                "styles": null
-                            }
-                        ],
-                        "layout": {
-                            "default": {
-                                "children": null,
-                                "isInline": null,
-                                "items": [
-                                    {
-                                        "element_id": "form_record_presence",
-                                        "styles": {
-                                            "align-self": "center",
-                                            "padding-right": "var(--now-static-space--sm)"
-                                        }
-                                    },
-                                    {
-                                        "element_id": "ui_action_bar",
-                                        "rules": {},
-                                        "styles": {
-                                            "padding-left": "var(--now-static-space--sm)"
-                                        }
-                                    },
-                                    {
-                                        "element_id": "button_1",
-                                        "styles": {}
-                                    }
-                                ],
-                                "root": null,
-                                "rules": {},
-                                "styles": {
-                                    "display": "flex",
-                                    "justify-content": "flex-end"
-                                },
-                                "templateId": null,
-                                "type": "flex"
-                            },
-                            "version": "3.0.0"
-                        }
-                    },
-                    "propertyValues": {
-                        "ariaRegionHeadingLevel": {
-                            "type": "JSON_LITERAL",
-                            "value": "1"
-                        },
-                        "ariaRegionName": {
-                            "type": "TRANSLATION_LITERAL",
-                            "value": {
-                                "code": null,
-                                "comment": "",
-                                "message": ""
-                            }
-                        },
-                        "ariaRole": {
-                            "type": "JSON_LITERAL",
-                            "value": ""
+                            "value": true
                         },
                         "includeAriaHeading": {
                             "type": "JSON_LITERAL",
                             "value": false
+                        },
+                        "slotWrapperBehavior": {
+                            "type": "JSON_LITERAL",
+                            "value": "fullheight"
                         },
                         "type": {
                             "type": "JSON_LITERAL",
@@ -4545,17 +4116,13 @@
                             "styles": {
                                 "min-width": "0px"
                             }
-                        },
-                        {
-                            "element_id": "top_right_container",
-                            "styles": {
-                                "flex": "1 0 auto"
-                            }
                         }
                     ],
                     "root": null,
                     "rules": null,
                     "styles": {
+                        "display": "flex",
+                        "flex-direction": "column",
                         "padding": "calc(var(--now-scale-space--xl, 1)*24px) calc(var(--now-scale-space--xl, 1)*24px) calc(var(--now-scale-space--md, 1)*12px)"
                     },
                     "templateId": "5832fd4d53c31010e6bcddeeff7b12db",
@@ -10975,9 +10542,6 @@
   "message" : "Email template",
   "comment" : ""
 }, {
-  "message" : "Enter a label",
-  "comment" : ""
-}, {
   "message" : "Knowledge base",
   "comment" : ""
 }, {
@@ -11009,9 +10573,6 @@
   "comment" : ""
 }, {
   "message" : "Settings",
-  "comment" : ""
-}, {
-  "message" : "Submit",
   "comment" : ""
 }, {
   "message" : "Template",
@@ -11373,14 +10934,14 @@
         <sys_created_by>parvathi03</sys_created_by>
         <sys_created_on>2025-07-14 16:22:47</sys_created_on>
         <sys_id>4dd7be6893b26a50849830018bba10c3</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>36</sys_mod_count>
         <sys_name>Default</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_macroponent_4dd7be6893b26a50849830018bba10c3</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-08-13 16:13:47</sys_updated_on>
+        <sys_updated_on>2025-11-06 16:47:22</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=4dd7be6893b26a50849830018bba10c3"/>
 </record_update>

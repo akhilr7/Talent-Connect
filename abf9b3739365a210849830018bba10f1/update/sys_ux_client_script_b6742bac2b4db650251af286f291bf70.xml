@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="SRP Record copy">2a74e3ac2b4db650251af286f291bfa8</macroponent>
+        <name>resizable_panes/defaultDisplayedPane</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {TransformApiHelpers} params.helpers
+ */
+function evaluateProperty({
+    api,
+    helpers
+}) {
+    const viewports = api.viewports;
+
+    if (!viewports || !viewports.isRouteInitializationCompleted)
+        return 'both';
+
+    // hide the right side panel if there are no active routes.
+    return viewports.viewport_gph.hasRoutes ? 'both' : 'left';
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-11-03 15:59:08</sys_created_on>
+        <sys_id>b6742bac2b4db650251af286f291bf70</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>resizable_panes/defaultDisplayedPane</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_b6742bac2b4db650251af286f291bf70</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-11-03 15:59:08</sys_updated_on>
+        <target>macroponent</target>
+        <type>transform</type>
+    </sys_ux_client_script>
+</record_update>
