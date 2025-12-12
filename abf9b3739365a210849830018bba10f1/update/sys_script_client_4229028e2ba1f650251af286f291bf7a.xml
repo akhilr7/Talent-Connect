@@ -11,10 +11,10 @@
         <name>ValidateTotalAndRelevantExperience</name>
         <order/>
         <script><![CDATA[function onSubmit() {
-    var exp = parseInt(g_form.getValue('experience'));
+    var exp = parseFloat(g_form.getValue('total_experience_in_years'));
 
-    var relExp = parseInt(g_form.getValue('relavant_exp_in_years'));
-    // g_form.addInfoMessage(exp);
+    var relExp = parseFloat(g_form.getValue('relevant_experience_in_years'));
+     
 
     if (exp > 50 || exp < 0) {
         g_form.addErrorMessage('Total experience should be in between 0- 50 years');
@@ -30,14 +30,15 @@
         return (false);
     }
 
-}]]></script>
+}
+]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>ParvathiB</sys_created_by>
         <sys_created_on>2025-12-02 21:50:14</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4229028e2ba1f650251af286f291bf7a</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_name>ValidateTotalAndRelevantExperience</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -45,7 +46,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_4229028e2ba1f650251af286f291bf7a</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-12-02 23:43:49</sys_updated_on>
+        <sys_updated_on>2025-12-10 16:10:19</sys_updated_on>
         <table>x_1759476_tal_con_candidate_details</table>
         <type>onSubmit</type>
         <ui_type>10</ui_type>

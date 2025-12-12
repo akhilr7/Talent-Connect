@@ -8,10 +8,10 @@
         <derived>true</derived>
         <field/>
         <label>talent-connect Search Profile Default Spell Check Dictionary</label>
-        <last_derived>2025-12-04 22:26:57</last_derived>
+        <last_derived>2025-12-12 02:27:00</last_derived>
         <locale>en</locale>
         <name>x_1759476_tal_con_talent_connect_search_profile_default_spell_check_dictionary</name>
-        <publish_id>9b33c5a8-80bf-4503-9563-868f37bb7400</publish_id>
+        <publish_id>9f274dc5-de1d-4c6c-b064-6bfddfb9a2e1</publish_id>
         <punctuation_sensitive>false</punctuation_sensitive>
         <state>PUBLISHED</state>
         <sys_class_name>ais_dictionary</sys_class_name>
