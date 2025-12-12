@@ -32,7 +32,7 @@
     var allowedProviders = /^(gmail|outlook|hotmail|yahoo|icloud|aol|proton|protonmail|mailfence|startmail|posteo|qq|163|126|naver|yandex|gmx|web|hanmail|daum|zoho|mail|fastmail)\./;
 
     if (!allowedProviders.test(domainPart)) {
-        g_form.showFieldMsg('email', 'Only domains from Gmail, Outlook, Yahoo, or iCloud are allowed.', 'error');
+        g_form.showFieldMsg('email', 'Unsupported email domain.','error');
         g_form.addErrorMessage('The email domain is not permitted.');
         return false;
     }
@@ -45,7 +45,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>114cb62a2bd83650251af286f291bf06</sys_id>
-        <sys_mod_count>47</sys_mod_count>
+        <sys_mod_count>52</sys_mod_count>
         <sys_name>E-mail validation (Enforcement)</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -53,7 +53,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_client_114cb62a2bd83650251af286f291bf06</sys_update_name>
         <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-11-28 15:55:49</sys_updated_on>
+        <sys_updated_on>2025-12-03 09:52:13</sys_updated_on>
         <table>x_1759476_tal_con_candidate_details</table>
         <type>onSubmit</type>
         <ui_type>10</ui_type>
