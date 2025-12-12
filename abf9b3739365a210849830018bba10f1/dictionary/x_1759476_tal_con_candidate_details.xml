@@ -28,6 +28,7 @@
         </element>
         <element label="Preferred Role" max_length="100" name="preferred_role" type="string"/>
         <element label="First Name" mandatory="true" max_length="50" name="first_name" type="string"/>
+        <element label="Relevant Exp (in years)" max_length="10" name="relavant_exp_in_years" type="integer"/>
         <element label="Relevant Experience(In years)" max_length="40" name="relevant_experience_in_years" type="decimal"/>
         <element label="Experience (in years)" mandatory="true" max_length="50" name="experience" type="integer"/>
         <element label="Last Name" mandatory="true" max_length="50" name="last_name" type="string"/>
@@ -51,7 +52,7 @@
         <element label="Phone" mandatory="true" max_length="20" name="phone" type="phone_number_e164"/>
         <element label="Middle Name" max_length="50" name="middle_name" type="string"/>
         <element label="Candidate Address" max_length="500" name="candidate_address" type="string"/>
-        <element label="Resume" mandatory="true" max_length="40" name="resume" type="file_attachment"/>
+        <element hint="Please make sure to attach the Resume" label="Resume" max_length="40" name="resume" type="file_attachment"/>
         <element label="Linked In ID" max_length="200" name="linked_in_id" type="string"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Candidate ID" max_length="40" name="number" read_only="true" type="string"/>
     </element>
