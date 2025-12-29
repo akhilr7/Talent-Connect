@@ -38,7 +38,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_a1b469ad93f1aa10849830018bba1027</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-09-18 16:05:36</sys_updated_on>
+        <sys_updated_on>2025-12-12 17:33:59</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -2020,6 +2020,6 @@ copyAtt.copy(inputs.sourceTable, inputs.sourceTableSysId, 'sys_email', inputs.em
     <sys_hub_action_type_definition action="UPDATE">
         <sys_id>a1b469ad93f1aa10849830018bba1027</sys_id>
         <latest_snapshot>1476a9259335aa10849830018bba1086</latest_snapshot>
-        <compiler_build>glide-yokohama-12-18-2024__patch4b-07-29-2025_08-12-2025_1725.zip</compiler_build>
+        <compiler_build>glide-yokohama-12-18-2024__patch7-hotfix2b-10-21-2025_11-06-2025_2131.zip</compiler_build>
     </sys_hub_action_type_definition>
 </record_update>

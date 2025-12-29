@@ -3,7 +3,7 @@
         <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
         <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
         <exclude_in_regular_search>false</exclude_in_regular_search>
-        <profile display_value="test Search Profile">f0d50c38cb0532501af622e89bb6837f</profile>
+        <profile display_value="">f0d50c38cb0532501af622e89bb6837f</profile>
         <search_source display_value="Candidate Job">63de2b6b3b43a6906e40ad9c73e45a17</search_source>
         <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
         <sys_created_by>ParvathiB</sys_created_by>

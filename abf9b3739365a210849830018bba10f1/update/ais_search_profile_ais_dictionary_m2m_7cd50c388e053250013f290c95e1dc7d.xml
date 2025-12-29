@@ -3,7 +3,7 @@
         <dictionary display_value="default_synonym_dictionary">b29df374c7531010d1cfd9795cc260cd</dictionary>
         <dictionary_reference_qualifier/>
         <marked_for_deletion>false</marked_for_deletion>
-        <profile display_value="test Search Profile">f0d50c38cb0532501af622e89bb6837f</profile>
+        <profile display_value="">f0d50c38cb0532501af622e89bb6837f</profile>
         <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
         <sys_created_by>ParvathiB</sys_created_by>
         <sys_created_on>2025-11-03 18:24:51</sys_created_on>

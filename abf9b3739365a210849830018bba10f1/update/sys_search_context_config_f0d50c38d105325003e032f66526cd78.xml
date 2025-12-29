@@ -10,7 +10,7 @@
         <log_signals_server_side>false</log_signals_server_side>
         <name>Test AI Search Configuration</name>
         <search_engine>ai_search</search_engine>
-        <search_profile display_value="test Search Profile">f0d50c38cb0532501af622e89bb6837f</search_profile>
+        <search_profile display_value="">f0d50c38cb0532501af622e89bb6837f</search_profile>
         <search_results_limit>10</search_results_limit>
         <show_disabled_facets>false</show_disabled_facets>
         <show_tab_counts>true</show_tab_counts>

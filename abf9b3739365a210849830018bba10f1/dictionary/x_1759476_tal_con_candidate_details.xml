@@ -2,9 +2,9 @@
     <element audit="true" db_object_id="be00d88c93b5a210849830018bba1083" label="Candidate Details" max_length="40" name="x_1759476_tal_con_candidate_details" text_index="true" type="collection">
         <element choice="1" label="Work Authorization" mandatory="true" max_length="50" name="work_authorization" type="choice">
             <choice>
-                <element inactive_on_update="false" label="GC" sequence="200" value="gc"/>
-                <element inactive_on_update="false" label="Visa" sequence="300" value="vis"/>
                 <element inactive_on_update="false" label="USC" sequence="100" value="usc"/>
+                <element inactive_on_update="false" label="Visa" sequence="300" value="vis"/>
+                <element inactive_on_update="false" label="GC" sequence="200" value="gc"/>
             </choice>
         </element>
         <element label="Available From" mandatory="true" max_length="50" name="available_from" type="glide_date"/>
@@ -18,21 +18,21 @@
         </element>
         <element choice="1" label="Visa type" max_length="50" name="visa_type" type="choice">
             <choice>
+                <element inactive_on_update="false" label="H1B" sequence="100" value="h1b"/>
                 <element inactive_on_update="false" label="OPT/CPT" sequence="500" value="opt"/>
                 <element inactive_on_update="false" label="L2" sequence="300" value="l2"/>
-                <element inactive_on_update="false" label="H1B" sequence="100" value="h1b"/>
+                <element inactive_on_update="false" label="TN" sequence="600" value="tn"/>
                 <element inactive_on_update="false" label="EAD" sequence="400" value="ead"/>
                 <element inactive_on_update="false" label="L1" sequence="200" value="l1"/>
-                <element inactive_on_update="false" label="TN" sequence="600" value="tn"/>
             </choice>
         </element>
         <element label="Preferred Role" max_length="100" name="preferred_role" type="string"/>
         <element label="First Name" mandatory="true" max_length="50" name="first_name" type="string"/>
+        <element label="Total Experience(In years)" max_length="40" name="total_experience_in_years" type="decimal"/>
         <element label="Relevant Exp (in years)" max_length="10" name="relavant_exp_in_years" type="integer"/>
         <element label="Relevant Experience(In years)" max_length="40" name="relevant_experience_in_years" type="decimal"/>
         <element label="Experience (in years)" mandatory="true" max_length="50" name="experience" type="integer"/>
         <element label="Last Name" mandatory="true" max_length="50" name="last_name" type="string"/>
-        <element label="Total Experience(In years)" max_length="40" name="total_experience_in_years" type="decimal"/>
         <element choice="3" default="ava" label="State" max_length="50" name="state" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Not available" sequence="200" value="not"/>
@@ -52,7 +52,7 @@
         <element label="Phone" mandatory="true" max_length="20" name="phone" type="phone_number_e164"/>
         <element label="Middle Name" max_length="50" name="middle_name" type="string"/>
         <element label="Candidate Address" max_length="500" name="candidate_address" type="string"/>
-        <element hint="Please make sure to attach the Resume" label="Resume" max_length="40" name="resume" type="file_attachment"/>
+        <element hint="Please make sure to attach the Resume. &#13;&#10;" label="Resume" max_length="40" name="resume" type="file_attachment"/>
         <element label="Linked In ID" max_length="200" name="linked_in_id" type="string"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Candidate ID" max_length="40" name="number" read_only="true" type="string"/>
     </element>
