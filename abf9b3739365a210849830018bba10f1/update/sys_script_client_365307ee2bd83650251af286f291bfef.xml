@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>client_email</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Enforce e-mail validation</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+
+ g_form.hideFieldMsg('client_email');
+ g_form.clearMessages(); //Removes ALL informational and error messages from the top of the form. 
+    var emailField = g_form.getValue('client_email');
+
+    // Standard Regular Expression for basic email validation
+    // This pattern checks for:
+    // 1. One or more characters (letters, numbers, underscores, dashes, dots)
+    // 2. An '@' symbol
+    // 3. One or more characters (letters, numbers, dashes, dots)
+    // 4. A dot '.'
+    // 5. 2 or more trailing letters (the domain extension, e.g., 'com', 'net', 'org')
+    var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/;
+
+    // Check if the field is not empty and the value does NOT match the regex pattern
+    if (emailField && !emailRegex.test(emailField)) {
+        // Display an error message next to the field and at the top of the form
+        g_form.showFieldMsg('client_email', 'Please enter a valid email address (e.g., user@domain.com).', 'error');
+		g_form.addErrorMessage('Please correct the "Client Email" address to submit the form.');
+
+        // Prevent the form from submitting
+        return false;
+    }
+
+    // If the validation passes, allow the form to submit
+    return true;
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-10-03 12:05:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>365307ee2bd83650251af286f291bfef</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Enforce e-mail validation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_365307ee2bd83650251af286f291bfef</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-10-15 10:27:25</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

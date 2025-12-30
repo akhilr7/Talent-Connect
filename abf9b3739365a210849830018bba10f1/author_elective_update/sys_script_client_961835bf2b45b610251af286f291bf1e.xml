@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>This script prevents the record from being saved if the validation fails for Data Integrity (Enforcement).</description>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>temp email validation onSubmit</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+   
+ g_form.hideFieldMsg('email');
+ g_form.clearMessages();
+ 
+    var emailField = g_form.getValue('email');
+
+    
+    var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/;
+
+    
+    if (emailField && !emailRegex.test(emailField)) {
+       
+        g_form.showFieldMsg('email', 'Please enter a valid email address (e.g., user@domain.com).', 'error');
+		g_form.addErrorMessage('Please correct the email address to submit the form');
+
+        
+        return false;
+    }
+
+var popularDomains = [
+        'gmail.com', 
+        'outlook.com', 
+        'yahoo.com', 
+        'icloud.com'
+    ];
+
+var domainPart = emailField.split('@')[1];
+
+if (popularDomains.indexOf(domainPart.toLowerCase()) === -1)
+
+{
+	g_form.showFieldMsg('email', 'Only domains like Gmail, Outlook, Yahoo, or iCloud are allowed', 'error');
+
+ g_form.addErrorMessage('The email domain is not permitted.');
+        
+		return false;
+}
+
+
+	
+    
+    return true;
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-11-13 10:26:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>961835bf2b45b610251af286f291bf1e</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>temp email validation onSubmit</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_961835bf2b45b610251af286f291bf1e</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:55:16</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_details</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_script_client_961835bf2b45b610251af286f291bf1e</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description&gt;This script prevents the record from being saved if the validation fails for Data Integrity (Enforcement).&lt;/description&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;temp email validation onSubmit&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onSubmit() {
+   
+ g_form.hideFieldMsg('email');
+ g_form.clearMessages();
+ 
+    var emailField = g_form.getValue('email');
+
+    
+    var emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$/;
+
+    
+    if (emailField &amp;&amp; !emailRegex.test(emailField)) {
+       
+        g_form.showFieldMsg('email', 'Please enter a valid email address (e.g., user@domain.com).', 'error');
+		g_form.addErrorMessage('Please correct the email address to submit the form');
+
+        
+        return false;
+    }
+
+var popularDomains = [
+        'gmail.com', 
+        'outlook.com', 
+        'yahoo.com', 
+        'icloud.com'
+    ];
+
+var domainPart = emailField.split('@')[1];
+
+if (popularDomains.indexOf(domainPart.toLowerCase()) === -1)
+
+{
+	g_form.showFieldMsg('email', 'Only domains like Gmail, Outlook, Yahoo, or iCloud are allowed', 'error');
+
+ g_form.addErrorMessage('The email domain is not permitted.');
+        
+		return false;
+}
+
+
+	
+    
+    return true;
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;AkhilR&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-13 10:26:17&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;961835bf2b45b610251af286f291bf1e&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;temp email validation onSubmit&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_961835bf2b45b610251af286f291bf1e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;AkhilR&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-13 10:55:16&lt;/sys_updated_on&gt;&lt;table&gt;x_1759476_tal_con_candidate_details&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1791683547</payload_hash>
+        <record_name>temp email validation onSubmit</record_name>
+        <reverted_from/>
+        <source>26e6f55d2b14be10420bf74df291bfe9</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-11-13 10:55:16</sys_created_on>
+        <sys_id>4dde39b72b85b610251af286f291bf99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19a7cdaf8280000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-11-13 10:55:16</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>0ddef5b71185b61053a44f3452040cac</update_guid>
+        <update_guid_history>0ddef5b71185b61053a44f3452040cac:-1791683547,0ebef1b79885b610fa6b7d3655b2d4ff:-1510852648,988dbd373385b6106809954b0a99ac49:-432202899,bf99f9338585b610183a43c3b96e38b5:499705664,bd99b1ff6845b610153d1bda0a2160c0:-432202899,e438b1ffb145b610da7be8fca6ad361a:-673682459</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-11-13 11:13:34</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>0b5a506e68e24a5a825181c8145bc9b9</sys_id>
+        <sys_metadata>961835bf2b45b610251af286f291bf1e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>temp email validation onSubmit</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Candidate Details">be00d88c93b5a210849830018bba1083</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_client_961835bf2b45b610251af286f291bf1e</sys_update_name>
+        <sys_update_version display_value="sys_script_client_961835bf2b45b610251af286f291bf1e">4dde39b72b85b610251af286f291bf99</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-11-13 11:13:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

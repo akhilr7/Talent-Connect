@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Additional Details" section_id="9bd5cc382b053250420bf74df291bf8e" sys_domain="global" table="x_1759476_tal_con_candidate_details" version="3" view="workspace-test-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>experience</element>
+            <position>0</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_id>d3d5cc382b053250420bf74df291bf92</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>candidate_address</element>
+            <position>1</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_id>d3d5cc382b053250420bf74df291bf91</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_id>dbd5cc382b053250420bf74df291bf91</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_role</element>
+            <position>3</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_id>dbd5cc382b053250420bf74df291bf90</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>willing_to_relocate</element>
+            <position>4</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_id>dbd5cc382b053250420bf74df291bf92</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Additional Details</caption>
+            <header>false</header>
+            <name>x_1759476_tal_con_candidate_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:24:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9bd5cc382b053250420bf74df291bf8e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1759476_tal_con_candidate_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_section_9bd5cc382b053250420bf74df291bf8e</sys_update_name>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:24:59</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace Test 0" name="workspace-test-0">70d50c389d0532505f5ef179dbc95477</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

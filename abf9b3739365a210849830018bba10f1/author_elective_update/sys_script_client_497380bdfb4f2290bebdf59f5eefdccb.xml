@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>vedor_offered_percentage_rate</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Pay calculation on percentage_temp</name>
+        <order>100</order>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+    // Get the value of the hourly rate and the vendor offered rate
+  var hourlyRate = g_form.getValue('pay');
+  var vendorRatePercentage = g_form.getValue('vedor_offered_percentage_rate');
+
+  // Check if both fields have values
+  if (hourlyRate && vendorRatePercentage) {
+    // Convert the percentage to a decimal
+    var percentageAsDecimal = parseFloat(vendorRatePercentage / 100) ;
+	g_form.addInfoMessage('Percentage is :'+ percentageAsDecimal);
+	
+    // Calculate the net pay
+    var netPay = parseFloat(hourlyRate) * percentageAsDecimal;
+
+    // Set the value of the net pay field, rounded to two decimal places
+    g_form.setValue('net_pay', netPay.toFixed(2));
+	g_form.addInfoMessage('Gross pay: ' + netPay.toFixed(2));
+  } else {
+    // If either field is empty, clear the net pay field
+    g_form.setValue('net_pay', '');
+  }
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-07-30 11:04:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>497380bdfb4f2290bebdf59f5eefdccb</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Pay calculation on percentage_temp</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_script_client_497380bdfb4f2290bebdf59f5eefdccb</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-07-31 10:26:04</sys_updated_on>
+        <table>x_1759476_tal_con_job_requirement</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_script_client_497380bdfb4f2290bebdf59f5eefdccb</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;
+    &lt;sys_script_client action="INSERT_OR_UPDATE"&gt;
+        &lt;active&gt;false&lt;/active&gt;
+        &lt;applies_extended&gt;false&lt;/applies_extended&gt;
+        &lt;condition/&gt;
+        &lt;description/&gt;
+        &lt;field&gt;vedor_offered_percentage_rate&lt;/field&gt;
+        &lt;global&gt;true&lt;/global&gt;
+        &lt;isolate_script&gt;true&lt;/isolate_script&gt;
+        &lt;messages/&gt;
+        &lt;name&gt;Pay calculation on percentage_temp&lt;/name&gt;
+        &lt;order&gt;100&lt;/order&gt;
+        &lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+    // Get the value of the hourly rate and the vendor offered rate
+  var hourlyRate = g_form.getValue('pay');
+  var vendorRatePercentage = g_form.getValue('vedor_offered_percentage_rate');
+
+  // Check if both fields have values
+  if (hourlyRate &amp;&amp; vendorRatePercentage) {
+    // Convert the percentage to a decimal
+    var percentageAsDecimal = parseFloat(vendorRatePercentage / 100) ;
+	g_form.addInfoMessage('Percentage is :'+ percentageAsDecimal);
+	
+    // Calculate the net pay
+    var netPay = parseFloat(hourlyRate) * percentageAsDecimal;
+
+    // Set the value of the net pay field, rounded to two decimal places
+    g_form.setValue('net_pay', netPay.toFixed(2));
+	g_form.addInfoMessage('Gross pay: ' + netPay.toFixed(2));
+  } else {
+    // If either field is empty, clear the net pay field
+    g_form.setValue('net_pay', '');
+  }
+
+}]]&gt;&lt;/script&gt;
+        &lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;AkhilR&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2025-07-30 11:04:43&lt;/sys_created_on&gt;
+        &lt;sys_domain&gt;global&lt;/sys_domain&gt;
+        &lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;
+        &lt;sys_id&gt;497380bdfb4f2290bebdf59f5eefdccb&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;13&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;Pay calculation on percentage_temp&lt;/sys_name&gt;
+        &lt;sys_overrides/&gt;
+        &lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_script_client_497380bdfb4f2290bebdf59f5eefdccb&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;AkhilR&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-07-31 10:26:04&lt;/sys_updated_on&gt;
+        &lt;table&gt;x_1759476_tal_con_job_requirement&lt;/table&gt;
+        &lt;type&gt;onChange&lt;/type&gt;
+        &lt;ui_type&gt;0&lt;/ui_type&gt;
+        &lt;view/&gt;
+    &lt;/sys_script_client&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>1819125401</payload_hash>
+        <record_name>Pay calculation on percentage_temp</record_name>
+        <reverted_from/>
+        <source>2ffeb646fb9f2610bebdf59f5eefdc49</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-13 05:17:42</sys_created_on>
+        <sys_id>df4fb6c6fb9f2610bebdf59f5eefdc7c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198a1dcdb370000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-13 05:17:42</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>9b4fb6c68a9f2610d8eefdfb9d8a3a7c</update_guid>
+        <update_guid_history>9b4fb6c68a9f2610d8eefdfb9d8a3a7c:0,22ccf64e405f261050ace103a763634f:-1648484719,a53949021f47a2908d0081ad72081cbe:-44102373,c95545bde983629042d361e5e4294b1b:-494787107,c8e4c5f911836290e2faad2b18dd3cfd:-2099020598,b1d405bd7a8362903427f82e7a8640d9:-522454567,a123c53d4c836290e9801e01336ada59:685648463,81a2c979298362901e6047b6ecab8c44:1819252925,3df10df5118362907aac20179a784229:-81823057,7861c5b985836290712d770f3db38cc4:-578971064,40b454350ccf22901945c5ec047448d5:-433740821,2f00d8f17ecf22902c1c5bedc81e272b:-222038178,e2df4871f8cf229081551d91f26160aa:-1394211815,f80ecc7d4f8f22904698a3847590e2aa:-222038178,3b49043d218f22906211d3fbb1be0f30:2011735568,027844f91e8f22908f07d4db71e9513f:-716553092</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-10-22 14:28:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>5a868334b4474098b2978356c30f2199</sys_id>
+        <sys_metadata>497380bdfb4f2290bebdf59f5eefdccb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Pay calculation on percentage_temp</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Job Requirement">435dffb79365a210849830018bba10bf</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_script_client_497380bdfb4f2290bebdf59f5eefdccb</sys_update_name>
+        <sys_update_version display_value="sys_script_client_497380bdfb4f2290bebdf59f5eefdccb">df4fb6c6fb9f2610bebdf59f5eefdc7c</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-10-22 14:28:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

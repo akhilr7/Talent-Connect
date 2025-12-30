@@ -1,72 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Additional Details" section_id="038cbfab3b83a6906e40ad9c73e45a07" sys_domain="global" table="x_1759476_tal_con_candidate_details" version="3" view="workspace-talent-connect-1">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>experience</element>
+            <element>candidate_address</element>
             <position>0</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 15:20:29</sys_created_on>
-            <sys_id>038cbfab3b83a6906e40ad9c73e45a17</sys_id>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>fe3dbf8a2b397e10420bf74df291bf17</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 15:20:29</sys_updated_on>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>candidate_address</element>
+            <element>total_experience_in_years</element>
             <position>1</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 15:20:29</sys_created_on>
-            <sys_id>038cbfab3b83a6906e40ad9c73e45a16</sys_id>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>f63dbf8a2b397e10420bf74df291bf18</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 15:20:29</sys_updated_on>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>relevant_experience_in_years</element>
+            <position>2</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>fe3dbf8a2b397e10420bf74df291bf18</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>2</position>
+            <position>3</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 15:20:29</sys_created_on>
-            <sys_id>0b8cbfab3b83a6906e40ad9c73e45a16</sys_id>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>f63dbf8a2b397e10420bf74df291bf19</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 15:20:29</sys_updated_on>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>preferred_role</element>
-            <position>3</position>
+            <position>4</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 15:20:29</sys_created_on>
-            <sys_id>0b8cbfab3b83a6906e40ad9c73e45a15</sys_id>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>fe3dbf8a2b397e10420bf74df291bf19</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 15:20:29</sys_updated_on>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>willing_to_relocate</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 15:20:29</sys_created_on>
-            <sys_id>0b8cbfab3b83a6906e40ad9c73e45a17</sys_id>
+            <sys_created_on>2025-12-15 16:25:15</sys_created_on>
+            <sys_id>f63dbf8a2b397e10420bf74df291bf1a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="a37cbbab1d83a6900cff544e6cfb9e1c">038cbfab3b83a6906e40ad9c73e45a07</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 15:20:29</sys_updated_on>
+            <sys_updated_on>2025-12-15 16:25:15</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

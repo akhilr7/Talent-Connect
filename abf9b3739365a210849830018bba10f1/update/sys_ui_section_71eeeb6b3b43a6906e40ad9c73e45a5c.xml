@@ -4,55 +4,41 @@
             <element>client_name</element>
             <position>0</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 14:20:52</sys_created_on>
-            <sys_id>b9eeeb6b3b43a6906e40ad9c73e45a5f</sys_id>
+            <sys_created_on>2025-12-19 20:24:04</sys_created_on>
+            <sys_id>404a9dab2bb5fe10251af286f291bfe6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">71eeeb6b3b43a6906e40ad9c73e45a5c</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 14:20:52</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>client_email</element>
-            <position>1</position>
-            <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 14:20:52</sys_created_on>
-            <sys_id>b9eeeb6b3b43a6906e40ad9c73e45a5e</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="Client Details" display_value="Client Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">71eeeb6b3b43a6906e40ad9c73e45a5c</sys_ui_section>
-            <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 14:20:52</sys_updated_on>
+            <sys_updated_on>2025-12-19 20:24:04</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>2</position>
+            <position>1</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 14:20:52</sys_created_on>
-            <sys_id>b1eeeb6b3b43a6906e40ad9c73e45a5f</sys_id>
+            <sys_created_on>2025-12-19 20:24:04</sys_created_on>
+            <sys_id>484a9dab2bb5fe10251af286f291bfe6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">71eeeb6b3b43a6906e40ad9c73e45a5c</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 14:20:52</sys_updated_on>
+            <sys_updated_on>2025-12-19 20:24:04</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>client_location</element>
-            <position>3</position>
+            <element>client_email</element>
+            <position>2</position>
             <sys_created_by>ParvathiB</sys_created_by>
-            <sys_created_on>2025-08-05 14:20:52</sys_created_on>
-            <sys_id>b1eeeb6b3b43a6906e40ad9c73e45a5e</sys_id>
+            <sys_created_on>2025-12-19 20:24:04</sys_created_on>
+            <sys_id>404a9dab2bb5fe10251af286f291bfe7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Client Details" display_value="Client Details" name="x_1759476_tal_con_job_requirement" sys_domain="global" view="2cde276b9c43a6907483df159835eb14">71eeeb6b3b43a6906e40ad9c73e45a5c</sys_ui_section>
             <sys_updated_by>ParvathiB</sys_updated_by>
-            <sys_updated_on>2025-08-05 14:20:52</sys_updated_on>
+            <sys_updated_on>2025-12-19 20:24:04</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

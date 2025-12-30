@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="1bd58c382b053250420bf74df291bf55" sys_domain="global" table="x_1759476_tal_con_candidate_details" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:24:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1bd58c382b053250420bf74df291bf5b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">1bd58c382b053250420bf74df291bf55</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">57d58c382b053250420bf74df291bf59</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:24:59</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dfd5cc382b053250420bf74df291bf8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">1bd58c382b053250420bf74df291bf55</sys_ui_form>
+            <sys_ui_section caption="Additional Details" display_value="Additional Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">9bd5cc382b053250420bf74df291bf8e</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:25:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>57d5cc382b053250420bf74df291bfa1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">1bd58c382b053250420bf74df291bf55</sys_ui_form>
+            <sys_ui_section caption="Work" display_value="Work" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="70d50c389d0532505f5ef179dbc95477">53d5cc382b053250420bf74df291bfa0</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:25:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1759476_tal_con_candidate_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-11-03 18:24:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1bd58c382b053250420bf74df291bf55</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1759476_tal_con_candidate_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+            <sys_update_name>sys_ui_form_sections_1bd58c382b053250420bf74df291bf55</sys_update_name>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-11-03 18:24:59</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Test 0" name="workspace-test-0">70d50c389d0532505f5ef179dbc95477</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

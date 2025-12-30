@@ -91,5 +91,43 @@
             <sys_updated_on>2025-05-23 22:42:44</sys_updated_on>
             <value>car</value>
         </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>source</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Bench</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_candidate_details</name>
+            <sequence>500</sequence>
+            <synonyms/>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-12-19 15:55:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-12-19 15:56:00</sys_updated_on>
+            <value>bench</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>source</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Vendor</label>
+            <language>en</language>
+            <name>x_1759476_tal_con_candidate_details</name>
+            <sequence>600</sequence>
+            <synonyms/>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-12-19 20:32:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-12-19 20:33:10</sys_updated_on>
+            <value>ven</value>
+        </sys_choice>
     </sys_choice>
 </record_update>
