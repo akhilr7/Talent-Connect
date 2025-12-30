@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>u_string_4</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-23 19:04:27</sys_created_on>
+        <sys_id>4e5ee9302b423650251af286f291bf74</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_string_4</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ui_policy_action_4e5ee9302b423650251af286f291bf74</sys_update_name>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-23 19:04:27</sys_updated_on>
+        <table>x_1759476_tal_con_candidate_details</table>
+        <ui_policy display_value="Source as Vendor">4ebdadfc2b023650251af286f291bf5f</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ui_policy_action_4e5ee9302b423650251af286f291bf74</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>u_string_4</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>ArthiPriya</sys_created_by><sys_created_on>2025-12-23 19:04:27</sys_created_on><sys_id>4e5ee9302b423650251af286f291bf74</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_string_4</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ui_policy_action_4e5ee9302b423650251af286f291bf74</sys_update_name><sys_updated_by>ArthiPriya</sys_updated_by><sys_updated_on>2025-12-23 19:04:27</sys_updated_on><table>x_1759476_tal_con_candidate_details</table><ui_policy display_value="Source as Vendor">4ebdadfc2b023650251af286f291bf5f</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action></record_update>]]></payload>
+        <payload_hash>-995215913</payload_hash>
+        <record_name>u_string_4</record_name>
+        <reverted_from/>
+        <source>2120bc9d2bfdb610251af286f291bfaa</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-23 19:04:27</sys_created_on>
+        <sys_id>f06ee9302b423650251af286f291bf7c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b4c9933c90000001</sys_recorded_at>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-23 19:04:27</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>b46ee930b64236507105ae37a7083a7b</update_guid>
+        <update_guid_history>b46ee930b64236507105ae37a7083a7b:-995215913</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-23 19:12:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>0e26e9ebda9b499392f48b5df458f261</sys_id>
+        <sys_metadata>4e5ee9302b423650251af286f291bf74</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_string_4</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Source as Reference - Display reference details">4ebdadfc2b023650251af286f291bf5f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_4e5ee9302b423650251af286f291bf74</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_4e5ee9302b423650251af286f291bf74">f06ee9302b423650251af286f291bf7c</sys_update_version>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-23 19:12:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
