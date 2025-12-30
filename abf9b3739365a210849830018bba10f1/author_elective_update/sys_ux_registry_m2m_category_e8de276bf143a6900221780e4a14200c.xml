@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_registry_m2m_category">
+    <sys_ux_registry_m2m_category action="DELETE">
+        <experience_category display_value="Workspace">afb4e3e173322010f0ca1e666bf6a726</experience_category>
+        <order/>
+        <page_registry display_value="">2cde276b4e43a6900f722a5fa76fb81e</page_registry>
+        <sys_class_name>sys_ux_registry_m2m_category</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-05 14:20:32</sys_created_on>
+        <sys_id>e8de276bf143a6900221780e4a14200c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_registry_m2m_category_e8de276bf143a6900221780e4a14200c</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-05 14:20:32</sys_updated_on>
+    </sys_ux_registry_m2m_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_registry_m2m_category_e8de276bf143a6900221780e4a14200c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_registry_m2m_category"><sys_ux_registry_m2m_category action="INSERT_OR_UPDATE"><experience_category display_value="Workspace">afb4e3e173322010f0ca1e666bf6a726</experience_category><order/><page_registry display_value="">2cde276b4e43a6900f722a5fa76fb81e</page_registry><sys_class_name>sys_ux_registry_m2m_category</sys_class_name><sys_created_by>ParvathiB</sys_created_by><sys_created_on>2025-08-05 14:20:32</sys_created_on><sys_id>e8de276bf143a6900221780e4a14200c</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ux_registry_m2m_category_e8de276bf143a6900221780e4a14200c</sys_update_name><sys_updated_by>ParvathiB</sys_updated_by><sys_updated_on>2025-08-05 14:20:32</sys_updated_on></sys_ux_registry_m2m_category></record_update>]]></payload>
+        <payload_hash>651687737</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>f479f4313b2222106e40ad9c73e45ac0</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-07-05 18:07:20</sys_created_on>
+        <sys_id>72fb33ab3b83a6906e40ad9c73e45a92</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>197dbc573c00000000</sys_recorded_at>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-30 22:04:44</sys_updated_on>
+        <type>UX Application Category M2M</type>
+        <update_guid>32fb33ab1b83a6907c8cabc6da67c292</update_guid>
+        <update_guid_history>32fb33ab1b83a6907c8cabc6da67c292:651687737</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-08-05 15:18:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_registry_m2m_category">sys_ux_registry_m2m_category</sys_db_object>
+        <sys_id>26e64d35862e443899df7d1adb640840</sys_id>
+        <sys_metadata>e8de276bf143a6900221780e4a14200c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_registry_m2m_category_e8de276bf143a6900221780e4a14200c</sys_update_name>
+        <sys_update_version display_value="sys_ux_registry_m2m_category_e8de276bf143a6900221780e4a14200c">72fb33ab3b83a6906e40ad9c73e45a92</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-08-05 15:18:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
