@@ -31,14 +31,14 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c245d89389d22a901a376f1eab07ed70</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_name>chrome_menu</sys_name>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ux_page_property_c245d89389d22a901a376f1eab07ed70</sys_update_name>
-        <sys_updated_by>parvathi03</sys_updated_by>
-        <sys_updated_on>2025-06-29 05:52:11</sys_updated_on>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-29 21:29:29</sys_updated_on>
         <type>json</type>
         <unique_name>x_1759476_tal_con.4e45d89356d22a90bc920ad4781b6268.root.global.chrome_menu</unique_name>
         <value>[&#13;
@@ -63,7 +63,7 @@
               "route": "catalog",&#13;
               "reload": true,&#13;
               "fields": {&#13;
-                "sysId": "b41be3f8935e2e50849830018bba105d"&#13;
+                "sysId": "59dbe22a2b39fe10420bf74df291bf86"&#13;
               }&#13;
             }&#13;
           }&#13;
@@ -90,7 +90,7 @@
             "rightIcon": "chevron-right-fill",&#13;
             "value": {&#13;
               "route": "catalog",&#13;
-              "fields": {&#13;
+           "fields": {&#13;
                 "sysId": "cf719c4d93126e50849830018bba102e"&#13;
               }&#13;
             }&#13;

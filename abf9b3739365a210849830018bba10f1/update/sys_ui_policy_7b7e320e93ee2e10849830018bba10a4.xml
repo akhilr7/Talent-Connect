@@ -21,6 +21,8 @@
 }]]></script_false>
         <script_true><![CDATA[function onCondition() {
 	g_form.setSectionDisplay('vendor_details',true);
+	g_form.setMandatory('vendor_name',true);
+	g_form.setMandatory('vendor_offered_rate_type',true);
 
 }]]></script_true>
         <set_values/>
@@ -31,7 +33,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7b7e320e93ee2e10849830018bba10a4</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_name>vendor details section should appear only when source is vendor</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -39,7 +41,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ui_policy_7b7e320e93ee2e10849830018bba10a4</sys_update_name>
         <sys_updated_by>ParvathiB</sys_updated_by>
-        <sys_updated_on>2025-07-31 04:14:34</sys_updated_on>
+        <sys_updated_on>2025-12-19 20:14:53</sys_updated_on>
         <table>x_1759476_tal_con_job_requirement</table>
         <ui_type>10</ui_type>
         <view/>

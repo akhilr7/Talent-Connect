@@ -10,10 +10,12 @@
         <element label="Available From" mandatory="true" max_length="50" name="available_from" type="glide_date"/>
         <element choice="1" label="Source" max_length="50" name="source" type="choice">
             <choice>
+                <element inactive_on_update="false" label="Vendor" sequence="600" value="ven"/>
                 <element inactive_on_update="false" label="Reference" sequence="300" value="ref"/>
                 <element inactive_on_update="false" label="Email" sequence="100" value="ema"/>
-                <element inactive_on_update="false" label="Careers Page" sequence="400" value="car"/>
                 <element inactive_on_update="false" label="Job portal" sequence="200" value="job"/>
+                <element inactive_on_update="false" label="Bench" sequence="500" value="bench"/>
+                <element inactive_on_update="false" label="Careers Page" sequence="400" value="car"/>
             </choice>
         </element>
         <element choice="1" label="Visa type" max_length="50" name="visa_type" type="choice">
@@ -28,6 +30,10 @@
         </element>
         <element label="Preferred Role" max_length="100" name="preferred_role" type="string"/>
         <element label="First Name" mandatory="true" max_length="50" name="first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Email" max_length="40" name="u_string_3" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Vendor Name" max_length="40" name="u_string_1" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Vendor_Email" max_length="40" name="u_string_4" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Name" max_length="40" name="u_string_2" type="string"/>
         <element label="Total Experience(In years)" max_length="40" name="total_experience_in_years" type="decimal"/>
         <element label="Relevant Exp (in years)" max_length="10" name="relavant_exp_in_years" type="integer"/>
         <element label="Relevant Experience(In years)" max_length="40" name="relevant_experience_in_years" type="decimal"/>

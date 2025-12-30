@@ -42,6 +42,34 @@
             <sys_updated_by>sangeetha01</sys_updated_by>
             <sys_updated_on>2025-05-27 18:01:50</sys_updated_on>
         </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-12-19 20:39:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>23bd55af2bb5fe10251af286f291bf9c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">1b61cc9193392a10849830018bba106e</sys_ui_form>
+            <sys_ui_section caption="Vendor Details" display_value="Vendor Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">dfbd55af2bb5fe10251af286f291bf96</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-12-19 20:39:19</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>ParvathiB</sys_created_by>
+            <sys_created_on>2025-12-19 20:39:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>23bd55af2bb5fe10251af286f291bfad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1759476_tal_con_candidate_details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">1b61cc9193392a10849830018bba106e</sys_ui_form>
+            <sys_ui_section caption="Reference Details" display_value="Reference Details" name="x_1759476_tal_con_candidate_details" sys_domain="global" view="Default view">2fbd55af2bb5fe10251af286f291bf98</sys_ui_section>
+            <sys_updated_by>ParvathiB</sys_updated_by>
+            <sys_updated_on>2025-12-19 20:39:19</sys_updated_on>
+        </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1759476_tal_con_candidate_details</name>
             <roles/>

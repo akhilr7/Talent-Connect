@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>globalSearchDataConfigId</name>
+        <page display_value="Talent Connect App">4e45d89356d22a90bc920ad4781b6268</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 19:19:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>76d4f94b2b863e50251af286f291bf9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_page_property_76d4f94b2b863e50251af286f291bf9a</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 19:19:02</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1759476_tal_con.4e45d89356d22a90bc920ad4781b6268.root.global.globalSearchDataConfigId</unique_name>
+        <value>null</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=76d4f94b2b863e50251af286f291bf9a"/>
+</record_update>
