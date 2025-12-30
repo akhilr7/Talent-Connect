@@ -18,19 +18,19 @@
         <element label="Vendor offered rate per hour(in percentage)" max_length="20" name="vedor_offered_percentage_rate" type="integer"/>
         <element label="Client Name" mandatory="true" max_length="40" name="client_name" type="string"/>
         <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
-        <element label="Net Pay" mandatory="true" max_length="40" name="net_pay" type="string"/>
+        <element label="Net Pay" mandatory="true" max_length="40" name="net_pay" read_only="true" type="string"/>
         <element choice="1" label="Vendor offered rate type" max_length="20" name="vendor_offered_rate_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="In Percentage" sequence="1" value="20"/>
                 <element inactive_on_update="false" label="In Currency" sequence="0" value="10"/>
+                <element inactive_on_update="false" label="In Percentage" sequence="1" value="20"/>
             </choice>
         </element>
         <element label="Position Closed Date" max_length="40" name="position_closed_date" type="glide_date"/>
         <element choice="1" label="Source" max_length="40" name="source" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Email" sequence="200" value="email"/>
                 <element inactive_on_update="false" label="Vendor" sequence="300" value="vendor"/>
                 <element inactive_on_update="false" label="Job Portal" sequence="100" value="job portal"/>
+                <element inactive_on_update="false" label="Email" sequence="200" value="email"/>
             </choice>
         </element>
         <element label="Job Title" max_length="40" name="job_title" type="string"/>
