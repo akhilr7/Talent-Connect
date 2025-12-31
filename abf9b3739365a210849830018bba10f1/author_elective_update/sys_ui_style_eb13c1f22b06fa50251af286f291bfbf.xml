@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_style">
+    <sys_ui_style action="DELETE">
+        <alt/>
+        <element>final_pay</element>
+        <name>x_1759476_tal_con_candidate_job</name>
+        <style>background-color: #F5B427; font-weight: bold; color: #181101;</style>
+        <sys_class_name>sys_ui_style</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-29 21:05:39</sys_created_on>
+        <sys_id>eb13c1f22b06fa50251af286f291bfbf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_1759476_tal_con_candidate_job</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ui_style_eb13c1f22b06fa50251af286f291bfbf</sys_update_name>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-29 21:14:36</sys_updated_on>
+        <themed_style/>
+        <value/>
+    </sys_ui_style>
+    <sys_translated_text action="DELETE" query="documentkey=eb13c1f22b06fa50251af286f291bfbf"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ui_style_eb13c1f22b06fa50251af286f291bfbf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_style"><sys_ui_style action="INSERT_OR_UPDATE"><alt/><element>final_pay</element><name>x_1759476_tal_con_candidate_job</name><style>background-color: #F5B427; font-weight: bold; color: #181101;</style><sys_class_name>sys_ui_style</sys_class_name><sys_created_by>ArthiPriya</sys_created_by><sys_created_on>2025-12-29 21:05:39</sys_created_on><sys_id>eb13c1f22b06fa50251af286f291bfbf</sys_id><sys_mod_count>2</sys_mod_count><sys_name>x_1759476_tal_con_candidate_job</sys_name><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>sys_ui_style_eb13c1f22b06fa50251af286f291bfbf</sys_update_name><sys_updated_by>ArthiPriya</sys_updated_by><sys_updated_on>2025-12-29 21:14:36</sys_updated_on><themed_style/><value/></sys_ui_style><sys_translated_text action="delete_multiple" query="documentkey=eb13c1f22b06fa50251af286f291bfbf"/></record_update>]]></payload>
+        <payload_hash>353397524</payload_hash>
+        <record_name>x_1759476_tal_con_candidate_job</record_name>
+        <reverted_from/>
+        <source>ae037e072b0e3e50251af286f291bf4c</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-30 23:52:22</sys_created_on>
+        <sys_id>666336472b0e3e50251af286f291bfcc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b71ad50210000001</sys_recorded_at>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:52:22</sys_updated_on>
+        <type>Style</type>
+        <update_guid>35b509765f06fa504d222a22d9765485</update_guid>
+        <update_guid_history>35b509765f06fa504d222a22d9765485:353397524,35cf6acfb0ca3e5054c07f95671ce9bc:1023471758,35b509765f06fa504d222a22d9765485:353397524,5c9eee0fbfca3e5078b7af1e181f0d69:-265275616,35b509765f06fa504d222a22d9765485:353397524,403d1a4f604a3e50eda07fc969b9a648:1332361217,35b509765f06fa504d222a22d9765485:353397524,e117de4f330a3e50d0bf37c0ecdfe756:-265275616,35b509765f06fa504d222a22d9765485:353397524,d7c44d369306fa5022f05de86cfef6d1:-1219291488,36a30df2c206fa50230dbeccb3ec93f4:1689121430</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ArthiPriya</sys_created_by>
+        <sys_created_on>2025-12-31 00:02:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_style">sys_ui_style</sys_db_object>
+        <sys_id>007080fc8a77475c80d97af2136cff24</sys_id>
+        <sys_metadata>eb13c1f22b06fa50251af286f291bfbf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1759476_tal_con_candidate_job</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent display_value="Candidate Job">64a1748c9379a210849830018bba1061</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ui_style_eb13c1f22b06fa50251af286f291bfbf</sys_update_name>
+        <sys_update_version display_value="sys_ui_style_eb13c1f22b06fa50251af286f291bfbf">666336472b0e3e50251af286f291bfcc</sys_update_version>
+        <sys_updated_by>ArthiPriya</sys_updated_by>
+        <sys_updated_on>2025-12-31 00:02:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

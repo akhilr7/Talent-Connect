@@ -31,8 +31,8 @@
         <role_conditions/>
         <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
 	
-//Declaring variable maxsize to hold the maximum size in bytes//
-    var maxsize = 30000;
+//Declaring variable maxsize to hold the maximum size in bytes which is 10 MB//
+    var maxsize = 10*1024*1024;
   //comparing with size bytes field in attachment table  //
     if (current.size_bytes > maxsize) {
         gs.addErrorMessage('File size is greater than 10MB');
@@ -50,7 +50,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fd0bf6522ba9fa50420bf74df291bf2c</sys_id>
-        <sys_mod_count>24</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name>Resume Field Attachment Size Restriction</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -58,7 +58,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_fd0bf6522ba9fa50420bf74df291bf2c</sys_update_name>
         <sys_updated_by>ArthiPriya</sys_updated_by>
-        <sys_updated_on>2025-12-29 21:55:15</sys_updated_on>
+        <sys_updated_on>2025-12-30 23:58:18</sys_updated_on>
         <template/>
         <when>after</when>
     </sys_script>
