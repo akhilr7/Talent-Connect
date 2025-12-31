@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"sysapproval_approver","columnPreferenceKey":"","fixedQuery":"source_table=x_1759476_tal_con_candidate_job^stateINnot requested,requested,approved,rejected,cancelled,not_required^approver=dc883b8b3bbee2506e40ad9c73e45afd^ORapprover=c1eb0eed3b766e106e40ad9c73e45ab2^ORapprover=765b86ed3b766e106e40ad9c73e45a87^ORapprover=e25216e9fbb2ee10bebdf59f5eefdc9e","followFilters":true,"listTitle":"Approval records","columns":"state,approver,comments,sysapproval,sys_created_on,source_table","maxColumns":8,"query":"active=true","groupByField":null,"hideViewAll":true,"hideHighlightedValues":false,"showBorder":false,"bare":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"nrlLandmark":true,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":false,"hideDotwalk":false,"hideColumnReorder":false,"hideRowSelector":false,"hideColumnGrouping":false,"hideColumnResizing":false,"hideColumnFiltering":false,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":false,"isDashboard":true,"limit":400,"id":"hideTitle","value":false,"noDebounce":true,"propLabel":"Hide title","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false}}</component_props>
+        <h>21</h>
+        <name>Approval Records</name>
+        <stored_component display_value="Approval Records">fa4597e03b3722106e40ad9c73e45a01</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-02 11:35:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>779517643b3722106e40ad9c73e45ab1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Approval Records</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_779517643b3722106e40ad9c73e45ab1</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-17 10:56:23</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>35</y>
+    </par_dashboard_widget>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_widget_779517643b3722106e40ad9c73e45ab1</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas>
+        <component display_value="List - Simple">2b1c080881e05dc63b917044290b233f</component>
+        <component_props>{"table":"sysapproval_approver","columnPreferenceKey":"","fixedQuery":"source_table=x_1759476_tal_con_candidate_job^stateINnot requested,requested,approved,rejected,cancelled,not_required^approver=dc883b8b3bbee2506e40ad9c73e45afd^ORapprover=c1eb0eed3b766e106e40ad9c73e45ab2^ORapprover=765b86ed3b766e106e40ad9c73e45a87^ORapprover=e25216e9fbb2ee10bebdf59f5eefdc9e","followFilters":true,"listTitle":"Approval records","columns":"state,approver,comments,sysapproval,sys_created_on,source_table","maxColumns":8,"query":"active=true","groupByField":null,"hideViewAll":true,"hideHighlightedValues":false,"showBorder":false,"bare":false,"highlightedValueConfigId":"","hideHighlightContent":false,"highlightContent":{"patterns":[],"color":""},"hideLinks":false,"nrlLandmark":true,"wordWrap":false,"overrideWordWrapUserPref":false,"maxCharLimit":4000,"hideEmptyStateImage":false,"hidePersonalization":false,"hideDotwalk":false,"hideColumnReorder":false,"hideRowSelector":false,"hideColumnGrouping":false,"hideColumnResizing":false,"hideColumnFiltering":false,"hideColumnSorting":false,"hideHeader":false,"hideTitle":false,"hideTitleRowCount":false,"hideLastRefreshedText":false,"hideRefreshButton":false,"hideInlineEditing":false,"isDashboard":true,"limit":400,"id":"hideTitle","value":false,"noDebounce":true,"propLabel":"Hide title","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false}}</component_props>
+        <h>21</h>
+        <name>Approval Records</name>
+        <stored_component display_value="Approval Records">fa4597e03b3722106e40ad9c73e45a01</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-02 11:35:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>779517643b3722106e40ad9c73e45ab1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Approval Records</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_779517643b3722106e40ad9c73e45ab1</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-17 10:56:23</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>35</y>
+    </par_dashboard_widget>
+</record_update>]]></payload>
+        <payload_hash>1511550839</payload_hash>
+        <record_name>Approval Records</record_name>
+        <reverted_from/>
+        <source>2b636f472b4e3690420bf74df291bff2</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-12-31 03:22:43</sys_created_on>
+        <sys_id>b7836b872b4e3690420bf74df291bff1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b726de3b70000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:22:43</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>73836b873b4e3690ef2fab73044116f1</update_guid>
+        <update_guid_history>73836b873b4e3690ef2fab73044116f1:0,0672efc3a74e3690ef1fe5e94a7a6a4d:0,b9b9ea47a2ca3e507c2cc0ee73ee375e:0,39d62e8f4f8a3e50e1f1d44aae0c9062:-1851157583,cf3022872c8a3e50193afa4470783e9b:0,958e1603b98a3e5034d55f81bda196e6:-1851157583,c9cbd68b124a3e504e8a4af71e3e58e6:0,3b6a96473b4a3e500a02e74613241ab8:-1851157583,5df91ac3404a3e504445bc4899b5ad23:0,bcd61ecb140a3e50c3a6a31ecf518f2b:-1851157583,492501320a793e10c66076f938dc1a43:749003325,58dc2ab9bd483210f79fc0d9596bca2d:0,e83feaa3febfa610322fb6ce5b59016b:456789296,2ade6e63a7bfa610ebe4aa0451d6c2de:0,a24ad557c5f7661095546900492737f3:456789296,ca3eeaaa767ba21000f39a29977f9722:-1556063196,b4a59695fe77e21011bf88079a7740d3:772289605,60143d11fa7b621068a22ec8a75d4867:0,17d33511697b62105f3b51d704b7b578:439575996,42cc89491d7f6210e6be90f2f9755d1e:-1623557712,9d4c0d49ff7f62104acb0d747e4369e6:1878775355,650cc9096f7f621092b240da99c8f332:2074415115,ba3c17ac4a37221009da34e092a29ee4:-23628506,b2ab1be8bb37221020f6ed08050f94b6:-1947661413,739517646f372210569e74a51ae687b4:-1313062187</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Approval Records">decae7c32b8e3690420bf74df291bfd7</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-12-31 03:54:17</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>0e954098a0d542fc817b0f7dd31aa710</sys_id>
+        <sys_metadata>779517643b3722106e40ad9c73e45ab1</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Approval Records</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_779517643b3722106e40ad9c73e45ab1</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_779517643b3722106e40ad9c73e45ab1">b7836b872b4e3690420bf74df291bff1</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:54:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

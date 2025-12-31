@@ -6,24 +6,24 @@
         <element label="Client's feedback" max_length="4000" name="client_s_feedback_input" type="journal_input"/>
         <element choice="3" default="draft" label="State" max_length="50" name="state" type="choice">
             <choice>
-                <element inactive_on_update="false" label="InProgress (Interview in Progress)" sequence="800" value="inprogress"/>
-                <element inactive_on_update="false" label="Awaiting Client Response" sequence="600" value="awaiting_client_response"/>
-                <element inactive_on_update="false" label="Rejected" sequence="400" value="rejected"/>
-                <element inactive_on_update="false" label="Awaiting Approval" sequence="200" value="awaiting_approval"/>
                 <element inactive_on_update="false" label="Shortlisted" sequence="700" value="shortlisted"/>
                 <element inactive_on_update="false" label="Submitted" sequence="500" value="submitted"/>
                 <element inactive_on_update="false" label="Approved" sequence="300" value="approved"/>
                 <element inactive_on_update="false" label="Draft" sequence="100" value="draft"/>
                 <element inactive_on_update="false" label="Selected" sequence="900" value="selected"/>
+                <element inactive_on_update="false" label="Awaiting Client Response" sequence="600" value="awaiting_client_response"/>
+                <element inactive_on_update="false" label="Rejected" sequence="400" value="rejected"/>
+                <element inactive_on_update="false" label="Awaiting Approval" sequence="200" value="awaiting_approval"/>
+                <element inactive_on_update="false" label="InProgress (Interview in Progress)" sequence="800" value="inprogress"/>
             </choice>
         </element>
         <element label="Comment" max_length="4000" name="comment" type="journal_input"/>
         <element label="Job ID" mandatory="true" max_length="32" name="job_id" reference="x_1759476_tal_con_job_requirement" type="reference"/>
         <element attributes="edge_encryption_enabled=true" choice="1" label="Candidate Status" max_length="40" name="candidate_status" type="string">
             <choice>
-                <element inactive_on_update="false" label="Shortlisted" sequence="1" value="shortlisted"/>
                 <element inactive_on_update="false" label="Selected" sequence="0" value="selected"/>
                 <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Shortlisted" sequence="1" value="shortlisted"/>
             </choice>
         </element>
         <element label="Final Pay" max_length="40" name="final_pay" read_only="true" type="string"/>
