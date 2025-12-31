@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
     <sys_script action="INSERT_OR_UPDATE">
-        <abort_action>true</abort_action>
+        <abort_action>false</abort_action>
         <access>package_private</access>
         <action_delete>false</action_delete>
         <action_insert>true</action_insert>
         <action_query>false</action_query>
-        <action_update>true</action_update>
-        <active>false</active>
-        <add_message>true</add_message>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
         <advanced>true</advanced>
         <change_fields>false</change_fields>
         <client_callable>false</client_callable>
@@ -15,13 +15,12 @@
         <condition/>
         <description/>
         <execute_function>false</execute_function>
-        <filter_condition table="sys_attachment">size_bytes&gt;30000^table_name=x_1759476_tal_con_candidate_details^EQ<item endquery="false" field="size_bytes" goto="false" newquery="false" operator="&gt;" or="false" value="30000"/>
-            <item endquery="false" field="table_name" goto="false" newquery="false" operator="=" or="false" value="x_1759476_tal_con_candidate_details"/>
+        <filter_condition table="sys_attachment">table_name=ZZ_YYx_1759476_tal_con_candidate_details^EQ<item endquery="false" field="table_name" goto="false" newquery="false" operator="=" or="false" value="ZZ_YYx_1759476_tal_con_candidate_details"/>
             <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </filter_condition>
         <is_rest>false</is_rest>
         <message><![CDATA[<p>File size is Big</p>]]></message>
-        <name>Attachment size - No code</name>
+        <name>Resume Field Attachment Size Restriction</name>
         <order>100</order>
         <priority>100</priority>
         <rest_method/>
@@ -30,9 +29,19 @@
         <rest_service_text/>
         <rest_variables/>
         <role_conditions/>
-        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+	
+//Declaring variable maxsize to hold the maximum size in bytes which is 10 MB//
+    var maxsize = 10*1024*1024;
+  //comparing with size bytes field in attachment table  //
+    if (current.size_bytes > maxsize) {
+        gs.addErrorMessage('File size is greater than 10MB');
+        current.deleteRecord();
+		current.setAbortAction(true);
+            return;
+    }
 
-	// Add your code here
+
 
 })(current, previous);]]></script>
         <sys_class_name>sys_script</sys_class_name>
@@ -41,15 +50,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fd0bf6522ba9fa50420bf74df291bf2c</sys_id>
-        <sys_mod_count>4</sys_mod_count>
-        <sys_name>Attachment size - No code</sys_name>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Resume Field Attachment Size Restriction</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
         <sys_policy/>
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_script_fd0bf6522ba9fa50420bf74df291bf2c</sys_update_name>
         <sys_updated_by>ArthiPriya</sys_updated_by>
-        <sys_updated_on>2025-12-04 18:34:40</sys_updated_on>
+        <sys_updated_on>2025-12-30 23:58:18</sys_updated_on>
         <template/>
         <when>after</when>
     </sys_script>
