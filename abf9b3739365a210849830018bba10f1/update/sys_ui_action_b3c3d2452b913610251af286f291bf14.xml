@@ -33,7 +33,7 @@
         <onclick>reset_form_fields()</onclick>
         <order>100</order>
         <script><![CDATA[function reset_form_fields() {
-   var confirmReset = confirm("Are you sure you want to clear all fields on this form?");
+   var confirmReset = confirm("Are you sure you want to clear all fields on this form?\nPlease click CANCEL if asked for SITE RELOAD");
    if (confirmReset) {
         var fields = g_form.getEditableFields();
         for (var i = 0; i < fields.length; i++) {
@@ -57,7 +57,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>b3c3d2452b913610251af286f291bf14</sys_id>
-        <sys_mod_count>58</sys_mod_count>
+        <sys_mod_count>59</sys_mod_count>
         <sys_name>Reset Form</sys_name>
         <sys_overrides/>
         <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
@@ -65,7 +65,7 @@
         <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
         <sys_update_name>sys_ui_action_b3c3d2452b913610251af286f291bf14</sys_update_name>
         <sys_updated_by>AkhilR</sys_updated_by>
-        <sys_updated_on>2025-12-08 16:38:16</sys_updated_on>
+        <sys_updated_on>2025-12-31 14:58:33</sys_updated_on>
         <table>x_1759476_tal_con_candidate_details</table>
         <ui11_compatible>false</ui11_compatible>
         <ui16_compatible>false</ui16_compatible>
