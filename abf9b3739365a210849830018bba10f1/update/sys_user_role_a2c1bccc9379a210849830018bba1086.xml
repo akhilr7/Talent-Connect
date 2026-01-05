@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>LSHSY19Tw5VomAbRKngF87mGgnpKfU13CWK21IlloMY=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1759476_tal_con.candidate_job_user</name>

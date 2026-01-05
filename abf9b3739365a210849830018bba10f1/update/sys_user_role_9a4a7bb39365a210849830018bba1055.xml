@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>30I30XLosi0SZ+uTvCuSbjPgARbsCRALU5l9+5vp9mo=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1759476_tal_con.opportunity viewer</name>

@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>C9aWdlQ+/0QN0kwwCp/cb+94C3PKFPX/OmwQmqS6KJ0=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1759476_tal_con.admin</name>
