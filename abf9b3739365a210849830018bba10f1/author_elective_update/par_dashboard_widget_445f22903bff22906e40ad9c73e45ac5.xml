@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"selectedElements":[],"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":false,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":false,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":true,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":null,"showChangePercentage":null,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":null,"showSparkline":false,"showMetricLabel":null,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":false,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":null,"useCurrentDateForEnd":false,"period":null,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"filterConfigurations":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Details","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_details","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","dataCategories":["trend","group","simple"]}],"componentId":"a78ir5oc","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","colorConfig":{"type":"default"},"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZaR1YwWVdsc2N6RTNOVFkzTWpRek9EVTFOamc9MTc1NjcyNDM4OTk5MA==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"trendBy":null,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","groupByField":"visa_type","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false,"disableRanges":false}],"yAxisTitle":"Candidate Count","xAxisTitle":"Visa Type","headerTitle":"VISA based candidates","id":"drilldownLabel","value":false,"noDebounce":true,"propLabel":"Drill down label","metaForCollated":{"isFromScriptedPolicy":true,"isExternalProp":false,"isOverridingPreset":null},"chartInteractionAction":"goToData","chartInteractionEnabled":false,"drilldownLabel":false}</component_props>
+        <h>18</h>
+        <name>Candidates on Visa Type</name>
+        <stored_component display_value="Candidates on Visa Type">cae50adc3bfb22906e40ad9c73e45afd</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-01 14:09:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>445f22903bff22906e40ad9c73e45ac5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Candidates on Visa Type</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_445f22903bff22906e40ad9c73e45ac5</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-09-08 13:51:25</sys_updated_on>
+        <visualization/>
+        <w>25</w>
+        <widget_props/>
+        <x>23</x>
+        <y>0</y>
+    </par_dashboard_widget>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_widget_445f22903bff22906e40ad9c73e45ac5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"selectedElements":[],"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":false,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":false,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":true,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":null,"showChangePercentage":null,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":null,"showSparkline":false,"showMetricLabel":null,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":false,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":null,"useCurrentDateForEnd":false,"period":null,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"filterConfigurations":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Details","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_details","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","dataCategories":["trend","group","simple"]}],"componentId":"a78ir5oc","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","colorConfig":{"type":"default"},"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZaR1YwWVdsc2N6RTNOVFkzTWpRek9EVTFOamc9MTc1NjcyNDM4OTk5MA==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"trendBy":null,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3NTY3MjQzODU1Njg=","groupByField":"visa_type","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false,"disableRanges":false}],"yAxisTitle":"Candidate Count","xAxisTitle":"Visa Type","headerTitle":"VISA based candidates","id":"drilldownLabel","value":false,"noDebounce":true,"propLabel":"Drill down label","metaForCollated":{"isFromScriptedPolicy":true,"isExternalProp":false,"isOverridingPreset":null},"chartInteractionAction":"goToData","chartInteractionEnabled":false,"drilldownLabel":false}</component_props>
+        <h>18</h>
+        <name>Candidates on Visa Type</name>
+        <stored_component display_value="Candidates on Visa Type">cae50adc3bfb22906e40ad9c73e45afd</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-01 14:09:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>445f22903bff22906e40ad9c73e45ac5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Candidates on Visa Type</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_445f22903bff22906e40ad9c73e45ac5</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-09-08 13:51:25</sys_updated_on>
+        <visualization/>
+        <w>25</w>
+        <widget_props/>
+        <x>23</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>]]></payload>
+        <payload_hash>-2118308458</payload_hash>
+        <record_name>Candidates on Visa Type</record_name>
+        <reverted_from/>
+        <source>b29922472bca3e50251af286f291bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 23:09:59</sys_created_on>
+        <sys_id>b9b9ea472bca3e50251af286f291bf5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b7186819d0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:09:59</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>75b9ea4733ca3e504a730e87d68c055c</update_guid>
+        <update_guid_history>75b9ea4733ca3e504a730e87d68c055c:0,b5d62e8feb8a3e50de6038a99985da51:-1337947006,8b3022873b8a3e50f1de8ac5bd6db999:0,1d8e1603cc8a3e500da2309075eab7e1:-1337947006,85cbd68b324a3e50a966791316b6cce4:0,3f6a9647fa4a3e501a7147725c374eb3:-1337947006,19f91ac3ce4a3e50102a954a8711a321:0,b8d61ecb950a3e5094e85d3969610b1a:-1337947006,d0dc2ab9bf48321005176d1f0d87572b:0,503feaa3e6bfa610b0327962b51b2a67:-1337947006,a2de6e63a9bfa610e094708488e22fdc:0,e64ad557bdf7661052b7de9da036bdee:-1337947006,423eeaaa7d7ba2104b10bec48e9f9f1f:-1141655282,72e66ad992b7e210b063a69f5c23b4fe:705203591,5e3366d5aab7e210d0ab7351e0084df2:-227499874,9452e65598b7e210c92140dd29da0d64:-1075169320,d8143d113c7b6210a8ec9f4304e81a64:0,53d335112c7b6210e6c633079c90946f:-1011066256,0dfd4dc9f17f62104b749ebaa3adcbd6:-1708498180,885f22905eff2290c9c4440dac3de5c6:-1979633727</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Candidates on Visa Type">f99a52fd2b16ba10420bf74df291bfa2</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-08 11:07:11</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>1b843bd6cde849278b3571b4a86049e1</sys_id>
+        <sys_metadata>445f22903bff22906e40ad9c73e45ac5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Candidates on Visa Type</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_445f22903bff22906e40ad9c73e45ac5</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_445f22903bff22906e40ad9c73e45ac5">b9b9ea472bca3e50251af286f291bf5c</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-08 11:07:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

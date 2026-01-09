@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="DELETE">
+        <background_color/>
+        <cache_expiration_time>0</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="Parvathi B">c1eb0eed3b766e106e40ad9c73e45ab2</created_by_user>
+        <created_on>2025-10-16 01:17:26</created_on>
+        <dashboard display_value="Candidate">3b0ea7222ba8fe10251af286f291bfd7</dashboard>
+        <edit_locked/>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_updated_on>2025-10-16 01:17:26</last_updated_on>
+        <po_project_id_list/>
+        <refresh_information>false</refresh_information>
+        <refresh_interval/>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-10-16 01:17:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b70ea7222ba8fe10251af286f291bfdf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_b70ea7222ba8fe10251af286f291bfdf</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-10-16 01:17:26</sys_updated_on>
+        <updated_by_user display_value="Parvathi B">c1eb0eed3b766e106e40ad9c73e45ab2</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+    </par_dashboard_user_metadata>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_user_metadata_b70ea7222ba8fe10251af286f291bfdf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="INSERT_OR_UPDATE">
+        <background_color/>
+        <cache_expiration_time>0</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="Parvathi B">c1eb0eed3b766e106e40ad9c73e45ab2</created_by_user>
+        <created_on>2025-10-16 01:17:26</created_on>
+        <dashboard display_value="Candidate">3b0ea7222ba8fe10251af286f291bfd7</dashboard>
+        <edit_locked/>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_updated_on>2025-10-16 01:17:26</last_updated_on>
+        <po_project_id_list/>
+        <refresh_information>false</refresh_information>
+        <refresh_interval/>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-10-16 01:17:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b70ea7222ba8fe10251af286f291bfdf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_b70ea7222ba8fe10251af286f291bfdf</sys_update_name>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-10-16 01:17:26</sys_updated_on>
+        <updated_by_user display_value="Parvathi B">c1eb0eed3b766e106e40ad9c73e45ab2</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+    </par_dashboard_user_metadata>
+</record_update>]]></payload>
+        <payload_hash>-1048869803</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>2b636f472b4e3690420bf74df291bff2</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-12-31 03:22:42</sys_created_on>
+        <sys_id>33836b872b4e3690420bf74df291bfc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b726de29e0000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:22:42</sys_updated_on>
+        <type>PAR Dashboard User Metadata</type>
+        <update_guid>fb836b87124e3690e7489aabe6e3a7c4</update_guid>
+        <update_guid_history>fb836b87124e3690e7489aabe6e3a7c4:0,0d122743c34e36901593c61f2d7f1b60:-121947782,21b9ea4774ca3e500b4e91ddb162b339:0,85e6e2cf9c8a3e5011058bd990bbf8cc:-121947782,3e302287e88a3e50f663a6956c3ca882:0,7c9eda03338a3e509b9c7ee9faddfd8c:-121947782,c5cbd68be54a3e506245a9bb194761cd:0,ab7a5e47574a3e5057b751e70fda055b:-121947782,ddf9d6c3334a3e50871608ff90d8c0f0:0,10e6d20fa30a3e50d0cdd4edbf7d4fd8:-596488210,736f906264bdbe1064e38107784ab07a:-1587083053,8b20341545717a1062440b36dcaf9393:0,48bfa8519f717a10bfff2aef315df678:-121947782,ff0eeb2202a8fe1019ec6bf3376c0a7f:1843877109</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">1863a74a2b1a3e10420bf74df291bf5a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2026-01-09 11:03:41</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_user_metadata">par_dashboard_user_metadata</sys_db_object>
+        <sys_id>304173c77cf24c978c0456b0ec32b4e1</sys_id>
+        <sys_metadata>b70ea7222ba8fe10251af286f291bfdf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_user_metadata_b70ea7222ba8fe10251af286f291bfdf</sys_update_name>
+        <sys_update_version display_value="par_dashboard_user_metadata_b70ea7222ba8fe10251af286f291bfdf">33836b872b4e3690420bf74df291bfc5</sys_update_version>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2026-01-09 11:03:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

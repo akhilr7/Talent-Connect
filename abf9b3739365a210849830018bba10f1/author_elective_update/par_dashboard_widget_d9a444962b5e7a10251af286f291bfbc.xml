@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">34b3a38a2b1a3e10420bf74df291bf04</canvas>
+        <component display_value="Heatmap">d1f6c60ce95607ea1ef236430d5fdec9</component>
+        <component_props>{"showZero":true,"showDataLabels":true,"showLegend":true,"legendPosition":"bottom","newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"filterConfigurations":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Details","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_details","filterQuery":"source=bench","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","dataCategories":["trend","group","simple"]}],"componentId":"d6fy2x3i","filterPerMetric":[],"sortBy":"value","colorConfig":{"type":"default"},"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZaR1YwWVdsc2N6RTNOamMzTnprNU1EUTNOREE9MTc2Nzc3OTkwOTgwMw==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","groupByField":"source","isRange":false,"isChoice":true,"isPaBucket":false}],"categoryIndex":0,"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false},{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","groupByField":"preferred_role","isRange":false,"isChoice":false,"isPaBucket":false}],"categoryIndex":1,"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"headerTitle":"Role based candidates on Bench","id":"headerTitle","value":"Role based candidates on Bench","noDebounce":true,"propLabel":"Chart title","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false,"isOverridingPreset":null}}</component_props>
+        <h>18</h>
+        <name>Role based candidates on Bench</name>
+        <stored_component display_value="Role based candidates on Bench">a723c9a92b52b610251af286f291bfc5</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 13:29:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d9a444962b5e7a10251af286f291bfbc</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Role based candidates on Bench</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_d9a444962b5e7a10251af286f291bfbc</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:13:17</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>57</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_widget_d9a444962b5e7a10251af286f291bfbc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">34b3a38a2b1a3e10420bf74df291bf04</canvas><component display_value="Heatmap">d1f6c60ce95607ea1ef236430d5fdec9</component><component_props>{"showZero":true,"showDataLabels":true,"showLegend":true,"legendPosition":"bottom","newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"filterConfigurations":[],"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Details","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_details","filterQuery":"source=bench","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","dataCategories":["trend","group","simple"]}],"componentId":"d6fy2x3i","filterPerMetric":[],"sortBy":"value","colorConfig":{"type":"default"},"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZaR1YwWVdsc2N6RTNOamMzTnprNU1EUTNOREE9MTc2Nzc3OTkwOTgwMw==","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","groupByField":"source","isRange":false,"isChoice":true,"isPaBucket":false}],"categoryIndex":0,"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false},{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfZGV0YWlsczE3Njc3Nzk5MDQ3NDA=","groupByField":"preferred_role","isRange":false,"isChoice":false,"isPaBucket":false}],"categoryIndex":1,"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"headerTitle":"Role based candidates on Bench","id":"headerTitle","value":"Role based candidates on Bench","noDebounce":true,"propLabel":"Chart title","metaForCollated":{"isFromScriptedPolicy":false,"isExternalProp":false,"isOverridingPreset":null}}</component_props><h>18</h><name>Role based candidates on Bench</name><stored_component display_value="Role based candidates on Bench">a723c9a92b52b610251af286f291bfc5</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>AkhilR</sys_created_by><sys_created_on>2026-01-09 13:29:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d9a444962b5e7a10251af286f291bfbc</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Role based candidates on Bench</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>par_dashboard_widget_d9a444962b5e7a10251af286f291bfbc</sys_update_name><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2026-01-09 14:13:17</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>57</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-488867223</payload_hash>
+        <record_name>Role based candidates on Bench</record_name>
+        <reverted_from/>
+        <source>9a5aa3032b8e3690420bf74df291bf93</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 14:13:17</sys_created_on>
+        <sys_id>edce08162b9e7a10251af286f291bff8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba31abf040000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:13:17</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>e9ce08167e9e7a1017c5866c6c6c62f7</update_guid>
+        <update_guid_history>e9ce08167e9e7a1017c5866c6c6c62f7:-488867223,ab39c81e2f5e7a102d2febe0c15af168:861150781,d9a44496b75e7a1098406cde4620b9c2:-1800031485</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Role based candidates on Bench">c533dc9a2b9e7a10251af286f291bfa6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 14:32:38</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>36da1eb2e21a4a40932b7670a2576090</sys_id>
+        <sys_metadata>d9a444962b5e7a10251af286f291bfbc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Role based candidates on Bench</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_d9a444962b5e7a10251af286f291bfbc</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_d9a444962b5e7a10251af286f291bfbc">edce08162b9e7a10251af286f291bff8</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 14:32:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

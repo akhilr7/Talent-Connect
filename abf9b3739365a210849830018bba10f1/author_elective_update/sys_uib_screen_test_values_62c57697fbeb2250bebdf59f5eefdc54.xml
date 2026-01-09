@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="DELETE">
+        <macroponent_config>{
+    "sysId": "",
+    "tabSysId": null,
+    "filter": null,
+    "edit": null,
+    "element": null,
+    "e7defb6dc340521020677602b4013173": {
+        "dashboardSysId": "null",
+        "experienceId": "4e45d89356d22a90bc920ad4781b6268",
+        "filterId": null
+    }
+}</macroponent_config>
+        <screen display_value="Default">62c57697fbeb2250bebdf59f5eefdc43</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 12:04:14</sys_created_on>
+        <sys_id>62c57697fbeb2250bebdf59f5eefdc54</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_62c57697fbeb2250bebdf59f5eefdc54</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 15:48:18</sys_updated_on>
+    </sys_uib_screen_test_values>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_uib_screen_test_values_62c57697fbeb2250bebdf59f5eefdc54</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent_config>{
+    "sysId": "",
+    "tabSysId": null,
+    "filter": null,
+    "edit": null,
+    "element": null,
+    "e7defb6dc340521020677602b4013173": {
+        "dashboardSysId": "null",
+        "experienceId": "4e45d89356d22a90bc920ad4781b6268",
+        "filterId": null
+    }
+}</macroponent_config>
+        <screen display_value="Default">62c57697fbeb2250bebdf59f5eefdc43</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 12:04:14</sys_created_on>
+        <sys_id>62c57697fbeb2250bebdf59f5eefdc54</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_62c57697fbeb2250bebdf59f5eefdc54</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 15:48:18</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>]]></payload>
+        <payload_hash>-1983533276</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>b29922472bca3e50251af286f291bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 23:10:14</sys_created_on>
+        <sys_id>a5c9a2872bca3e50251af286f291bf00</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b7186bcf00000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:10:14</sys_updated_on>
+        <type>UIB Screen Test Values</type>
+        <update_guid>61c9a2878eca3e508ff458757ed25000</update_guid>
+        <update_guid_history>61c9a2878eca3e508ff458757ed25000:0,13e62acf6b8a3e509e3070357b572995:916010115,1e40a687ca8a3e5085d35d1da980dbff:0,6b9e1243ca8a3e50bafeb5b6a65cf1d3:916010115,e0db9e8b074a3e504d75d35e327b94ad:0,b98a9287074a3e50fb856b66bec552cf:916010115,110a9ec3764a3e50e1e2cd9ded5254d8:0,9fe65a0f7f0a3e50b45da129897e63ce:916010115,91dc6ab9cf483210922b51513261e48c:0,3c3feaa309bfa6103e7223893704a8f0:916010115,e7deee6303bfa6108bc5e65866eed720:0,474a1957a6f7661050f7f9fb50a8d1a3:916010115,b8147d11787b62101ba48c508e9c8e2e:0,f2d66d51c03b6210ab91854f7a615fc1:-573000136,20196fd71faf22502dd5623462a83291:478772566,1398a7d7deaf22506f282a76da061609:-1532022114,2ac5769751eb225099a1d0d916c70e55:314937465</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 10:39:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_uib_screen_test_values">sys_uib_screen_test_values</sys_db_object>
+        <sys_id>1bbdd17f84e34f81a3d4a9a424b9f991</sys_id>
+        <sys_metadata>62c57697fbeb2250bebdf59f5eefdc54</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_uib_screen_test_values_62c57697fbeb2250bebdf59f5eefdc54</sys_update_name>
+        <sys_update_version display_value="sys_uib_screen_test_values_62c57697fbeb2250bebdf59f5eefdc54">a5c9a2872bca3e50251af286f291bf00</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 10:39:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

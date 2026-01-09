@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="DELETE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 01:36:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>923d926b931a2210849830018bba1074</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1e3d16af93d62210849830018bba10c0</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_permission_923d926b931a2210849830018bba1074</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-29 01:36:55</sys_updated_on>
+        <user display_value="">f35cfd7e93552210849830018bba1068</user>
+    </par_dashboard_permission>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_permission_923d926b931a2210849830018bba1074</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 01:36:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>923d926b931a2210849830018bba1074</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1e3d16af93d62210849830018bba10c0</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_permission_923d926b931a2210849830018bba1074</sys_update_name>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2025-06-29 01:36:55</sys_updated_on>
+        <user display_value="">f35cfd7e93552210849830018bba1068</user>
+    </par_dashboard_permission>
+</record_update>]]></payload>
+        <payload_hash>-2130633247</payload_hash>
+        <record_name>1e3d16af93d62210849830018bba10c0</record_name>
+        <reverted_from/>
+        <source>b29922472bca3e50251af286f291bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 23:09:58</sys_created_on>
+        <sys_id>21b9ea472bca3e50251af286f291bf17</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b71867f7a0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:09:58</sys_updated_on>
+        <type>PAR Dashboard Permission</type>
+        <update_guid>e9b9ea4719ca3e50d69d2bb4d74bc816</update_guid>
+        <update_guid_history>e9b9ea4719ca3e50d69d2bb4d74bc816:0,4127e24321ca3e501030c614da298e31:0,be3022876a8a3e505d765428fc50f56c:0,a2ee16c36e8a3e5085c339780c1bfedc:0,30cbd68b664a3e509267f8bb3c1750ab:0,ffba120ba84a3e503c0b7390af3542a7:0,ddf9d6c3044a3e50958bc0324bf5f4da:0,663712cf4a0a3e5002d36e38f650418b:0,1cdc2ab9f1483210ddf4e23dd0a37918:0,923f6ea32bbfa6108b739ad72681196f:0,22de6e63d8bfa610f9709977381553ca:0,104f72c6129f2610b0aa5dbf59e779c1:0,1c2d76cefa5f261056fbea6bd2fdd0d4:-1477249737,6f49208fe1b26650b250c9ee0056c439:-98200671</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">06836f4a2b1a3e10420bf74df291bf69</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2026-01-09 11:04:21</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_permission">par_dashboard_permission</sys_db_object>
+        <sys_id>0c2a4af4473f4c94938f88fb31cecc10</sys_id>
+        <sys_metadata>923d926b931a2210849830018bba1074</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1e3d16af93d62210849830018bba10c0</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_permission_923d926b931a2210849830018bba1074</sys_update_name>
+        <sys_update_version display_value="par_dashboard_permission_923d926b931a2210849830018bba1074">21b9ea472bca3e50251af286f291bf17</sys_update_version>
+        <sys_updated_by>parvathi03</sys_updated_by>
+        <sys_updated_on>2026-01-09 11:04:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
