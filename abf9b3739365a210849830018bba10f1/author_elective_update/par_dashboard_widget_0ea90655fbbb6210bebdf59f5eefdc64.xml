@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas>
+        <component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component>
+        <component_props>{"filterConfigurations":[],"selectedElements":[],"showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":false,"registerPosition":"right","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":true,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":true,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"componentId":"a6v77uvc","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","showTotalValue":true,"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Job","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_job","filterQuery":"","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":true,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZhbTlpTVRjMU5qUTNOamc0TmpZeU9BPT0xNzU2NDc2ODg4OTQx","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"headerTitle":"Mapped Candidate Stat","id":"dataPassthrough","value":null,"noDebounce":true,"propLabel":"Data","metaForCollated":{"isFromScriptedPolicy":true,"isExternalProp":false,"isOverridingPreset":null}}</component_props>
+        <h>17</h>
+        <name>Mapped Candidate Stats</name>
+        <stored_component display_value="Mapped Candidate Stats">7215d793fb6f2250bebdf59f5eefdc99</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-09-04 13:59:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0ea90655fbbb6210bebdf59f5eefdc64</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Mapped Candidate Stats</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_widget_0ea90655fbbb6210bebdf59f5eefdc64</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:54:17</sys_updated_on>
+        <visualization/>
+        <w>19</w>
+        <widget_props/>
+        <x>29</x>
+        <y>18</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_widget_0ea90655fbbb6210bebdf59f5eefdc64</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">2286d797fb6f2250bebdf59f5eefdcd6</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"filterConfigurations":[],"selectedElements":[],"showDataLabels":false,"dataLabelsType":"both","truncationType":"end","showRegister":false,"registerPosition":"right","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":true,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":true,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"componentId":"a6v77uvc","filterPerMetric":[],"sortBy":"value","configVersion":"23.0.0-ci-SNAPSHOT","showTotalValue":true,"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Candidate Job","sourceType":"table","tableOrViewName":"x_1759476_tal_con_candidate_job","filterQuery":"","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":true,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzE3NTk0NzZfdGFsX2Nvbl9jYW5kaWRhdGVfam9iMTc1NjQ3Njg4NjYyOA==","id":"ZEdGaWJHVjRYekUzTlRrME56WmZkR0ZzWDJOdmJsOWpZVzVrYVdSaGRHVmZhbTlpTVRjMU5qUTNOamc0TmpZeU9BPT0xNzU2NDc2ODg4OTQx","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}],"headerTitle":"Mapped Candidate Stat","id":"dataPassthrough","value":null,"noDebounce":true,"propLabel":"Data","metaForCollated":{"isFromScriptedPolicy":true,"isExternalProp":false,"isOverridingPreset":null}}</component_props><h>17</h><name>Mapped Candidate Stats</name><stored_component display_value="Mapped Candidate Stats">7215d793fb6f2250bebdf59f5eefdc99</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>AkhilR</sys_created_by><sys_created_on>2025-09-04 13:59:16</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0ea90655fbbb6210bebdf59f5eefdc64</sys_id><sys_mod_count>4</sys_mod_count><sys_name>Mapped Candidate Stats</sys_name><sys_overrides/><sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package><sys_policy/><sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope><sys_update_name>par_dashboard_widget_0ea90655fbbb6210bebdf59f5eefdc64</sys_update_name><sys_updated_by>AkhilR</sys_updated_by><sys_updated_on>2025-12-31 03:54:17</sys_updated_on><visualization/><w>19</w><widget_props/><x>29</x><y>18</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-53140665</payload_hash>
+        <record_name>Mapped Candidate Stats</record_name>
+        <reverted_from/>
+        <source>9a5aa3032b8e3690420bf74df291bf93</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-12-31 03:54:17</sys_created_on>
+        <sys_id>d6cae7c32b8e3690420bf74df291bfd2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b728acb860000001</sys_recorded_at>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:54:17</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>dacae7c3a18e3690fe729a32283ecfd1</update_guid>
+        <update_guid_history>dacae7c3a18e3690fe729a32283ecfd1:-53140665,3b836b87e54e3690232793232b2e4ecc:0,4672efc3a84e3690206b15a39b3e5131:0,f1b9ea47b0ca3e50645471d8f464a451:0,dfc6e68fe78a3e5050803f43f8461247:-1050793485,3a3022870d8a3e50680ba7390ac82e8e:0,be7e12037f8a3e50c9c7239add222830:-1050793485,05cbd68be34a3e50f97dbbd98beb2ed9:0,196a9247da4a3e50607871e8a0ffa202:-1050793485,ddf91ac3714a3e503f0deb2ed276da09:0,56c696cba40a3e505e501aed99900be9:-1050793485,0d25013233793e103ed451553d6b0f3f:1583669735,1cdc2ab9e9483210ca352fcb3870f628:0,803faaa338bfa61082454f67b312ccba:1591731292,eade6e63c2bfa610456f33aa5cc4dbd9:0,424ad557d2f76610e13b427f9ab1477e:1591731292,863eaeaaab7ba210fb81ba8cc072f207:-174476824,07c902957bbb6210b39f5524b680851d:-2131760674,c2a94e552dbb6210d90a9eedf895548a:-1299274238</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Mapped Candidate Stats">799a52fd2b16ba10420bf74df291bf98</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-08 11:07:11</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>332d1573b37547be921382b2ee70e4f1</sys_id>
+        <sys_metadata>0ea90655fbbb6210bebdf59f5eefdc64</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Mapped Candidate Stats</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_0ea90655fbbb6210bebdf59f5eefdc64</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_0ea90655fbbb6210bebdf59f5eefdc64">d6cae7c32b8e3690420bf74df291bfd2</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-08 11:07:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

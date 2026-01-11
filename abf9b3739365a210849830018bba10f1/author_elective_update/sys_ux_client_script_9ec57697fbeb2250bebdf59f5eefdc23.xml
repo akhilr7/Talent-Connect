@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="DELETE">
+        <controller_preset/>
+        <includes>fdacb518b7320110aab961d9ce11a989</includes>
+        <macroponent display_value="Default">16c57697fbeb2250bebdf59f5eefdc18</macroponent>
+        <name>Dashboard Widget Clicked</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+	helpers.timing.setTimeout(function() {
+		function isPolaris() {
+			const polarisProperty = api.data.get_system_properties_values_1.output.properties['glide.ui.polaris.experience'];
+			const polarisUserPref = api.data.get_user_prefs__as_object__1.result['glide.ui.polaris.use'];
+			return (polarisProperty.toString().toLowerCase() == "true" && polarisUserPref === "true");
+		}
+		const isPolarisDisabled = !(isPolaris());
+		const {getPayload} = imports['sn_app_analytics_w.ParWidgetsDrilldowns']();	
+    	const payload = getPayload(event, isPolarisDisabled, this);	
+		api.emit('NAV_ITEM_SELECTED', payload);
+	});
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 12:04:14</sys_created_on>
+        <sys_id>9ec57697fbeb2250bebdf59f5eefdc23</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Dashboard Widget Clicked</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>sys_ux_client_script_9ec57697fbeb2250bebdf59f5eefdc23</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 12:04:14</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>sys_ux_client_script_9ec57697fbeb2250bebdf59f5eefdc23</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ux_client_script"&gt;
+    &lt;sys_ux_client_script action="INSERT_OR_UPDATE"&gt;
+        &lt;controller_preset/&gt;
+        &lt;includes&gt;fdacb518b7320110aab961d9ce11a989&lt;/includes&gt;
+        &lt;macroponent display_value="Default"&gt;16c57697fbeb2250bebdf59f5eefdc18&lt;/macroponent&gt;
+        &lt;name&gt;Dashboard Widget Clicked&lt;/name&gt;
+        &lt;preset/&gt;
+        &lt;required_translations&gt;[]&lt;/required_translations&gt;
+        &lt;script&gt;&lt;![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+	helpers.timing.setTimeout(function() {
+		function isPolaris() {
+			const polarisProperty = api.data.get_system_properties_values_1.output.properties['glide.ui.polaris.experience'];
+			const polarisUserPref = api.data.get_user_prefs__as_object__1.result['glide.ui.polaris.use'];
+			return (polarisProperty.toString().toLowerCase() == "true" &amp;&amp; polarisUserPref === "true");
+		}
+		const isPolarisDisabled = !(isPolaris());
+		const {getPayload} = imports['sn_app_analytics_w.ParWidgetsDrilldowns']();	
+    	const payload = getPayload(event, isPolarisDisabled, this);	
+		api.emit('NAV_ITEM_SELECTED', payload);
+	});
+}]]&gt;&lt;/script&gt;
+        &lt;script_api_version&gt;2.0.0&lt;/script_api_version&gt;
+        &lt;sys_class_name&gt;sys_ux_client_script&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;AkhilR&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2025-08-29 12:04:14&lt;/sys_created_on&gt;
+        &lt;sys_id&gt;9ec57697fbeb2250bebdf59f5eefdc23&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;Dashboard Widget Clicked&lt;/sys_name&gt;
+        &lt;sys_package display_value="Talent Connect" source="x_1759476_tal_con"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="Talent Connect"&gt;abf9b3739365a210849830018bba10f1&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_ux_client_script_9ec57697fbeb2250bebdf59f5eefdc23&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;AkhilR&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2025-08-29 12:04:14&lt;/sys_updated_on&gt;
+        &lt;target&gt;macroponent&lt;/target&gt;
+        &lt;type&gt;default&lt;/type&gt;
+    &lt;/sys_ux_client_script&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>1186929874</payload_hash>
+        <record_name>Dashboard Widget Clicked</record_name>
+        <reverted_from/>
+        <source>b29922472bca3e50251af286f291bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 23:10:17</sys_created_on>
+        <sys_id>dec9e2872bca3e50251af286f291bf96</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b7186c9480000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:10:17</sys_updated_on>
+        <type>UX Client Script</type>
+        <update_guid>9ac9e287b6ca3e5036f38645262fea96</update_guid>
+        <update_guid_history>9ac9e287b6ca3e5036f38645262fea96:0,a0d66a8f168a3e501a59012a380804d9:-143947961,d7402a87148a3e50bf4b922545e17d8a:0,448e9203aa8a3e50628b14585ed1367d:-143947961,91db12cb954a3e507b8982917524e42b:0,266a1647e54a3e507718ce102a769955:-143947961,020a1207314a3e50f6087bda729ddc89:0,6bc65acbb50a3e50aa59c4cb2cf9bc5a:-143947961,91dc6ab9c148321044ff01e9a7f3b2bc:0,dc3feaa3c8bfa610dba44ebd2b156330:-143947961,a7deee6311bfa61079a9359793929b8e:0,564ad557ddf76610943dc53c666ab7b8:-143947961,05147d11047b6210e809276f1facb09b:0,43d66d51df3b6210e6e24d79be6b13e2:1516412369,96c57697c7eb225009f29125f470fa26:1908633436</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 10:39:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_client_script">sys_ux_client_script</sys_db_object>
+        <sys_id>24698ee363ad4843a309b77517b9fc19</sys_id>
+        <sys_metadata>9ec57697fbeb2250bebdf59f5eefdc23</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dashboard Widget Clicked</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>sys_ux_client_script_9ec57697fbeb2250bebdf59f5eefdc23</sys_update_name>
+        <sys_update_version display_value="sys_ux_client_script_9ec57697fbeb2250bebdf59f5eefdc23">dec9e2872bca3e50251af286f291bf96</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 10:39:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

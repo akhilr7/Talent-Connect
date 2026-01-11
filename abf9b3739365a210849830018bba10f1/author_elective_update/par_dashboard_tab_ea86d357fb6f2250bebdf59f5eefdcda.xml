@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="DELETE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <name>New Tab 2</name>
+        <order>2</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 14:27:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ea86d357fb6f2250bebdf59f5eefdcda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_tab_ea86d357fb6f2250bebdf59f5eefdcda</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:27:20</sys_updated_on>
+    </par_dashboard_tab>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_tab_ea86d357fb6f2250bebdf59f5eefdcda</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <name>New Tab 2</name>
+        <order>2</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2025-08-29 14:27:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ea86d357fb6f2250bebdf59f5eefdcda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_tab_ea86d357fb6f2250bebdf59f5eefdcda</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-08-29 14:27:20</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>]]></payload>
+        <payload_hash>609488679</payload_hash>
+        <record_name>New Tab 2</record_name>
+        <reverted_from/>
+        <source>b29922472bca3e50251af286f291bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2025-12-30 23:09:58</sys_created_on>
+        <sys_id>e9b9ea472bca3e50251af286f291bf32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b7186801e0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2025-12-30 23:09:58</sys_updated_on>
+        <type>PAR Dashboard Tab</type>
+        <update_guid>a5b9ea4796ca3e50ca7f0ef71b395c32</update_guid>
+        <update_guid_history>a5b9ea4796ca3e50ca7f0ef71b395c32:0,dd172e03fcca3e5013ee0b5bdd44d43d:1222579329,b2302287338a3e504ddc83f45a3e297c:0,39ce5683ce8a3e50467895c1eb89536a:1222579329,45cbd68bcf4a3e5033604e1bc12495ba:0,7baa1ac7f84a3e50f325e9c41dd81031:1222579329,15f9d6c3814a3e50f7ffc108c8d7cdea:0,a517de4fde0a3e502042b691138ebe4c:1222579329,d8dc2ab9574832100346d27eb4e1bf1b:0,893f2ea3c0bfa6107149772cf90af753:1222579329,aede6e6304bfa6101b5af2fcfea56ccc:0,9b4a19575ff76610543678efd4e703db:1222579329,58143d110e7b6210773b9874dc892c5c:0,a4e37511307b6210e42987a853ba4aca:349447598,ae86d357eb6f225026da280e5049b5dc:-2047435580</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="New Tab 2">46836f4a2b1a3e10420bf74df291bf73</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 11:04:21</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_tab">par_dashboard_tab</sys_db_object>
+        <sys_id>2a9f6305cb0643b8969a7b6baa3b0dc1</sys_id>
+        <sys_metadata>ea86d357fb6f2250bebdf59f5eefdcda</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 2</sys_name>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_tab_ea86d357fb6f2250bebdf59f5eefdcda</sys_update_name>
+        <sys_update_version display_value="par_dashboard_tab_ea86d357fb6f2250bebdf59f5eefdcda">e9b9ea472bca3e50251af286f291bf32</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 11:04:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

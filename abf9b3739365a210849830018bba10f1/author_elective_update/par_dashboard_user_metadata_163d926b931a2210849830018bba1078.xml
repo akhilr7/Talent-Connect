@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="DELETE">
+        <background_color/>
+        <cache_expiration_time>24</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="">f35cfd7e93552210849830018bba1068</created_by_user>
+        <created_on>2025-06-29 01:36:55</created_on>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <edit_locked>{"sysId":"dc883b8b3bbee2506e40ad9c73e45afd","name":"Akhil R","lockedOn":"1767153209177"}</edit_locked>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_updated_on>2025-12-31 03:54:17</last_updated_on>
+        <po_project_id_list>[]</po_project_id_list>
+        <refresh_information>false</refresh_information>
+        <refresh_interval/>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 01:36:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>163d926b931a2210849830018bba1078</sys_id>
+        <sys_mod_count>69</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_163d926b931a2210849830018bba1078</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:54:17</sys_updated_on>
+        <updated_by_user display_value="Akhil R">dc883b8b3bbee2506e40ad9c73e45afd</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+    </par_dashboard_user_metadata>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Talent Connect">abf9b3739365a210849830018bba10f1</application>
+        <file_path/>
+        <instance_id>60c45a06eb796e90cbdefceacad0cd29</instance_id>
+        <instance_name>reveldev</instance_name>
+        <name>par_dashboard_user_metadata_163d926b931a2210849830018bba1078</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata">
+    <par_dashboard_user_metadata action="INSERT_OR_UPDATE">
+        <background_color/>
+        <cache_expiration_time>24</cache_expiration_time>
+        <card_bg_image/>
+        <created_by_user display_value="">f35cfd7e93552210849830018bba1068</created_by_user>
+        <created_on>2025-06-29 01:36:55</created_on>
+        <dashboard display_value="Report at a Glance">1e3d16af93d62210849830018bba10c0</dashboard>
+        <edit_locked>{"sysId":"dc883b8b3bbee2506e40ad9c73e45afd","name":"Akhil R","lockedOn":"1767153209177"}</edit_locked>
+        <enable_data_cache>false</enable_data_cache>
+        <include_custom_insights>true</include_custom_insights>
+        <include_key_contributors>true</include_key_contributors>
+        <include_kpi_signals>true</include_kpi_signals>
+        <include_predictive_target>true</include_predictive_target>
+        <include_predictive_thresholds>true</include_predictive_thresholds>
+        <include_process_mining>true</include_process_mining>
+        <include_severity>true</include_severity>
+        <include_target>true</include_target>
+        <include_thresholds>true</include_thresholds>
+        <include_trends>true</include_trends>
+        <include_widget_notification>true</include_widget_notification>
+        <last_updated_on>2025-12-31 03:54:17</last_updated_on>
+        <po_project_id_list>[]</po_project_id_list>
+        <refresh_information>false</refresh_information>
+        <refresh_interval/>
+        <requested_by_user/>
+        <schedule_repetition>false</schedule_repetition>
+        <show_insights_panel>true</show_insights_panel>
+        <sys_class_name>par_dashboard_user_metadata</sys_class_name>
+        <sys_created_by>parvathi03</sys_created_by>
+        <sys_created_on>2025-06-29 01:36:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>163d926b931a2210849830018bba1078</sys_id>
+        <sys_mod_count>69</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_update_name>par_dashboard_user_metadata_163d926b931a2210849830018bba1078</sys_update_name>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2025-12-31 03:54:17</sys_updated_on>
+        <updated_by_user display_value="Akhil R">dc883b8b3bbee2506e40ad9c73e45afd</updated_by_user>
+        <use_custom_tab_colors>false</use_custom_tab_colors>
+    </par_dashboard_user_metadata>
+</record_update>]]></payload>
+        <payload_hash>-1358138491</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>f291815e2b92ba10251af286f291bfbf</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>ParvathiB</sys_created_by>
+        <sys_created_on>2026-01-09 17:55:34</sys_created_on>
+        <sys_id>f5a1095e2b92ba10251af286f291bfaf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba3e640ed0000001</sys_recorded_at>
+        <sys_updated_by>ParvathiB</sys_updated_by>
+        <sys_updated_on>2026-01-09 17:55:34</sys_updated_on>
+        <type>PAR Dashboard User Metadata</type>
+        <update_guid>31a1095e0592ba10a70c0df4b0b2cfaf</update_guid>
+        <update_guid_history>31a1095e0592ba10a70c0df4b0b2cfaf:0,b43d3b55231af61009093a1830239a01:-2124916937,5efcbf15a41af6106b4df8ca84b93b5e:715031912,0f6cffd1d11af61058d0510d3edeb184:-2124916937,b13c77d1011af61076f9ac309d6e91b8:-1354971049,c12cb7d1f71af610b50ead455459f064:-2124916937,9acae7c3ed8e3690ab0aa399c79ad1f3:1085213027,6a9a2b03638e369004265b68f0cf7a6b:-323549948,8b4a2b834a8e3690b9a7a1995ce5ea66:0,d6a5ef8b064e3690ef748b5f35dcc58d:495891645,77836b87c04e3690b625775bee3d33c0:0,4672efc3424e36908ab74cc8210ecd2d:0,6ca0638fae0e3690898d60c3f89b442e:483838822,a9b9ea473bca3e5049674cdbe55c4234:0,0d27e2432aca3e5058f1e6f79fd31435:0,b63022879a8a3e50aa752aca4b6be47e:0,7eee16c3d08a3e504ba27cff552d52e0:0,89cbd68baf4a3e5074524107050afebc:0,bbba120b224a3e509a5f9d027ff0dfac:0,59f9d6c31f4a3e50172f5d555883e9ec:0,ea3712cfd50a3e50aa3cdedadeb69892:0,c0c2ea3ebabd3e10c6d154cbbd50dcae:-1028053047,0182227ebbbd3e101118e15a2b80a39c:1279529564,69422e3eb0bd3e106f7f34d25e7d58c3:-1028053047,b861aafa96bd3e10cd6988c7df5f779d:-990386255,912541325b793e10ed12366e28d422b0:1751274217,8f0549fecc393e103c95b5675ae19269:-617007416,50dc2ab92b483210173820920e245320:0,5e3f6ea384bfa6102bcd6df4cd6a7e73:0,e2de6e6382bfa610e4fee55c05a7fbd1:0,185a595750f76610f806cf726af8fee7:0,78058fa6a9fba2109a96dfe6a36a3d73:194364109,454ea6aaa37ba21047a67b25af8ad29e:1817632665,423eaeaafb7ba210c554fa1086c3960e:1560912226,3ccd6e6afc7ba21027f40baee7a8966e:-1729624814,f5f6aed954b7e210ba8c3df010aad0a2:694357434,3ae66ed968b7e2109390bdc8944a59ba:1999762086,30c66ad989b7e210a2368d083ac610f9:1338252013,db9522d56eb7e2109f7ab17e52f72c59:1758743154,e2336ad595b7e21026b486f2bcd1ae22:-1287966107,521366d54fb7e2101b228f32103d00ec:287839941,9cc26e958ab7e2100fbae3bd16cbc46c:-1406988098,a952ae1535b7e210142ef3f333ae03b0:479302332,ac52269568b7e210cb1a42b812625c28:-630828591,d522a255f7b7e2108a1bfa5c6916cf9b:-454335682,29a1e655e0b7e210f971860a4126105a:1328151578,90a1ae1530b7e210e33e46eeaf25b273:-280203821,1141ee15dab7e2109781fc50a4fdeeaf:-1438416356,7fe59a95b877e210df3b3e66896eb184:-852984492,3ca59a950277e210378246bd11ca778b:2057520729,636596956d77e210d3e4130ff9332d3c:1841121431,c7c902951fbb621075386492e1480227:-994462988,10c90a55a8bb621033240605deb910f4:229983452,c2a94e55c2bb621091f45020d5035e95:2126145369,e009c6d123bb62100a10d86ffdaccba1:496721999,5c143d11b77b6210072638eed6113c5e:0,8ee3f511c77b6210fba9262cb5449404:0,1ffd8dc9207f6210206692cb06238000:1655156340,85fd8dc9827f6210baa3f3cb4804f65a:-97287800,94fc8989257f62103d6f4d83e5376ddf:1037719783,45ec4989cd7f6210b726f72519485db1:1582611390,8ecc85890f7f6210f64c769bacdab9d2:154334336,9d4c0d49aa7f62105c8e79ecaea09df0:-522653344,043cc949587f621025c5ecb21f3c000f:147954674,fe0cc9c5a87f6210b5ddd4e7861616f1:1802445391,390c0549d87f6210777bbbcf38752be7:673368584,abcb0149357f6210165bb955520e732e:-300134990,03cb4d09f67f6210bfabd2203d9ebc9e:663437162,d1cbcd09fd7f6210613f42bf573db92f:838045878,4e9b89091a7f6210f293ca9d7cacaf83:-712819476,ed60dc819f7b6210e40a6cdfa47b3363:922091237,634098815f7b62102327e3c701b8c1bf:2130319150,6bd87be882b72210be95e4841bd21688:-1204528671,c5c837e83cb722105aa0dd1c088566e4:-2070001816,ff3c1f6cc737221012aa0884597dca44:-1925714851,fa3c17ac8d372210edb7bc0b2897ebee:1043199358,c7abdb6c0f3722100a2ff80ace1f26a2:228104695,1f6b936c9b37221013bfd0acc957f9ea:-469895952,116a97e80337221036e605abb89758c5:1493348322,88a517643f372210a65d3ae4babb5cbf:-1770880193,f8d05faccdf322101cf8210e4873652c:2045755041,f35fea903eff2290331c846c38e6e7da:-171543917,8f5fe69051ff22903df99a3ded07fa87:562220790,9c5f6e90dfff22908eff1613d64ed938:-860690713,34beee5085ff22904c043092f0f46ddc:1404124835,302ee25016ff22900f19a0e133fda31a:1345630482,d9eb269c97bf2290859c1d91c6680166:1708756299,08eb2a5cbfbf2290ed6e1bba866a590c:1888530720,60abae5ce4bf2290a22ac7f4c24a2bd2:1840100587,3e4592d0867f22900cb51403cae0b821:283186832,b1a41690d07f22905ba3bcc48a538bcb:-1196415163,eef8231bb1af2250b442a1697dbe9a17:-18712641,68f8efd77faf2250a23526f17d478004:-761534258,2c67e79782af225033e86a2637cc8a32:1259262499,bdc6ab5713af225046f5040ce4edcb1b:310297104,1266e757a1af2250fce36b70208b825f:-1485823697,43b56fd3e2af2250d3372948d6af57b0:81592248,2ce7dbd78a6f22504a29be3685bf907c:-1503406409,72861b97b66f225080ab9dacba88130e:-415891138,df035b934c6f2250b719fb463e57e762:-375836047,6ef53a97c0eb2250c46f148e713f4ee1:1338178063,3b903e13a8eb2250fc11ab609288fd46:-2045946742,3250361313eb22502745981321e50045:-1009643847,8696ea9727ab2250e66d054b89fa8bfc:-1037758200,b966aa5788ab225070378652136edbe0:1248805813,825666978aab225059c80b6465ecb31e:1612010833,58152617c6ab225050192872ce9ba486:1168039030,eb0526174cab22507a7cecb36ab1770c:483235101,8ce42617f5ab225056624f61e9f67dba:-1213826340,6c4f72c6bd9f2610ee630adbe13b87e9:0,681d32cee25f2610ae883e057beb66e8:-588626939,eb49208fd8b26650748cdd6fba91d259:1796315044</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">10f249122bd2ba10251af286f291bfb1</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AkhilR</sys_created_by>
+        <sys_created_on>2026-01-09 18:01:12</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_user_metadata">par_dashboard_user_metadata</sys_db_object>
+        <sys_id>c8b160417a194be490c58519892b12c4</sys_id>
+        <sys_metadata>163d926b931a2210849830018bba1078</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Talent Connect" source="x_1759476_tal_con">abf9b3739365a210849830018bba10f1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Talent Connect">abf9b3739365a210849830018bba10f1</sys_scope>
+        <sys_scope_delete display_value="">03d1ce247a1c4dd3806b919bc06e66e1</sys_scope_delete>
+        <sys_update_name>par_dashboard_user_metadata_163d926b931a2210849830018bba1078</sys_update_name>
+        <sys_update_version display_value="par_dashboard_user_metadata_163d926b931a2210849830018bba1078">f5a1095e2b92ba10251af286f291bfaf</sys_update_version>
+        <sys_updated_by>AkhilR</sys_updated_by>
+        <sys_updated_on>2026-01-09 18:01:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

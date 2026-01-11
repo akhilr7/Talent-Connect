@@ -8,10 +8,10 @@
         <derived>true</derived>
         <field/>
         <label>test Search Profile Default Spell Check Dictionary</label>
-        <last_derived>2026-01-04 19:26:56</last_derived>
+        <last_derived>2026-01-10 18:26:56</last_derived>
         <locale>en</locale>
         <name>x_1759476_tal_con_test_search_profile_default_spell_check_dictionary</name>
-        <publish_id>ec9913f0-e875-465d-bd55-dab79f146f78</publish_id>
+        <publish_id>a5cd0537-ccd1-43db-98f8-0eba58cafdf3</publish_id>
         <punctuation_sensitive>false</punctuation_sensitive>
         <state>PUBLISHED</state>
         <sys_class_name>ais_dictionary</sys_class_name>
